@@ -1,0 +1,224 @@
+
+{% render 'gp-head', 'isThemeSection: true' %}
+<style {% if section.settings.section_preload == "false" %} class="gps-link gps-style" type="text/disabled-css" {% endif %}>.gps-541286563884041077.gps.gpsil [style*="--aspect:"]{aspect-ratio:var(--aspect)}.gps-541286563884041077.gps.gpsil [style*="--bg:"]{background:var(--bg)}.gps-541286563884041077.gps.gpsil [style*="--bga:"]{background-attachment:var(--bga)}.gps-541286563884041077.gps.gpsil [style*="--bgc:"]{background-color:var(--bgc)}.gps-541286563884041077.gps.gpsil [style*="--bgi:"]{background-image:var(--bgi)}.gps-541286563884041077.gps.gpsil [style*="--bgp:"]{background-position:var(--bgp)}.gps-541286563884041077.gps.gpsil [style*="--bgr:"]{background-repeat:var(--bgr)}.gps-541286563884041077.gps.gpsil [style*="--bgs:"]{background-size:var(--bgs)}.gps-541286563884041077.gps.gpsil [style*="--b:"]{border:var(--b)}.gps-541286563884041077.gps.gpsil [style*="--bb:"]{border-bottom:var(--bb)}.gps-541286563884041077.gps.gpsil [style*="--bc:"]{border-color:var(--bc)}.gps-541286563884041077.gps.gpsil [style*="--bblr:"]{border-bottom-left-radius:var(--bblr)}.gps-541286563884041077.gps.gpsil [style*="--bbrr:"]{border-bottom-right-radius:var(--bbrr)}.gps-541286563884041077.gps.gpsil [style*="--radius:"]{border-radius:var(--radius)}.gps-541286563884041077.gps.gpsil [style*="--bs:"]{border-style:var(--bs)}.gps-541286563884041077.gps.gpsil [style*="--bt:"]{border-top:var(--bt)}.gps-541286563884041077.gps.gpsil [style*="--btlr:"]{border-top-left-radius:var(--btlr)}.gps-541286563884041077.gps.gpsil [style*="--btrr:"]{border-top-right-radius:var(--btrr)}.gps-541286563884041077.gps.gpsil [style*="--bw:"]{border-width:var(--bw)}.gps-541286563884041077.gps.gpsil [style*="--shadow:"]{box-shadow:var(--shadow)}.gps-541286563884041077.gps.gpsil [style*="--c:"]{color:var(--c)}.gps-541286563884041077.gps.gpsil [style*="--cg:"]{-moz-column-gap:var(--cg);column-gap:var(--cg)}.gps-541286563884041077.gps.gpsil [style*="--size:"]{font-size:var(--size)}.gps-541286563884041077.gps.gpsil [style*="--weight:"]{font-weight:var(--weight)}.gps-541286563884041077.gps.gpsil [style*="--gtc:"]{grid-template-columns:var(--gtc)}.gps-541286563884041077.gps.gpsil [style*="--h:"]{height:var(--h)}.gps-541286563884041077.gps.gpsil [style*="--jc:"]{justify-content:var(--jc)}.gps-541286563884041077.gps.gpsil [style*="--objf:"]{-o-object-fit:var(--objf);object-fit:var(--objf)}.gps-541286563884041077.gps.gpsil [style*="--op:"]{opacity:var(--op)}.gps-541286563884041077.gps.gpsil [style*="--o:"]{order:var(--o)}.gps-541286563884041077.gps.gpsil [style*="--pc:"]{place-content:var(--pc)}.gps-541286563884041077.gps.gpsil [style*="--p:"]{padding:var(--p)}.gps-541286563884041077.gps.gpsil [style*="--pb:"]{padding-bottom:var(--pb)}.gps-541286563884041077.gps.gpsil [style*="--pl:"]{padding-left:var(--pl)}.gps-541286563884041077.gps.gpsil [style*="--pr:"]{padding-right:var(--pr)}.gps-541286563884041077.gps.gpsil [style*="--pt:"]{padding-top:var(--pt)}.gps-541286563884041077.gps.gpsil [style*="--ta:"]{text-align:var(--ta)}.gps-541286563884041077.gps.gpsil [style*="--t:"]{transform:var(--t)}.gps-541286563884041077.gps.gpsil [style*="--w:"]{width:var(--w)}.gps-541286563884041077.gps.gpsil [style*="--line-clamp:"]{-webkit-box-orient:vertical;-webkit-line-clamp:var(--line-clamp);display:-webkit-box;overflow:hidden}@media only screen and (max-width:1024px){.gps-541286563884041077.gps.gpsil [style*="--aspect-tablet:"]{aspect-ratio:var(--aspect-tablet)}.gps-541286563884041077.gps.gpsil [style*="--bga-tablet:"]{background-attachment:var(--bga-tablet)}.gps-541286563884041077.gps.gpsil [style*="--bgc-tablet:"]{background-color:var(--bgc-tablet)}.gps-541286563884041077.gps.gpsil [style*="--bgi-tablet:"]{background-image:var(--bgi-tablet)}.gps-541286563884041077.gps.gpsil [style*="--bgp-tablet:"]{background-position:var(--bgp-tablet)}.gps-541286563884041077.gps.gpsil [style*="--bgr-tablet:"]{background-repeat:var(--bgr-tablet)}.gps-541286563884041077.gps.gpsil [style*="--bgs-tablet:"]{background-size:var(--bgs-tablet)}.gps-541286563884041077.gps.gpsil [style*="--size-tablet:"]{font-size:var(--size-tablet)}.gps-541286563884041077.gps.gpsil [style*="--h-tablet:"]{height:var(--h-tablet)}.gps-541286563884041077.gps.gpsil [style*="--pl-tablet:"]{padding-left:var(--pl-tablet)}.gps-541286563884041077.gps.gpsil [style*="--pr-tablet:"]{padding-right:var(--pr-tablet)}.gps-541286563884041077.gps.gpsil [style*="--w-tablet:"]{width:var(--w-tablet)}.gps-541286563884041077.gps.gpsil [style*="--line-clamp-tablet:"]{-webkit-box-orient:vertical;-webkit-line-clamp:var(--line-clamp-tablet);display:-webkit-box;overflow:hidden}}@media only screen and (max-width:767px){.gps-541286563884041077.gps.gpsil [style*="--aspect-mobile:"]{aspect-ratio:var(--aspect-mobile)}.gps-541286563884041077.gps.gpsil [style*="--bga-mobile:"]{background-attachment:var(--bga-mobile)}.gps-541286563884041077.gps.gpsil [style*="--bgc-mobile:"]{background-color:var(--bgc-mobile)}.gps-541286563884041077.gps.gpsil [style*="--bgi-mobile:"]{background-image:var(--bgi-mobile)}.gps-541286563884041077.gps.gpsil [style*="--bgp-mobile:"]{background-position:var(--bgp-mobile)}.gps-541286563884041077.gps.gpsil [style*="--bgr-mobile:"]{background-repeat:var(--bgr-mobile)}.gps-541286563884041077.gps.gpsil [style*="--bgs-mobile:"]{background-size:var(--bgs-mobile)}.gps-541286563884041077.gps.gpsil [style*="--cg-mobile:"]{-moz-column-gap:var(--cg-mobile);column-gap:var(--cg-mobile)}.gps-541286563884041077.gps.gpsil [style*="--size-mobile:"]{font-size:var(--size-mobile)}.gps-541286563884041077.gps.gpsil [style*="--gtc-mobile:"]{grid-template-columns:var(--gtc-mobile)}.gps-541286563884041077.gps.gpsil [style*="--h-mobile:"]{height:var(--h-mobile)}.gps-541286563884041077.gps.gpsil [style*="--objf-mobile:"]{-o-object-fit:var(--objf-mobile);object-fit:var(--objf-mobile)}.gps-541286563884041077.gps.gpsil [style*="--pl-mobile:"]{padding-left:var(--pl-mobile)}.gps-541286563884041077.gps.gpsil [style*="--pr-mobile:"]{padding-right:var(--pr-mobile)}.gps-541286563884041077.gps.gpsil [style*="--w-mobile:"]{width:var(--w-mobile)}.gps-541286563884041077.gps.gpsil [style*="--line-clamp-mobile:"]{-webkit-box-orient:vertical;-webkit-line-clamp:var(--line-clamp-mobile);display:-webkit-box;overflow:hidden}}.gps-541286563884041077 .gp-g-paragraph-1{font-family:var(--g-p1-ff);font-size:var(--g-p1-size);font-style:var(--g-p1-fs);font-weight:var(--g-p1-weight);letter-spacing:var(--g-p1-ls);line-height:var(--g-p1-lh)}.gps-541286563884041077 .gp-relative{position:relative}.gps-541286563884041077 .gp-mx-auto{margin-left:auto;margin-right:auto}.gps-541286563884041077 .gp-mb-0{margin-bottom:0}.gps-541286563884041077 .gp-flex{display:flex}.gps-541286563884041077 .gp-grid{display:grid}.gps-541286563884041077 .gp-contents{display:contents}.gps-541286563884041077 .\!gp-hidden{display:none!important}.gps-541286563884041077 .gp-hidden{display:none}.gps-541286563884041077 .gp-h-auto{height:auto}.gps-541286563884041077 .gp-h-full{height:100%}.gps-541286563884041077 .gp-w-full{width:100%}.gps-541286563884041077 .gp-max-w-full{max-width:100%}.gps-541286563884041077 .gp-flex-none{flex:none}.gps-541286563884041077 .gp-grid-rows-\[1fr\]{grid-template-rows:1fr}.gps-541286563884041077 .gp-flex-col{flex-direction:column}.gps-541286563884041077 .gp-gap-y-0{row-gap:0}.gps-541286563884041077 .gp-transition-colors{transition-duration:.15s;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke;transition-timing-function:cubic-bezier(.4,0,.2,1)}.gps-541286563884041077 .gp-duration-200{transition-duration:.2s}.gps-541286563884041077 .gp-ease-in-out{transition-timing-function:cubic-bezier(.4,0,.2,1)}@media (max-width:1024px){.gps-541286563884041077 .tablet\:\!gp-hidden{display:none!important}.gps-541286563884041077 .tablet\:gp-hidden{display:none}.gps-541286563884041077 .tablet\:gp-h-auto{height:auto}.gps-541286563884041077 .tablet\:gp-flex-none{flex:none}}@media (max-width:767px){.gps-541286563884041077 .mobile\:\!gp-hidden{display:none!important}.gps-541286563884041077 .mobile\:gp-hidden{display:none}.gps-541286563884041077 .mobile\:gp-h-auto{height:auto}.gps-541286563884041077 .mobile\:gp-flex-none{flex:none}}.gps-541286563884041077 .\[\&_\*\]\:gp-max-w-full *{max-width:100%}.gps-541286563884041077 .\[\&_p\]\:gp-inline p{display:inline}.gps-541286563884041077 .\[\&_p\]\:after\:gp-whitespace-pre-wrap p:after{content:var(--tw-content);white-space:pre-wrap}.gps-541286563884041077 .\[\&_p\]\:after\:gp-content-\[\'\\A\'\] p:after{--tw-content:"\A";content:var(--tw-content)}</style>
+
+       
+      
+            <section
+              class="gp-mx-auto gp-max-w-full {% if section.settings.section_preload == "false" %}gps-lazy {% endif %}"
+              style="--w:100%;--w-tablet:100%;--w-mobile:100%;--pl:0px;--pl-tablet:0px;--pl-mobile:0px;--pr:0px;--pr-tablet:0px;--pr-mobile:0px"
+            >
+              
+    <div
+      id="gdBDaVbV_-" data-id="gdBDaVbV_-"
+        style="--bs:solid;--bw:0px;--bc:#121212;--shadow:none;--d:grid;--d-mobile:grid;--d-tablet:grid;--op:100%;--pt:0px;--pb:0px;--cg:32px;--pc:start;--gtc:minmax(0, 12fr);--gtc-mobile:minmax(0, 12fr);--w:100%;--w-tablet:100%;--w-mobile:100%;--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll"
+        class="gdBDaVbV_- gp-mx-auto gp-mb-0 gp-grid gp-max-w-full gp-gap-y-0 gp-transition-colors gp-duration-200 gp-ease-in-out [&_*]:gp-max-w-full gp-grid-rows-[1fr]"
+    >
+    <div
+      label="Block" tag="Col" type="component"
+      style="--jc:start"
+      class="gi8nICFtOk gp-relative gp-flex gp-flex-col"
+    >
+      
+       
+      
+    <div
+      parentTag="Col" id="gIXYfIGAa_" data-id="gIXYfIGAa_"
+        style="--w:100%;--w-tablet:100%;--w-mobile:100%;--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll"
+        class="gIXYfIGAa_ gp-mx-auto gp-mb-0 gp-grid gp-max-w-full gp-gap-y-0 gp-transition-colors gp-duration-200 gp-ease-in-out [&_*]:gp-max-w-full gp-grid-rows-[1fr]"
+    >
+    <div
+      tag="Col" type="component"
+      
+      class="g3bpMbMZvN gp-relative gp-flex gp-flex-col"
+    >
+      
+       
+      
+    <div
+      parentTag="Col" id="ghhn3EfimS" data-id="ghhn3EfimS"
+        style="--w:100%;--w-tablet:100%;--w-mobile:100%"
+        class="ghhn3EfimS gp-mx-auto gp-mb-0 gp-grid gp-max-w-full gp-gap-y-0 gp-transition-colors gp-duration-200 gp-ease-in-out [&_*]:gp-max-w-full gp-grid-rows-[1fr]"
+    >
+    
+       
+      
+    <div
+      label="Row" tag="Row" type="component" order layout justifyContent id="gFJdzXWqJG" data-id="gFJdzXWqJG"
+        style="--bs:none;--bw:1px 1px 1px 1px;--bc:#121212;--shadow:none;--d:grid;--d-mobile:grid;--d-tablet:grid;--op:100%;--pl-mobile:12px;--pr-mobile:12px;--cg:0px;--cg-mobile:0px;--pc:center;--gtc:minmax(0, 2.4fr) minmax(0, 2.4fr) minmax(0, 2.4fr) minmax(0, 2.4fr) minmax(0, 2.4fr);--gtc-mobile:minmax(0, 2.4fr) minmax(0, 2.4fr) minmax(0, 2.4fr) minmax(0, 2.4fr) minmax(0, 2.4fr);--w:100%;--w-tablet:var(--g-ct-w, 100%);--w-mobile:var(--g-ct-w, 100%);--bgc:rgba(18, 18, 18, 0.5);--bgc-tablet:rgba(18, 18, 18, 0.5);--bgc-mobile:rgba(18, 18, 18, 0.5);--bgi:url({{ "gempages_490697560084710257-fffd558b-e4c9-4a1d-b0a7-011de488050a.png" | file_url }});--bgi-tablet:url({{ "gempages_490697560084710257-fffd558b-e4c9-4a1d-b0a7-011de488050a.png" | file_url }});--bgi-mobile:url({{ "gempages_490697560084710257-fffd558b-e4c9-4a1d-b0a7-011de488050a.png" | file_url }});--bgp:50% 50%;--bgp-tablet:50% 50%;--bgp-mobile:50% 50%;--bgs:cover;--bgs-tablet:cover;--bgs-mobile:cover;--bgr:no-repeat;--bgr-tablet:no-repeat;--bgr-mobile:no-repeat;--bga:scroll;--bga-tablet:scroll;--bga-mobile:scroll"
+        class="gFJdzXWqJG gp-mx-auto gp-mb-0 gp-grid gp-max-w-full gp-gap-y-0 gp-transition-colors gp-duration-200 gp-ease-in-out [&_*]:gp-max-w-full gp-grid-rows-[1fr]"
+    >
+    <div
+      label="Block" tag="Col" type="component"
+      style="--jc:center"
+      class="gfcIp2Wpw_ gp-relative gp-flex gp-flex-col"
+    >
+      
+  {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+  <gp-text data-id="g2_Rb8xRvE">
+    <div
+      parentTag="Col"
+        class="g2_Rb8xRvE "
+        style="--ta:left;--bs:none;--bw:1px 1px 1px 1px;--bc:#121212;--shadow:none;--d:block;--d-mobile:block;--d-tablet:block;--op:100%"
+      >
+      <div class="gp-flex" style="--jc:left">
+        <div
+          
+          data-gp-text
+          class="[&_p]:gp-inline [&_p]:after:gp-whitespace-pre-wrap [&_p]:after:gp-content-['\A'] gp-g-paragraph-1 gp-text"
+          style="--w:100%;--w-tablet:100%;--w-mobile:100%;--ta:center;--line-clamp:unset;--line-clamp-tablet:unset;--line-clamp-mobile:unset;--size:24px;--size-tablet:16px;--size-mobile:14px;--weight:bold;--c:#ffffff;word-break:break-word;--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll;overflow:hidden"
+        >{{ section.settings.gg2_Rb8xRvE_text | replace: '$locationOrigin', locationOrigin }}</div>
+      </div>
+    </div>
+    </gp-text>
+    
+    </div><div
+      label="Block" tag="Col" type="component"
+      style="--jc:center"
+      class="gN0l3vUW7f gp-relative gp-flex gp-flex-col"
+    >
+      <div
+    
+     data-id="gMAX-9e6Jr"
+    role="presentation"
+    class="gp-group/image gMAX-9e6Jr gp-flex-none gp-h-auto mobile:gp-flex-none mobile:gp-h-auto tablet:gp-flex-none tablet:gp-h-auto"
+    style="--bs:none;--bw:1px 1px 1px 1px;--bc:#121212;--shadow:none;--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--ta:center"
+    >
+      <div
+        class="pointer-events-auto gp-h-full gp-flex"
+        
+        class="gp-h-full gp-w-full"
+        style="--shadow:none;border-radius:inherit;--jc:center"
+      >
+        
+  <picture style="border-radius: inherit" class="gp-contents">
+  
+      <source media="(max-width: 767px)" data-srcSet="{{ "gempages_490697560084710257-4f7d649c-5908-498b-8913-cf0807ada596.png" | file_url }}" srcset="{{ "gempages_490697560084710257-4f7d649c-5908-498b-8913-cf0807ada596.png" | file_url }}" />
+      <source media="(max-width: 1024px)" data-srcSet="{{ "gempages_490697560084710257-4f7d649c-5908-498b-8913-cf0807ada596.png" | file_url }}" srcset="{{ "gempages_490697560084710257-4f7d649c-5908-498b-8913-cf0807ada596.png" | file_url }}" />
+      <img
+        
+        class="gp-h-full gp-max-w-full gp-flex"
+        src="{{ "gempages_490697560084710257-4f7d649c-5908-498b-8913-cf0807ada596.png" | file_url }}"
+        data-src="{{ "gempages_490697560084710257-4f7d649c-5908-498b-8913-cf0807ada596.png" | file_url }}"
+        width="100%"
+        alt=""
+        style="--aspect:1/1;--aspect-tablet:1/1;--aspect-mobile:40/60;--objf:cover;--objf-mobile:contain;--w:69px;--w-tablet:69px;--w-mobile:40px;--h:auto;--h-tablet:auto;--h-mobile:auto;--b:none;--bc:#000000;--bw:1px 1px 1px 1px;--bblr:999999px;--bbrr:999999px;--btlr:999999px;--btrr:999999px;--radiusType:custom;--shadow:none"
+      />
+    
+  </picture>
+      </div>
+  </div>
+    </div><div
+      label="Block" tag="Col" type="component"
+      style="--jc:center"
+      class="gCI7I9FaWk gp-relative gp-flex gp-flex-col"
+    >
+      
+  {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+  <gp-text data-id="gEOt_Wp8sN">
+    <div
+      parentTag="Col"
+        class="gEOt_Wp8sN "
+        style="--ta:left;--bs:none;--bw:1px 1px 1px 1px;--bc:#121212;--shadow:none;--d:block;--d-mobile:block;--d-tablet:block;--op:100%"
+      >
+      <div class="gp-flex" style="--jc:left">
+        <div
+          
+          data-gp-text
+          class="[&_p]:gp-inline [&_p]:after:gp-whitespace-pre-wrap [&_p]:after:gp-content-['\A'] gp-g-paragraph-1 gp-text"
+          style="--w:100%;--w-tablet:100%;--w-mobile:100%;--ta:center;--line-clamp:unset;--line-clamp-tablet:unset;--line-clamp-mobile:unset;--size:24px;--size-tablet:16px;--size-mobile:14px;--weight:bold;--c:#ffffff;word-break:break-word;--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll;overflow:hidden"
+        >{{ section.settings.ggEOt_Wp8sN_text | replace: '$locationOrigin', locationOrigin }}</div>
+      </div>
+    </div>
+    </gp-text>
+    
+    </div><div
+      label="Block" tag="Col" type="component"
+      style="--jc:center"
+      class="gO0vUXI0wa gp-relative gp-flex gp-flex-col"
+    >
+      <div
+    
+     data-id="gnxHbt4ymd"
+    role="presentation"
+    class="gp-group/image gnxHbt4ymd gp-flex-none gp-h-auto mobile:gp-flex-none mobile:gp-h-auto tablet:gp-flex-none tablet:gp-h-auto"
+    style="--bs:none;--bw:1px 1px 1px 1px;--bc:#121212;--shadow:none;--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--ta:center"
+    >
+      <div
+        class="pointer-events-auto gp-h-full gp-flex"
+        
+        class="gp-h-full gp-w-full"
+        style="--shadow:none;border-radius:inherit;--jc:center"
+      >
+        
+  <picture style="border-radius: inherit" class="gp-contents">
+  
+      <source media="(max-width: 767px)" data-srcSet="{{ "gempages_490697560084710257-4f7d649c-5908-498b-8913-cf0807ada596.png" | file_url }}" srcset="{{ "gempages_490697560084710257-4f7d649c-5908-498b-8913-cf0807ada596.png" | file_url }}" />
+      <source media="(max-width: 1024px)" data-srcSet="{{ "gempages_490697560084710257-4f7d649c-5908-498b-8913-cf0807ada596.png" | file_url }}" srcset="{{ "gempages_490697560084710257-4f7d649c-5908-498b-8913-cf0807ada596.png" | file_url }}" />
+      <img
+        
+        class="gp-h-full gp-max-w-full gp-flex"
+        src="{{ "gempages_490697560084710257-4f7d649c-5908-498b-8913-cf0807ada596.png" | file_url }}"
+        data-src="{{ "gempages_490697560084710257-4f7d649c-5908-498b-8913-cf0807ada596.png" | file_url }}"
+        width="100%"
+        alt=""
+        style="--aspect:1/1;--aspect-tablet:1/1;--aspect-mobile:40/60;--objf:cover;--objf-mobile:contain;--w:69px;--w-tablet:69px;--w-mobile:40px;--h:auto;--h-tablet:auto;--h-mobile:auto;--b:none;--bc:#000000;--bw:1px 1px 1px 1px;--bblr:999999px;--bbrr:999999px;--btlr:999999px;--btrr:999999px;--radiusType:custom;--shadow:none"
+      />
+    
+  </picture>
+      </div>
+  </div>
+    </div><div
+      label="Block" tag="Col" type="component"
+      style="--jc:center"
+      class="g8nXNvvGwZ gp-relative gp-flex gp-flex-col"
+    >
+      
+  {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+  <gp-text data-id="gObtI5sqwS">
+    <div
+      parentTag="Col"
+        class="gObtI5sqwS "
+        style="--ta:left;--bs:none;--bw:1px 1px 1px 1px;--bc:#121212;--shadow:none;--d:block;--d-mobile:block;--d-tablet:block;--op:100%"
+      >
+      <div class="gp-flex" style="--jc:left">
+        <div
+          
+          data-gp-text
+          class="[&_p]:gp-inline [&_p]:after:gp-whitespace-pre-wrap [&_p]:after:gp-content-['\A'] gp-g-paragraph-1 gp-text"
+          style="--w:100%;--w-tablet:100%;--w-mobile:100%;--ta:center;--line-clamp:unset;--line-clamp-tablet:unset;--line-clamp-mobile:unset;--size:24px;--size-tablet:16px;--size-mobile:14px;--weight:bold;--c:#ffffff;word-break:break-word;--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll;overflow:hidden"
+        >{{ section.settings.ggObtI5sqwS_text | replace: '$locationOrigin', locationOrigin }}</div>
+      </div>
+    </div>
+    </gp-text>
+    
+    </div>
+    </div>
+   
+    
+    </div>
+   
+    
+    </div>
+    </div>
+   
+    
+    </div>
+    </div>
+  
+            </section>
+           
+    
+
+
+{% schema %}
+  {
+    "presets": [{ "name": "BFCM Banner" }],
+    "name": "BFCM Banner",
+    "tag": "section",
+    "class": "gps-541286563884041077 gps gpsil",
+    "settings": [{"type":"paragraph","content":"Section design by GemPages. [Click here to start design](https://admin.shopify.com/store/theprimeadventure/apps/gempages-cro/app/shopify/edit?pageType=THEME_SECTION&editorId=541286563884041077)"},{"type":"select","label":"Section Preload","id":"section_preload","options":[{"label":"On","value":"true"},{"label":"Off","value":"false"},{"label":"Off Lazy Script","value":"off_lazy_script"}],"default":"off_lazy_script"},{"type":"text","label":"Checksum","id":"checksum"},{"type":"html","id":"gg2_Rb8xRvE_text","label":"gg2_Rb8xRvE_text","default":"<p>SAVE UP TO 40% OFF</p>"},{"type":"html","id":"ggEOt_Wp8sN_text","label":"ggEOt_Wp8sN_text","default":"<p>SAVE UP TO 40% OFF</p>"},{"type":"html","id":"ggObtI5sqwS_text","label":"ggObtI5sqwS_text","default":"<p>SAVE UP TO 40% OFF</p>"}],
+    "blocks": [{"type": "@app"}],
+    "locales": {}
+  }
+{% endschema %}

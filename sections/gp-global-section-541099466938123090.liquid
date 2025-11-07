@@ -1,0 +1,1008 @@
+
+{% render 'gp-head', 'isThemeSection: true' %}
+<style {% if section.settings.section_preload == "false" %} class="gps-link gps-style" type="text/disabled-css" {% endif %}>.gps-541099466938123090.gps.gpsil [style*="--aspect:"]{aspect-ratio:var(--aspect)}.gps-541099466938123090.gps.gpsil [style*="--bg:"]{background:var(--bg)}.gps-541099466938123090.gps.gpsil [style*="--hvr-bg:"]:hover{background:var(--hvr-bg)}.gps-541099466938123090.gps.gpsil [style*="--bga:"]{background-attachment:var(--bga)}.gps-541099466938123090.gps.gpsil [style*="--bgc:"]{background-color:var(--bgc)}.gps-541099466938123090.gps.gpsil [style*="--bgi:"]{background-image:var(--bgi)}.gps-541099466938123090.gps.gpsil [style*="--bgp:"]{background-position:var(--bgp)}.gps-541099466938123090.gps.gpsil [style*="--bgr:"]{background-repeat:var(--bgr)}.gps-541099466938123090.gps.gpsil [style*="--bgs:"]{background-size:var(--bgs)}.gps-541099466938123090.gps.gpsil [style*="--b:"]{border:var(--b)}.gps-541099466938123090.gps.gpsil [style*="--hvr-b:"]:hover{border:var(--hvr-b)}.gps-541099466938123090.gps.gpsil [style*="--bb:"]{border-bottom:var(--bb)}.gps-541099466938123090.gps.gpsil [style*="--bc:"]{border-color:var(--bc)}.gps-541099466938123090.gps.gpsil [style*="--bblr:"]{border-bottom-left-radius:var(--bblr)}.gps-541099466938123090.gps.gpsil [style*="--bbrr:"]{border-bottom-right-radius:var(--bbrr)}.gps-541099466938123090.gps.gpsil [style*="--bl:"]{border-left:var(--bl)}.gps-541099466938123090.gps.gpsil [style*="--radius:"]{border-radius:var(--radius)}.gps-541099466938123090.gps.gpsil [style*="--bs:"]{border-style:var(--bs)}.gps-541099466938123090.gps.gpsil [style*="--bt:"]{border-top:var(--bt)}.gps-541099466938123090.gps.gpsil [style*="--btlr:"]{border-top-left-radius:var(--btlr)}.gps-541099466938123090.gps.gpsil [style*="--btrr:"]{border-top-right-radius:var(--btrr)}.gps-541099466938123090.gps.gpsil [style*="--bw:"]{border-width:var(--bw)}.gps-541099466938123090.gps.gpsil [style*="--shadow:"]{box-shadow:var(--shadow)}.gps-541099466938123090.gps.gpsil [style*="--c:"]{color:var(--c)}.gps-541099466938123090.gps.gpsil [style*="--cg:"]{-moz-column-gap:var(--cg);column-gap:var(--cg)}.gps-541099466938123090.gps.gpsil [style*="--ff:"]{font-family:var(--ff)}.gps-541099466938123090.gps.gpsil [style*="--size:"]{font-size:var(--size)}.gps-541099466938123090.gps.gpsil [style*="--weight:"]{font-weight:var(--weight)}.gps-541099466938123090.gps.gpsil [style*="--fs:"]{font-style:var(--fs)}.gps-541099466938123090.gps.gpsil [style*="--gtc:"]{grid-template-columns:var(--gtc)}.gps-541099466938123090.gps.gpsil [style*="--h:"]{height:var(--h)}.gps-541099466938123090.gps.gpsil [style*="--jc:"]{justify-content:var(--jc)}.gps-541099466938123090.gps.gpsil [style*="--ls:"]{letter-spacing:var(--ls)}.gps-541099466938123090.gps.gpsil [style*="--lh:"]{line-height:var(--lh)}.gps-541099466938123090.gps.gpsil [style*="--m:"]{margin:var(--m)}.gps-541099466938123090.gps.gpsil [style*="--mb:"]{margin-bottom:var(--mb)}.gps-541099466938123090.gps.gpsil [style*="--ml:"]{margin-left:var(--ml)}.gps-541099466938123090.gps.gpsil [style*="--mr:"]{margin-right:var(--mr)}.gps-541099466938123090.gps.gpsil [style*="--minw:"]{min-width:var(--minw)}.gps-541099466938123090.gps.gpsil [style*="--objf:"]{-o-object-fit:var(--objf);object-fit:var(--objf)}.gps-541099466938123090.gps.gpsil [style*="--op:"]{opacity:var(--op)}.gps-541099466938123090.gps.gpsil [style*="--o:"]{order:var(--o)}.gps-541099466938123090.gps.gpsil [style*="--pc:"]{place-content:var(--pc)}.gps-541099466938123090.gps.gpsil [style*="--p:"]{padding:var(--p)}.gps-541099466938123090.gps.gpsil [style*="--pb:"]{padding-bottom:var(--pb)}.gps-541099466938123090.gps.gpsil [style*="--pl:"]{padding-left:var(--pl)}.gps-541099466938123090.gps.gpsil [style*="--pr:"]{padding-right:var(--pr)}.gps-541099466938123090.gps.gpsil [style*="--pt:"]{padding-top:var(--pt)}.gps-541099466938123090.gps.gpsil [style*="--pos:"]{position:var(--pos)}.gps-541099466938123090.gps.gpsil [style*="--ta:"]{text-align:var(--ta)}.gps-541099466938123090.gps.gpsil [style*="--ts:"]{text-shadow:var(--ts)}.gps-541099466938123090.gps.gpsil [style*="--tt:"]{text-transform:var(--tt)}.gps-541099466938123090.gps.gpsil [style*="--t:"]{transform:var(--t)}.gps-541099466938123090.gps.gpsil [style*="--w:"]{width:var(--w)}.gps-541099466938123090.gps.gpsil [style*="--line-clamp:"]{-webkit-box-orient:vertical;-webkit-line-clamp:var(--line-clamp);display:-webkit-box;overflow:hidden}@media only screen and (max-width:1024px){.gps-541099466938123090.gps.gpsil [style*="--aspect-tablet:"]{aspect-ratio:var(--aspect-tablet)}.gps-541099466938123090.gps.gpsil [style*="--size-tablet:"]{font-size:var(--size-tablet)}.gps-541099466938123090.gps.gpsil [style*="--gtc-tablet:"]{grid-template-columns:var(--gtc-tablet)}.gps-541099466938123090.gps.gpsil [style*="--h-tablet:"]{height:var(--h-tablet)}.gps-541099466938123090.gps.gpsil [style*="--jc-tablet:"]{justify-content:var(--jc-tablet)}.gps-541099466938123090.gps.gpsil [style*="--lh-tablet:"]{line-height:var(--lh-tablet)}.gps-541099466938123090.gps.gpsil [style*="--mb-tablet:"]{margin-bottom:var(--mb-tablet)}.gps-541099466938123090.gps.gpsil [style*="--ml-tablet:"]{margin-left:var(--ml-tablet)}.gps-541099466938123090.gps.gpsil [style*="--mr-tablet:"]{margin-right:var(--mr-tablet)}.gps-541099466938123090.gps.gpsil [style*="--minw-tablet:"]{min-width:var(--minw-tablet)}.gps-541099466938123090.gps.gpsil [style*="--op-tablet:"]{opacity:var(--op-tablet)}.gps-541099466938123090.gps.gpsil [style*="--o-tablet:"]{order:var(--o-tablet)}.gps-541099466938123090.gps.gpsil [style*="--pc-tablet:"]{place-content:var(--pc-tablet)}.gps-541099466938123090.gps.gpsil [style*="--pb-tablet:"]{padding-bottom:var(--pb-tablet)}.gps-541099466938123090.gps.gpsil [style*="--pl-tablet:"]{padding-left:var(--pl-tablet)}.gps-541099466938123090.gps.gpsil [style*="--pr-tablet:"]{padding-right:var(--pr-tablet)}.gps-541099466938123090.gps.gpsil [style*="--pt-tablet:"]{padding-top:var(--pt-tablet)}.gps-541099466938123090.gps.gpsil [style*="--ta-tablet:"]{text-align:var(--ta-tablet)}.gps-541099466938123090.gps.gpsil [style*="--w-tablet:"]{width:var(--w-tablet)}.gps-541099466938123090.gps.gpsil [style*="--line-clamp-tablet:"]{-webkit-box-orient:vertical;-webkit-line-clamp:var(--line-clamp-tablet);display:-webkit-box;overflow:hidden}}@media only screen and (max-width:767px){.gps-541099466938123090.gps.gpsil [style*="--aspect-mobile:"]{aspect-ratio:var(--aspect-mobile)}.gps-541099466938123090.gps.gpsil [style*="--bga-mobile:"]{background-attachment:var(--bga-mobile)}.gps-541099466938123090.gps.gpsil [style*="--bgc-mobile:"]{background-color:var(--bgc-mobile)}.gps-541099466938123090.gps.gpsil [style*="--bgi-mobile:"]{background-image:var(--bgi-mobile)}.gps-541099466938123090.gps.gpsil [style*="--bgp-mobile:"]{background-position:var(--bgp-mobile)}.gps-541099466938123090.gps.gpsil [style*="--bgr-mobile:"]{background-repeat:var(--bgr-mobile)}.gps-541099466938123090.gps.gpsil [style*="--bgs-mobile:"]{background-size:var(--bgs-mobile)}.gps-541099466938123090.gps.gpsil [style*="--bblr-mobile:"]{border-bottom-left-radius:var(--bblr-mobile)}.gps-541099466938123090.gps.gpsil [style*="--bbrr-mobile:"]{border-bottom-right-radius:var(--bbrr-mobile)}.gps-541099466938123090.gps.gpsil [style*="--btlr-mobile:"]{border-top-left-radius:var(--btlr-mobile)}.gps-541099466938123090.gps.gpsil [style*="--btrr-mobile:"]{border-top-right-radius:var(--btrr-mobile)}.gps-541099466938123090.gps.gpsil [style*="--cg-mobile:"]{-moz-column-gap:var(--cg-mobile);column-gap:var(--cg-mobile)}.gps-541099466938123090.gps.gpsil [style*="--size-mobile:"]{font-size:var(--size-mobile)}.gps-541099466938123090.gps.gpsil [style*="--gtc-mobile:"]{grid-template-columns:var(--gtc-mobile)}.gps-541099466938123090.gps.gpsil [style*="--h-mobile:"]{height:var(--h-mobile)}.gps-541099466938123090.gps.gpsil [style*="--jc-mobile:"]{justify-content:var(--jc-mobile)}.gps-541099466938123090.gps.gpsil [style*="--lh-mobile:"]{line-height:var(--lh-mobile)}.gps-541099466938123090.gps.gpsil [style*="--mb-mobile:"]{margin-bottom:var(--mb-mobile)}.gps-541099466938123090.gps.gpsil [style*="--mr-mobile:"]{margin-right:var(--mr-mobile)}.gps-541099466938123090.gps.gpsil [style*="--minw-mobile:"]{min-width:var(--minw-mobile)}.gps-541099466938123090.gps.gpsil [style*="--op-mobile:"]{opacity:var(--op-mobile)}.gps-541099466938123090.gps.gpsil [style*="--pc-mobile:"]{place-content:var(--pc-mobile)}.gps-541099466938123090.gps.gpsil [style*="--pb-mobile:"]{padding-bottom:var(--pb-mobile)}.gps-541099466938123090.gps.gpsil [style*="--pl-mobile:"]{padding-left:var(--pl-mobile)}.gps-541099466938123090.gps.gpsil [style*="--pr-mobile:"]{padding-right:var(--pr-mobile)}.gps-541099466938123090.gps.gpsil [style*="--pt-mobile:"]{padding-top:var(--pt-mobile)}.gps-541099466938123090.gps.gpsil [style*="--ta-mobile:"]{text-align:var(--ta-mobile)}.gps-541099466938123090.gps.gpsil [style*="--w-mobile:"]{width:var(--w-mobile)}.gps-541099466938123090.gps.gpsil [style*="--line-clamp-mobile:"]{-webkit-box-orient:vertical;-webkit-line-clamp:var(--line-clamp-mobile);display:-webkit-box;overflow:hidden}}.gps-541099466938123090 .gp-g-heading-3{font-family:var(--g-h3-ff);font-size:var(--g-h3-size);font-style:var(--g-h3-fs);font-weight:var(--g-h3-weight);letter-spacing:var(--g-h3-ls);line-height:var(--g-h3-lh)}.gps-541099466938123090 .gp-g-paragraph-1{font-family:var(--g-p1-ff);font-size:var(--g-p1-size);font-style:var(--g-p1-fs);font-weight:var(--g-p1-weight);letter-spacing:var(--g-p1-ls);line-height:var(--g-p1-lh)}.gps-541099466938123090 .gp-relative{position:relative}.gps-541099466938123090 .gp-z-1{z-index:1}.gps-541099466938123090 .gp-mx-auto{margin-left:auto;margin-right:auto}.gps-541099466938123090 .gp-mb-0{margin-bottom:0}.gps-541099466938123090 .gp-flex{display:flex}.gps-541099466938123090 .gp-inline-flex{display:inline-flex}.gps-541099466938123090 .gp-grid{display:grid}.gps-541099466938123090 .gp-contents{display:contents}.gps-541099466938123090 .\!gp-hidden{display:none!important}.gps-541099466938123090 .gp-hidden{display:none}.gps-541099466938123090 .gp-h-auto{height:auto}.gps-541099466938123090 .gp-h-full{height:100%}.gps-541099466938123090 .gp-w-full{width:100%}.gps-541099466938123090 .gp-max-w-full{max-width:100%}.gps-541099466938123090 .gp-flex-none{flex:none}.gps-541099466938123090 .gp-grid-rows-\[1fr\]{grid-template-rows:1fr}.gps-541099466938123090 .gp-flex-col{flex-direction:column}.gps-541099466938123090 .gp-items-center{align-items:center}.gps-541099466938123090 .gp-justify-center{justify-content:center}.gps-541099466938123090 .gp-gap-y-0{row-gap:0}.gps-541099466938123090 .gp-overflow-hidden{overflow:hidden}.gps-541099466938123090 .gp-break-words{overflow-wrap:break-word}.gps-541099466938123090 .gp-rounded-none{border-radius:0}.gps-541099466938123090 .gp-text-center{text-align:center}.gps-541099466938123090 .gp-leading-\[0\]{line-height:0}.gps-541099466938123090 .gp-text-g-line-3{color:var(--g-c-line-3)}.gps-541099466938123090 .gp-text-g-text-3{color:var(--g-c-text-3)}.gps-541099466938123090 .gp-no-underline{text-decoration-line:none}.gps-541099466938123090 .gp-transition-colors{transition-duration:.15s;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke;transition-timing-function:cubic-bezier(.4,0,.2,1)}.gps-541099466938123090 .gp-duration-200{transition-duration:.2s}.gps-541099466938123090 .gp-duration-300{transition-duration:.3s}.gps-541099466938123090 .gp-ease-in-out{transition-timing-function:cubic-bezier(.4,0,.2,1)}.gps-541099466938123090 .disabled\:gp-btn-disabled:disabled{cursor:default}.gps-541099466938123090 .disabled\:gp-pointer-events-none:disabled{pointer-events:none}.gps-541099466938123090 .disabled\:gp-opacity-30:disabled{opacity:.3}@media (hover:hover) and (pointer:fine){.gps-541099466938123090 .gp-group\/button:hover .group-hover\/button\:\!gp-text-inherit{color:inherit!important}}.gps-541099466938123090 .gp-group\/button:active .group-active\/button\:\!gp-text-inherit{color:inherit!important}.gps-541099466938123090 .gp-group\/button[data-state=loading] .group-data-\[state\=loading\]\/button\:gp-invisible{visibility:hidden}@media (max-width:1024px){.gps-541099466938123090 .tablet\:\!gp-hidden{display:none!important}.gps-541099466938123090 .tablet\:gp-hidden{display:none}.gps-541099466938123090 .tablet\:gp-h-auto{height:auto}.gps-541099466938123090 .tablet\:gp-flex-none{flex:none}}@media (max-width:767px){.gps-541099466938123090 .mobile\:\!gp-hidden{display:none!important}.gps-541099466938123090 .mobile\:gp-hidden{display:none}.gps-541099466938123090 .mobile\:gp-h-auto{height:auto}.gps-541099466938123090 .mobile\:gp-flex-none{flex:none}}.gps-541099466938123090 .\[\&\>svg\]\:\!gp-h-\[var\(--height-desktop\)\]>svg{height:var(--height-desktop)!important}.gps-541099466938123090 .\[\&\>svg\]\:\!gp-w-auto>svg{width:auto!important}@media (max-width:1024px){.gps-541099466938123090 .tablet\:\[\&\>svg\]\:\!gp-h-\[var\(--height-tablet\)\]>svg{height:var(--height-tablet)!important}}@media (max-width:767px){.gps-541099466938123090 .mobile\:\[\&\>svg\]\:\!gp-h-\[var\(--height-mobile\)\]>svg{height:var(--height-mobile)!important}}.gps-541099466938123090 .\[\&_\*\]\:gp-max-w-full *{max-width:100%}.gps-541099466938123090 .\[\&_p\]\:gp-inline p{display:inline}.gps-541099466938123090 .\[\&_p\]\:gp-whitespace-pre-line p{white-space:pre-line}.gps-541099466938123090 .\[\&_p\]\:after\:gp-whitespace-pre-wrap p:after{content:var(--tw-content);white-space:pre-wrap}.gps-541099466938123090 .\[\&_p\]\:after\:gp-content-\[\'\\A\'\] p:after{--tw-content:"\A";content:var(--tw-content)}</style>
+
+       
+      
+            <section
+              class="gp-mx-auto gp-max-w-full {% if section.settings.section_preload == "false" %}gps-lazy {% endif %}"
+              style="--w:100%;--w-tablet:100%;--w-mobile:100%;--pl:0px;--pl-tablet:0px;--pl-mobile:0px;--pr:0px;--pr-tablet:0px;--pr-mobile:0px"
+            >
+              
+    <div
+      id="gSUakjpzb8" data-id="gSUakjpzb8"
+        style="--bs:solid;--bw:0px;--bc:#121212;--shadow:none;--d:grid;--d-mobile:grid;--d-tablet:grid;--op:100%;--pt:0px;--pb:0px;--cg:32px;--pc:start;--gtc:minmax(0, 12fr);--gtc-mobile:minmax(0, 12fr);--w:100%;--w-tablet:100%;--w-mobile:100%;--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll"
+        class="gSUakjpzb8 gp-mx-auto gp-mb-0 gp-grid gp-max-w-full gp-gap-y-0 gp-transition-colors gp-duration-200 gp-ease-in-out [&_*]:gp-max-w-full gp-grid-rows-[1fr]"
+    >
+    <div
+      label="Block" tag="Col" type="component"
+      style="--jc:start"
+      class="gZzr1BI86c gp-relative gp-flex gp-flex-col"
+    >
+      
+       
+      
+    <div
+      parentTag="Col" id="g1G9jxTbId" data-id="g1G9jxTbId"
+        style="--blockPadding:base;--bs:none;--bw:1px 1px 1px 1px;--bc:#121212;--shadow:none;--d:grid;--d-mobile:grid;--d-tablet:grid;--op:100%;--pt:0px;--pb:0px;--cg:32px;--pc:start;--gtc:minmax(0, 12fr);--w:100%;--w-tablet:100%;--w-mobile:100%;--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll"
+        class="g1G9jxTbId gp-mx-auto gp-mb-0 gp-grid gp-max-w-full gp-gap-y-0 gp-transition-colors gp-duration-200 gp-ease-in-out [&_*]:gp-max-w-full gp-grid-rows-[1fr]"
+    >
+    <div
+      label="Block" tag="Col" type="component"
+      style="--jc:start"
+      class="gv6z8-yFL6 gp-relative gp-flex gp-flex-col"
+    >
+      
+       
+      
+    <div
+      parentTag="Col" id="gAzVfHfE9y" data-id="gAzVfHfE9y"
+        style="--bs:none;--bw:1px 1px 1px 1px;--bc:#121212;--shadow:none;--d:grid;--d-mobile:grid;--d-tablet:grid;--op:100%;--op-mobile:100%;--op-tablet:100%;--pos:static;--mb:0px;--cg:0px;--pc:start;--gtc:minmax(0, 3fr) minmax(0, 6fr) minmax(0, 3fr);--gtc-mobile:minmax(0, 12fr);--w:100%;--w-tablet:var(--g-ct-w, 100%);--w-mobile:var(--g-ct-w, 100%);--bgc:#F3F3F3;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll"
+        class="gAzVfHfE9y gp-mx-auto gp-mb-0 gp-grid gp-max-w-full gp-gap-y-0 gp-transition-colors gp-duration-200 gp-ease-in-out [&_*]:gp-max-w-full gp-grid-rows-[1fr]"
+    >
+    <div
+      label="Block" tag="Col" type="component"
+      style="--jc:center;--jc-tablet:center;--o-tablet:0"
+      class="gF6suHxsoJ gp-relative gp-flex gp-flex-col"
+    >
+      
+       
+      
+    <div
+      parentTag="Col" id="gBRY_j1fl8" data-id="gBRY_j1fl8"
+        style="--bs:solid;--bw:0px;--bc:#121212;--shadow:none;--d:grid;--d-mobile:grid;--d-tablet:grid;--op:100%;--cg:0px;--pc:start;--gtc:minmax(0, 12fr);--gtc-mobile:minmax(0, 12fr);--w:var(--g-ct-w, 1200px);--w-tablet:var(--g-ct-w, 100%);--w-mobile:var(--g-ct-w, 100%);--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll"
+        class="gBRY_j1fl8 gp-mx-auto gp-mb-0 gp-grid gp-max-w-full gp-gap-y-0 gp-transition-colors gp-duration-200 gp-ease-in-out [&_*]:gp-max-w-full gp-grid-rows-[1fr]"
+    >
+    <div
+      label="Block" tag="Col" type="component"
+      style="--jc:end"
+      class="gl3JSJxgcY gp-relative gp-flex gp-flex-col"
+    >
+      <div
+    
+     data-id="gyZIgQZvWM"
+    role="presentation"
+    class="gp-group/image gyZIgQZvWM gp-flex-none gp-h-auto mobile:gp-flex-none mobile:gp-h-auto tablet:gp-flex-none tablet:gp-h-auto"
+    style="--bs:none;--bw:0px 1px 1px 0px;--bc:#E0E0E0;--shadow:none;--d:block;--d-mobile:none;--d-tablet:block;--op:100%;--op-mobile:100%;--ta:left"
+    >
+      <div
+        class="pointer-events-auto gp-h-full gp-flex"
+        
+        class="gp-h-full gp-w-full"
+        style="--shadow:none;border-radius:inherit;--jc:left"
+      >
+        
+  <picture style="border-radius: inherit" class="gp-contents">
+  
+      <source media="(max-width: 767px)" data-srcSet="{{ "gempages_490697560084710257-16f23f25-a31e-469d-ac0f-0e8d4ba55b0d.png" | file_url }}" srcset="{{ "gempages_490697560084710257-16f23f25-a31e-469d-ac0f-0e8d4ba55b0d.png" | file_url }}" />
+      <source media="(max-width: 1024px)" data-srcSet="{{ "gempages_490697560084710257-16f23f25-a31e-469d-ac0f-0e8d4ba55b0d.png" | file_url }}" srcset="{{ "gempages_490697560084710257-16f23f25-a31e-469d-ac0f-0e8d4ba55b0d.png" | file_url }}" />
+      <img
+        
+        class="gp-h-full gp-max-w-full gp-flex"
+        src="{{ "gempages_490697560084710257-16f23f25-a31e-469d-ac0f-0e8d4ba55b0d.png" | file_url }}"
+        data-src="{{ "gempages_490697560084710257-16f23f25-a31e-469d-ac0f-0e8d4ba55b0d.png" | file_url }}"
+        width="100%"
+        alt=""
+        style="--aspect:450/300;--aspect-tablet:450/300;--aspect-mobile:450/300;--objf:cover;--w:450px;--w-tablet:450px;--w-mobile:450px;--h:auto;--h-tablet:auto;--h-mobile:auto"
+      />
+    
+  </picture>
+      </div>
+  </div>
+      <style id="custom-css-gyZIgQZvWM">
+        .gyZIgQZvWM {
+
+}
+.gyZIgQZvWM > figure > img {
+
+}
+      </style>
+    <div
+    
+     data-id="guZ-tk00lU"
+    role="presentation"
+    class="gp-group/image guZ-tk00lU gp-flex-none gp-h-auto mobile:gp-flex-none mobile:gp-h-auto tablet:gp-flex-none tablet:gp-h-auto"
+    style="--bs:none;--bw:0px 0px 0px 1px;--bc:#E0E0E0;--shadow:none;--d:block;--d-mobile:none;--d-tablet:block;--op:100%;--op-mobile:100%;--ta:left"
+    >
+      <div
+        class="pointer-events-auto gp-h-full gp-flex"
+        
+        class="gp-h-full gp-w-full"
+        style="--shadow:none;border-radius:inherit;--jc:left"
+      >
+        
+  <picture style="border-radius: inherit" class="gp-contents">
+  
+      <source media="(max-width: 767px)" data-srcSet="{{ "gempages_490697560084710257-0d9dbfc2-f632-4ae5-a4da-f57a4f078168.png" | file_url }}" srcset="{{ "gempages_490697560084710257-0d9dbfc2-f632-4ae5-a4da-f57a4f078168.png" | file_url }}" />
+      <source media="(max-width: 1024px)" data-srcSet="{{ "gempages_490697560084710257-0d9dbfc2-f632-4ae5-a4da-f57a4f078168.png" | file_url }}" srcset="{{ "gempages_490697560084710257-0d9dbfc2-f632-4ae5-a4da-f57a4f078168.png" | file_url }}" />
+      <img
+        
+        class="gp-h-full gp-max-w-full gp-flex"
+        src="{{ "gempages_490697560084710257-0d9dbfc2-f632-4ae5-a4da-f57a4f078168.png" | file_url }}"
+        data-src="{{ "gempages_490697560084710257-0d9dbfc2-f632-4ae5-a4da-f57a4f078168.png" | file_url }}"
+        width="100%"
+        alt=""
+        style="--aspect:450/300;--aspect-tablet:450/300;--aspect-mobile:450/300;--objf:cover;--w:450px;--w-tablet:450px;--w-mobile:450px;--h:auto;--h-tablet:auto;--h-mobile:auto"
+      />
+    
+  </picture>
+      </div>
+  </div>
+      <style id="custom-css-guZ-tk00lU">
+        .guZ-tk00lU {
+
+}
+.guZ-tk00lU > figure > img {
+
+}
+      </style>
+    
+    </div>
+    </div>
+   
+    
+    </div><div
+      label="Block" tag="Col" type="component"
+      style="--jc:center;--jc-tablet:center;--o-tablet:1"
+      class="gOseDG10ga gp-relative gp-flex gp-flex-col"
+    >
+      
+       
+      
+    <div
+      parentTag="Col" id="gDBt2jmdjS" data-id="gDBt2jmdjS"
+        style="--bs:none;--bw:1px 1px 1px 1px;--bc:#121212;--shadow:none;--d:grid;--d-mobile:grid;--d-tablet:grid;--op:100%;--op-mobile:100%;--op-tablet:100%;--mr:auto;--pt:32px;--pl:0px;--pb:100px;--pr:0px;--mr-mobile:auto;--pt-mobile:20px;--pl-mobile:12px;--pb-mobile:20px;--pr-mobile:12px;--ml-tablet:1px;--mr-tablet:auto;--pt-tablet:32px;--pl-tablet:10px;--pb-tablet:32px;--pr-tablet:10px;--cg:8px;--pc:center;--pc-mobile:center;--gtc:minmax(0, auto);--gtc-mobile:minmax(0, auto);--w:900px;--w-tablet:var(--g-ct-w, 100%);--w-mobile:var(--g-ct-w, 100%);--bgc:transparent;--bgc-mobile:transparent;--bgi:url();--bgi-mobile:url({{ "gempages_490697560084710257-ee305682-102d-482d-9877-30b57cc8db9e.png" | file_url }});--bgp:50% 50%;--bgp-mobile:100% 50%;--bgs:cover;--bgs-mobile:cover;--bgr:no-repeat;--bgr-mobile:no-repeat;--bga:scroll;--bga-mobile:scroll"
+        class="gDBt2jmdjS gp-mx-auto gp-mb-0 gp-grid gp-max-w-full gp-gap-y-0 gp-transition-colors gp-duration-200 gp-ease-in-out [&_*]:gp-max-w-full gp-grid-rows-[1fr]"
+    >
+    <div
+      label="Block" tag="Col" type="component"
+      style="--jc:start"
+      class="gf-Mbk562c gp-relative gp-flex gp-flex-col"
+    >
+      
+       
+      
+    <div
+      parentTag="Col" id="g2Xx3DvjOX" data-id="g2Xx3DvjOX"
+        style="--bs:none;--bw:1px 1px 1px 1px;--bc:#121212;--shadow:none;--d:grid;--d-mobile:grid;--d-tablet:grid;--op:100%;--op-mobile:100%;--mb:0px;--mb-mobile:7px;--mb-tablet:0px;--cg:12px;--cg-mobile:10px;--pc:end;--pc-tablet:center;--pc-mobile:center;--gtc:minmax(0, auto);--gtc-mobile:minmax(0, auto);--w:var(--g-ct-w, 1200px);--w-tablet:var(--g-ct-w, 100%);--w-mobile:var(--g-ct-w, 100%);--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll"
+        class="g2Xx3DvjOX gp-mx-auto gp-mb-0 gp-grid gp-max-w-full gp-gap-y-0 gp-transition-colors gp-duration-200 gp-ease-in-out [&_*]:gp-max-w-full gp-grid-rows-[1fr]"
+    >
+    <div
+      label="Block" tag="Col" type="component"
+      style="--jc:end"
+      class="giO9nlHsBd gp-relative gp-flex gp-flex-col"
+    >
+      <div
+    
+     data-id="gHkphNPFcm"
+    role="presentation"
+    class="gp-group/image gHkphNPFcm gp-flex-none gp-h-auto mobile:gp-flex-none mobile:gp-h-auto tablet:gp-flex-none tablet:gp-h-auto"
+    style="--bs:none;--bw:1px 1px 1px 1px;--bc:#121212;--shadow:none;--d:block;--d-mobile:none;--d-tablet:block;--op:100%;--mb:0px;--pr:0px;--mb-tablet:0px;--pr-tablet:40px;--ta:right;--ta-tablet:center;--ta-mobile:right"
+    >
+      <div
+        class="pointer-events-auto gp-h-full gp-flex"
+        
+        class="gp-h-full gp-w-full"
+        style="--shadow:none;border-radius:inherit;--jc:right;--jc-tablet:center;--jc-mobile:right"
+      >
+        
+  <picture style="border-radius: inherit" class="gp-contents">
+  
+      <source media="(max-width: 767px)" data-srcSet="{{ "gempages_490697560084710257-4f7d649c-5908-498b-8913-cf0807ada596.png" | file_url }}" srcset="{{ "gempages_490697560084710257-4f7d649c-5908-498b-8913-cf0807ada596.png" | file_url }}" />
+      <source media="(max-width: 1024px)" data-srcSet="{{ "gempages_490697560084710257-4f7d649c-5908-498b-8913-cf0807ada596.png" | file_url }}" srcset="{{ "gempages_490697560084710257-4f7d649c-5908-498b-8913-cf0807ada596.png" | file_url }}" />
+      <img
+        
+        class="gp-h-full gp-max-w-full gp-flex"
+        src="{{ "gempages_490697560084710257-4f7d649c-5908-498b-8913-cf0807ada596.png" | file_url }}"
+        data-src="{{ "gempages_490697560084710257-4f7d649c-5908-498b-8913-cf0807ada596.png" | file_url }}"
+        width="100%"
+        alt=""
+        style="--aspect:100/100;--aspect-tablet:100/100;--aspect-mobile:100/100;--objf:cover;--w:180px;--w-tablet:132px;--w-mobile:132px;--h:auto;--h-tablet:auto;--h-mobile:auto;--b:none;--bc:#000000;--bw:1px 1px 1px 1px;--bblr:999999px;--bbrr:999999px;--btlr:999999px;--btrr:999999px;--radiusType:custom;--shadow:none"
+      />
+    
+  </picture>
+      </div>
+  </div>
+       
+      
+    <div
+      parentTag="Col" id="gihbu7ZoiW" data-id="gihbu7ZoiW"
+        style="--bs:none;--bw:1px 1px 1px 1px;--bc:#121212;--shadow:none;--d:grid;--d-mobile:grid;--d-tablet:grid;--op:100%;--cg:8px;--pc:start;--gtc:minmax(0, 12fr);--gtc-mobile:minmax(0, 12fr);--w:var(--g-ct-w, 1200px);--w-tablet:var(--g-ct-w, 100%);--w-mobile:var(--g-ct-w, 100%);--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll"
+        class="gihbu7ZoiW gp-mx-auto gp-mb-0 gp-grid gp-max-w-full gp-gap-y-0 gp-transition-colors gp-duration-200 gp-ease-in-out [&_*]:gp-max-w-full gp-grid-rows-[1fr]"
+    >
+    <div
+      label="Block" tag="Col" type="component"
+      style="--jc:start"
+      class="gW2DCPTG5F gp-relative gp-flex gp-flex-col"
+    >
+      
+  {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+  <gp-text data-id="g71_JxO4xb">
+    <div
+      parentTag="Col"
+        class="g71_JxO4xb "
+        style="--ta:left;--bs:solid;--bw:0px;--bc:#121212;--shadow:none;--d:block;--d-mobile:none;--d-tablet:block;--op:100%"
+      >
+      <div class="gp-flex" style="--jc:left">
+        <div
+          
+          data-gp-text
+          class="[&_p]:gp-inline [&_p]:after:gp-whitespace-pre-wrap [&_p]:after:gp-content-['\A'] gp-text"
+          style="--w:100%;--w-tablet:100%;--w-mobile:100%;--ta:center;--line-clamp:unset;--line-clamp-tablet:unset;--line-clamp-mobile:unset;--fs:normal;--ff:var(--g-font-Inter, 'Inter'), var(--g-font-body, body);--weight:400;--ls:normal;--size:13px;--size-tablet:13px;--size-mobile:12px;--lh:130%;--lh-tablet:130%;--lh-mobile:130%;--c:#131313;word-break:break-word;--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll;overflow:hidden"
+        >{{ section.settings.gg71_JxO4xb_text | replace: '$locationOrigin', locationOrigin }}</div>
+      </div>
+    </div>
+    </gp-text>
+    
+      <style id="custom-css-g71_JxO4xb">
+        .g71_JxO4xb {
+
+}
+.g71_JxO4xb p {
+
+}
+      </style>
+    
+    </div>
+    </div>
+   
+    
+    </div>
+    </div>
+   
+    
+  {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+  <gp-text data-id="gytfRtob_U">
+    <div
+      parentTag="Col"
+        class="gytfRtob_U "
+        style="--ta:left;--bs:none;--bw:1px 1px 1px 1px;--bc:#121212;--shadow:none;--d:block;--d-mobile:none;--d-tablet:block;--op:100%;--op-mobile:100%;--op-tablet:100%;--mb:0px;--mb-mobile:10px;--mb-tablet:12px;--pl-tablet:0px;--pr-tablet:0px"
+      >
+      <div class="gp-flex" style="--jc:left">
+        <h2
+          
+          data-gp-text
+          class="[&_p]:gp-inline [&_p]:after:gp-whitespace-pre-wrap [&_p]:after:gp-content-['\A'] gp-g-heading-3 gp-text"
+          style="--w:100%;--w-tablet:100%;--w-mobile:100%;--ta:center;--ta-mobile:center;--size:56px;--size-tablet:52px;--size-mobile:46px;--weight:bold;--c:#242424;--tt:none;word-break:break-word;--bgc:#00000000;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll;overflow:hidden"
+        >{{ section.settings.ggytfRtob_U_text | replace: '$locationOrigin', locationOrigin }}</h2>
+      </div>
+    </div>
+    </gp-text>
+    
+       
+      
+    <div
+      parentTag="Col" id="giFET17VWY" data-id="giFET17VWY"
+        style="--bs:none;--bw:1px 1px 1px 1px;--bc:#121212;--shadow:none;--d:grid;--d-mobile:none;--d-tablet:grid;--op:100%;--mb:12px;--cg:8px;--pc:center;--gtc:minmax(0, auto) minmax(0, auto) minmax(0, auto);--gtc-mobile:minmax(0, auto) minmax(0, auto) minmax(0, auto);--w:var(--g-ct-w, 1200px);--w-tablet:var(--g-ct-w, 100%);--w-mobile:var(--g-ct-w, 100%);--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll"
+        class="giFET17VWY gp-mx-auto gp-mb-0 gp-grid gp-max-w-full gp-gap-y-0 gp-transition-colors gp-duration-200 gp-ease-in-out [&_*]:gp-max-w-full gp-grid-rows-[1fr]"
+    >
+    <div
+      label="Block" tag="Col" type="component"
+      style="--jc:center"
+      class="gFp48n5nYj gp-relative gp-flex gp-flex-col"
+    >
+      
+  {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+  <gp-text data-id="gUVxgmBqLK">
+    <div
+      parentTag="Col"
+        class="gUVxgmBqLK "
+        style="--ta:left;--bs:none;--bw:1px 1px 1px 1px;--bc:#121212;--shadow:none;--d:block;--d-mobile:block;--d-tablet:block;--op:100%"
+      >
+      <div class="gp-flex" style="--jc:left">
+        <div
+          
+          data-gp-text
+          class="[&_p]:gp-inline [&_p]:after:gp-whitespace-pre-wrap [&_p]:after:gp-content-['\A'] gp-g-paragraph-1 gp-text"
+          style="--w:100%;--w-tablet:100%;--w-mobile:100%;--ta:left;--ta-tablet:center;--line-clamp:unset;--line-clamp-tablet:unset;--line-clamp-mobile:unset;--size:20px;--size-tablet:16px;--size-mobile:14px;--c:var(--g-c-text-1, text-1);word-break:break-word;--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll;overflow:hidden"
+        >{{ section.settings.ggUVxgmBqLK_text | replace: '$locationOrigin', locationOrigin }}</div>
+      </div>
+    </div>
+    </gp-text>
+    
+    </div><div
+      label="Block" tag="Col" type="component"
+      style="--jc:center"
+      class="gREtw9aZKX gp-relative gp-flex gp-flex-col"
+    >
+      
+  <div
+      
+      style="--bs:none;--bw:1px 1px 1px 1px;--bc:#121212;--shadow:none;--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--mb:0px;--ta:left"
+      class="gp-leading-[0] gbFuKcE_NS"
+    >
+      <div 
+      data-id="gbFuKcE_NS"
+      class="icon-wrapper gp-inline-flex gp-overflow-hidden"
+      style="--bs:none;--bw:1px 1px 1px 1px;--bc:#000000"
+      >
+      <div
+      
+    >
+      <span
+        style="--c:var(--g-c-line-3, line-3);--t:rotate(0deg);--w:20px;--w-tablet:20px;--w-mobile:20px;--h:20px;--h-tablet:20px;--h-mobile:20px;--minw:20px;--minw-tablet:20px;--minw-mobile:20px;--height-desktop:20px;--height-tablet:20px;--height-mobile:20px"
+        class="gp-inline-flex gp-items-center gp-justify-center gp-overflow-hidden [&>svg]:!gp-h-[var(--height-desktop)] [&>svg]:!gp-w-auto tablet:[&>svg]:!gp-h-[var(--height-tablet)] mobile:[&>svg]:!gp-h-[var(--height-mobile)] gp-text-g-line-3"
+      ><svg height="20" width="20" xmlns="http://www.w3.org/2000/svg"  viewBox="0 0 256 256" fill="currentColor" data-id="508817580801655144">
+              <path fill="currentColor" strokeLinecap="round" strokeLinejoin="round" fill="currentColor" d="M140,24V232a12,12,0,0,1-24,0V24a12,12,0,0,1,24,0Z" /></svg></span>
+    </div>
+      </div>
+    </div>
+    
+    </div><div
+      label="Block" tag="Col" type="component"
+      style="--jc:center"
+      class="g9h1rWA71n gp-relative gp-flex gp-flex-col"
+    >
+      
+  {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+  <gp-text data-id="gTXretMQMn">
+    <div
+      parentTag="Col"
+        class="gTXretMQMn "
+        style="--ta:left;--bs:none;--bw:1px 1px 1px 1px;--bc:#121212;--shadow:none;--d:block;--d-mobile:block;--d-tablet:block;--op:100%"
+      >
+      <div class="gp-flex" style="--jc:left">
+        <div
+          
+          data-gp-text
+          class="[&_p]:gp-inline [&_p]:after:gp-whitespace-pre-wrap [&_p]:after:gp-content-['\A'] gp-g-paragraph-1 gp-text"
+          style="--w:100%;--w-tablet:100%;--w-mobile:100%;--ta:left;--ta-tablet:center;--line-clamp:unset;--line-clamp-tablet:unset;--line-clamp-mobile:unset;--size:20px;--size-tablet:16px;--size-mobile:14px;--c:var(--g-c-text-1, text-1);word-break:break-word;--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll;overflow:hidden"
+        >{{ section.settings.ggTXretMQMn_text | replace: '$locationOrigin', locationOrigin }}</div>
+      </div>
+    </div>
+    </gp-text>
+    
+    </div>
+    </div>
+   
+    
+  {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+  <gp-text data-id="gHP9BWc5fP">
+    <div
+      parentTag="Col"
+        class="gHP9BWc5fP "
+        style="--ta:left;--bs:none;--bw:1px 1px 1px 1px;--bc:#121212;--shadow:none;--d:none;--d-mobile:block;--d-tablet:none;--op:100%;--mb:12px;--mb-mobile:0px"
+      >
+      <div class="gp-flex" style="--jc:left">
+        <div
+          
+          data-gp-text
+          class="[&_p]:gp-inline [&_p]:after:gp-whitespace-pre-wrap [&_p]:after:gp-content-['\A'] gp-g-paragraph-1 gp-text"
+          style="--w:100%;--w-tablet:100%;--w-mobile:100%;--ta:left;--ta-mobile:center;--line-clamp:unset;--line-clamp-tablet:unset;--line-clamp-mobile:unset;--size:16px;--size-tablet:16px;--size-mobile:12px;--c:#FFFFFF;word-break:break-word;--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll;overflow:hidden"
+        >{{ section.settings.ggHP9BWc5fP_text | replace: '$locationOrigin', locationOrigin }}</div>
+      </div>
+    </div>
+    </gp-text>
+    
+  {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+  <gp-text data-id="gRg8dUjv2R">
+    <div
+      parentTag="Col"
+        class="gRg8dUjv2R "
+        style="--ta:left;--bs:none;--bw:1px 1px 1px 1px;--bc:#121212;--shadow:none;--d:none;--d-mobile:block;--d-tablet:none;--op:100%;--op-mobile:100%;--mb-mobile:4px"
+      >
+      <div class="gp-flex" style="--jc:left">
+        <div
+          
+          data-gp-text
+          class="[&_p]:gp-inline [&_p]:after:gp-whitespace-pre-wrap [&_p]:after:gp-content-['\A'] gp-text"
+          style="--w:100%;--w-tablet:100%;--w-mobile:100%;--ts:2.4492935982947064e-16px 4px 8px rgba(0, 0, 0, 0.25);--ta:center;--ta-mobile:center;--line-clamp:unset;--line-clamp-tablet:unset;--line-clamp-mobile:unset;--ff:var(--g-font-Poppins, 'Poppins'), var(--g-font-heading, heading);--size:52px;--size-tablet:52px;--size-mobile:24px;--lh:130%;--lh-tablet:130%;--lh-mobile:130%;--weight:bold;--c:#FFFFFF;word-break:break-word;--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll;overflow:hidden"
+        >{{ section.settings.ggRg8dUjv2R_text | replace: '$locationOrigin', locationOrigin }}</div>
+      </div>
+    </div>
+    </gp-text>
+    
+       
+      
+    <div
+      parentTag="Col" id="gdnzUoQ09-" data-id="gdnzUoQ09-"
+        style="--bs:none;--bw:1px 1px 1px 1px;--bc:#121212;--shadow:none;--d:none;--d-mobile:grid;--d-tablet:none;--op:100%;--bblr-mobile:8px;--bbrr-mobile:8px;--btlr-mobile:8px;--btrr-mobile:8px;--mb-mobile:0px;--pt-mobile:4px;--cg:8px;--pc:start;--pc-mobile:center;--gtc:minmax(0, 12fr);--gtc-mobile:minmax(0, auto);--w:var(--g-ct-w, 1200px);--w-tablet:var(--g-ct-w, 100%);--w-mobile:var(--g-ct-w, 100%);--bgc:transparent;--bgc-mobile:rgba(18, 18, 18, 0.6);--bgi:url();--bgi-mobile:url();--bgp:50% 50%;--bgp-mobile:50% 50%;--bgs:cover;--bgs-mobile:cover;--bgr:no-repeat;--bgr-mobile:no-repeat;--bga:scroll;--bga-mobile:scroll"
+        class="gdnzUoQ09- gp-mx-auto gp-mb-0 gp-grid gp-max-w-full gp-gap-y-0 gp-transition-colors gp-duration-200 gp-ease-in-out [&_*]:gp-max-w-full gp-grid-rows-[1fr]"
+    >
+    <div
+      label="Block" tag="Col" type="component"
+      style="--jc:start"
+      class="gk4GmQtZXC gp-relative gp-flex gp-flex-col"
+    >
+      
+       
+      
+    <div
+      parentTag="Col" id="gCNRFN8gXF" data-id="gCNRFN8gXF"
+        style="--bs:none;--bw:1px 1px 1px 1px;--bc:#121212;--shadow:none;--d:grid;--d-mobile:grid;--d-tablet:grid;--op:100%;--mb-mobile:0px;--cg:8px;--cg-mobile:8px;--pc:start;--pc-mobile:center;--gtc:minmax(0, 4fr) minmax(0, 4fr) minmax(0, 4fr);--gtc-tablet:minmax(0, 4fr) minmax(0, 4fr) minmax(0, 4fr);--gtc-mobile:minmax(0, auto) minmax(0, auto) minmax(0, auto);--w:var(--g-ct-w, 1200px);--w-tablet:var(--g-ct-w, 100%);--w-mobile:var(--g-ct-w, 100%);--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll"
+        class="gCNRFN8gXF gp-mx-auto gp-mb-0 gp-grid gp-max-w-full gp-gap-y-0 gp-transition-colors gp-duration-200 gp-ease-in-out [&_*]:gp-max-w-full gp-grid-rows-[1fr]"
+    >
+    <div
+      label="Block" tag="Col" type="component"
+      style="--jc:start;--jc-mobile:center"
+      class="gLXpnKEhnQ gp-relative gp-flex gp-flex-col"
+    >
+      
+  {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+  <gp-text data-id="g0UEkOijKk">
+    <div
+      parentTag="Col"
+        class="g0UEkOijKk "
+        style="--ta:left;--bs:none;--bw:1px 1px 1px 1px;--bc:#121212;--shadow:none;--d:block;--d-mobile:block;--d-tablet:block;--op:100%"
+      >
+      <div class="gp-flex" style="--jc:left">
+        <h2
+          
+          data-gp-text
+          class="[&_p]:gp-inline [&_p]:after:gp-whitespace-pre-wrap [&_p]:after:gp-content-['\A'] gp-text"
+          style="--w:100%;--w-tablet:100%;--w-mobile:100%;--ts:none;--ta:left;--ta-mobile:right;--ff:var(--g-font-Poppins, 'Poppins'), var(--g-font-heading, heading);--weight:600;--size:46px;--size-tablet:46px;--size-mobile:22px;--lh:130%;--lh-tablet:130%;--lh-mobile:130%;--c:#ffffff;word-break:break-word;--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll;overflow:hidden"
+        >{{ section.settings.gg0UEkOijKk_text | replace: '$locationOrigin', locationOrigin }}</h2>
+      </div>
+    </div>
+    </gp-text>
+    
+    </div><div
+      label="Block" tag="Col" type="component"
+      style="--jc:start;--jc-mobile:center"
+      class="gNg4d40vN6 gp-relative gp-flex gp-flex-col"
+    >
+      
+  <div
+      
+      style="--bs:none;--bw:1px 1px 1px 1px;--bc:#121212;--shadow:none;--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--mb-mobile:0px;--ta:left"
+      class="gp-leading-[0] ge3dutEuQg"
+    >
+      <div 
+      data-id="ge3dutEuQg"
+      class="icon-wrapper gp-inline-flex gp-overflow-hidden"
+      style="--bs:none;--bw:1px 1px 1px 1px;--bc:#000000"
+      >
+      <div
+      
+    >
+      <span
+        style="--c:#ffffff;--t:rotate(0deg);--w:16px;--w-tablet:16px;--w-mobile:16px;--h:16px;--h-tablet:16px;--h-mobile:16px;--minw:16px;--minw-tablet:16px;--minw-mobile:16px;--height-desktop:16px;--height-tablet:16px;--height-mobile:16px"
+        class="gp-inline-flex gp-items-center gp-justify-center gp-overflow-hidden [&>svg]:!gp-h-[var(--height-desktop)] [&>svg]:!gp-w-auto tablet:[&>svg]:!gp-h-[var(--height-tablet)] mobile:[&>svg]:!gp-h-[var(--height-mobile)]"
+      ><svg height="20" width="20" xmlns="http://www.w3.org/2000/svg"  viewBox="0 0 256 256" fill="currentColor" data-id="508817645681836392">
+              <path fill="currentColor" strokeLinecap="round" strokeLinejoin="round" fill="currentColor" d="M224.42,104.2c-3.9-4.07-7.93-8.27-9.55-12.18-1.5-3.63-1.58-9-1.67-14.68-.14-9.38-.3-20-7.42-27.12S188,42.94,178.66,42.8c-5.68-.09-11-.17-14.68-1.67-3.91-1.62-8.11-5.65-12.18-9.55C145.16,25.22,137.64,18,128,18s-17.16,7.22-23.8,13.58c-4.07,3.9-8.27,7.93-12.18,9.55-3.63,1.5-9,1.58-14.68,1.67-9.38.14-20,.3-27.12,7.42S42.94,68,42.8,77.34c-.09,5.68-.17,11-1.67,14.68-1.62,3.91-5.65,8.11-9.55,12.18C25.22,110.84,18,118.36,18,128s7.22,17.16,13.58,23.8c3.9,4.07,7.93,8.27,9.55,12.18,1.5,3.63,1.58,9,1.67,14.68.14,9.38.3,20,7.42,27.12S68,213.06,77.34,213.2c5.68.09,11,.17,14.68,1.67,3.91,1.62,8.11,5.65,12.18,9.55C110.84,230.78,118.36,238,128,238s17.16-7.22,23.8-13.58c4.07-3.9,8.27-7.93,12.18-9.55,3.63-1.5,9-1.58,14.68-1.67,9.38-.14,20-.3,27.12-7.42s7.28-17.74,7.42-27.12c.09-5.68.17-11,1.67-14.68,1.62-3.91,5.65-8.11,9.55-12.18C230.78,145.16,238,137.64,238,128S230.78,110.84,224.42,104.2Zm-8.66,39.29c-4.67,4.87-9.5,9.91-12,15.91-2.38,5.74-2.48,12.52-2.58,19.08-.11,7.44-.23,15.14-3.9,18.82s-11.38,3.79-18.82,3.9c-6.56.1-13.34.2-19.08,2.58-6,2.48-11,7.31-15.91,12-5.25,5-10.68,10.24-15.49,10.24s-10.24-5.21-15.5-10.24c-4.86-4.67-9.9-9.5-15.9-12-5.74-2.38-12.52-2.48-19.08-2.58-7.44-.11-15.14-.23-18.82-3.9s-3.79-11.38-3.9-18.82c-.1-6.56-.2-13.34-2.58-19.08-2.48-6-7.31-11-12-15.91C35.21,138.24,30,132.81,30,128s5.21-10.24,10.24-15.49c4.67-4.87,9.5-9.91,12-15.91,2.38-5.74,2.48-12.52,2.58-19.08.11-7.44.23-15.14,3.9-18.82s11.38-3.79,18.82-3.9c6.56-.1,13.34-.2,19.08-2.58,6-2.48,11-7.31,15.91-12C117.76,35.21,123.19,30,128,30s10.24,5.21,15.5,10.24c4.86,4.67,9.9,9.5,15.9,12,5.74,2.38,12.52,2.48,19.08,2.58,7.44.11,15.14.23,18.82,3.9s3.79,11.38,3.9,18.82c.1,6.56.2,13.34,2.58,19.08,2.48,6,7.31,11,12,15.91,5,5.25,10.24,10.68,10.24,15.49S220.79,138.24,215.76,143.49ZM118,96a22,22,0,1,0-22,22A22,22,0,0,0,118,96ZM86,96a10,10,0,1,1,10,10A10,10,0,0,1,86,96Zm74,42a22,22,0,1,0,22,22A22,22,0,0,0,160,138Zm0,32a10,10,0,1,1,10-10A10,10,0,0,1,160,170Zm12.24-77.76-80,80a6,6,0,0,1-8.48-8.48l80-80a6,6,0,0,1,8.48,8.48Z" /></svg></span>
+    </div>
+      </div>
+    </div>
+    
+    </div><div
+      label="Block" tag="Col" type="component"
+      style="--jc:start;--jc-mobile:center"
+      class="gMS4JjRcmn gp-relative gp-flex gp-flex-col"
+    >
+      
+  {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+  <gp-text data-id="gLm2zjOQxs">
+    <div
+      parentTag="Col"
+        class="gLm2zjOQxs "
+        style="--ta:left;--bs:none;--bw:1px 1px 1px 1px;--bc:#121212;--shadow:none;--d:block;--d-mobile:block;--d-tablet:block;--op:100%"
+      >
+      <div class="gp-flex" style="--jc:left">
+        <h2
+          
+          data-gp-text
+          class="[&_p]:gp-inline [&_p]:after:gp-whitespace-pre-wrap [&_p]:after:gp-content-['\A'] gp-text"
+          style="--w:100%;--w-tablet:100%;--w-mobile:100%;--ts:none;--ta:left;--ta-mobile:right;--ff:var(--g-font-Poppins, 'Poppins'), var(--g-font-heading, heading);--weight:600;--size:46px;--size-tablet:46px;--size-mobile:22px;--lh:130%;--lh-tablet:130%;--lh-mobile:130%;--c:#ffffff;word-break:break-word;--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll;overflow:hidden"
+        >{{ section.settings.ggLm2zjOQxs_text | replace: '$locationOrigin', locationOrigin }}</h2>
+      </div>
+    </div>
+    </gp-text>
+    
+    </div>
+    </div>
+   
+    
+    </div>
+    </div>
+   
+    
+  <gp-button >
+  <div
+    style="--bs:none;--bw:1px 1px 1px 1px;--bc:#121212;--shadow:none;--d:none;--d-mobile:block;--d-tablet:none;--op:100%;--bblr-mobile:0px;--bbrr-mobile:0px;--btlr-mobile:0px;--btrr-mobile:0px;--mb-mobile:0px;--pt-mobile:20px;--pr-mobile:0px;--ta:left;--ta-mobile:center"
+    
+  >
+    <style>
+    .gASQdq4KfU.gp-button-base::before {
+      content: "";
+      height: 100%;
+      width: 100%;
+      position: absolute;
+      pointer-events: none;
+      border-style: none;
+  border-width: 1px 1px 1px 1px;
+  
+  
+      border-radius: var(--g-radius-small);
+    }
+
+    .gASQdq4KfU:hover::before {
+      
+      
+    }
+
+    .gASQdq4KfU:hover .gp-button-icon {
+      color: undefined;
+    }
+
+     .gASQdq4KfU .gp-button-icon {
+      color: var(--g-c-text-3, text-3);
+    }
+
+    .gASQdq4KfU:hover .gp-button-price {
+      color: undefined;
+    }
+
+    .gASQdq4KfU .gp-button-price {
+      color: var(--g-c-text-3, text-3);
+    }
+
+    .gASQdq4KfU .gp-product-dot-price {
+       color: var(--g-c-text-3, text-3);
+    }
+
+    .gASQdq4KfU:hover .gp-product-dot-price {
+      color: undefined;
+    }
+  </style>
+    <a
+      href="https://theprimeadventure.com/products/new-stick" target="_self" data-id="gASQdq4KfU" aria-label="<p><strong>MAKE MY KIT</strong></p>"
+      
+      data-state="idle"
+      class="gASQdq4KfU gp-button-base gp-group/button gp-rounded-none gp-max-w-full gp-relative gp-inline-flex gp-items-center gp-justify-center gp-no-underline gp-transition-colors gp-duration-300 disabled:gp-btn-disabled disabled:gp-opacity-30 disabled:gp-pointer-events-none gp-text-g-text-3 gp-text-center gp-g-paragraph-1"
+      style="--hvr-bg:#121212;--bg:#f3841d;--radius:var(--g-radius-small);--shadow:2.4492935982947064e-16px 4px 12px 0px rgba(0, 0, 0, 0.20);--w:Auto;--w-tablet:Auto;--w-mobile:Auto;--h:Auto;--h-tablet:Auto;--h-mobile:Auto;--pl:24px;--pr:24px;--pt:8px;--pb:8px;--c:var(--g-c-text-3, text-3)"
+    >
+      
+    <div
+    class="gp-inline-flex">
+    
+      <span
+        data-gp-text
+        class="gp-content-product-button group-hover/button:!gp-text-inherit group-active/button:!gp-text-inherit  gp-button-text-only gp-break-words group-data-[state=loading]/button:gp-invisible [&_p]:gp-whitespace-pre-line gp-z-1 gp-h-full gp-flex gp-items-center gp-overflow-hidden 
+        "
+        style="--c:var(--g-c-text-3, text-3)"
+      >
+        {{ section.settings.ggASQdq4KfU_label }}
+      </span>
+      </div>
+    
+    </a>
+  </div>
+  </gp-button>
+
+  <gp-button >
+  <div
+    style="--bs:none;--bw:1px 1px 1px 1px;--bc:#121212;--shadow:none;--d:block;--d-mobile:none;--d-tablet:block;--op:100%;--op-mobile:100%;--mb:10px;--mb-mobile:10px;--ta:center"
+    
+  >
+    <style>
+    .gNpPOHB0VG.gp-button-base::before {
+      content: "";
+      height: 100%;
+      width: 100%;
+      position: absolute;
+      pointer-events: none;
+      border-style: solid;
+  border-width: 1px 1px 1px 1px;
+  border-color: #575757;
+  
+      
+      border-bottom-left-radius: 8px;
+      border-bottom-right-radius: 8px;
+      border-top-left-radius: 8px;
+      border-top-right-radius: 8px;
+      
+    }
+
+    .gNpPOHB0VG:hover::before {
+      
+      
+    }
+
+    .gNpPOHB0VG:hover .gp-button-icon {
+      color: undefined;
+    }
+
+     .gNpPOHB0VG .gp-button-icon {
+      color: #FFFFFF;
+    }
+
+    .gNpPOHB0VG:hover .gp-button-price {
+      color: undefined;
+    }
+
+    .gNpPOHB0VG .gp-button-price {
+      color: #FFFFFF;
+    }
+
+    .gNpPOHB0VG .gp-product-dot-price {
+       color: #FFFFFF;
+    }
+
+    .gNpPOHB0VG:hover .gp-product-dot-price {
+      color: undefined;
+    }
+  </style>
+    <a
+      href="https://theprimeadventure.com/products/new-stick" target="_self" data-id="gNpPOHB0VG" aria-label="<p><span style='font-size:16px;'>MAKE MY KIT</span></p>"
+      
+      data-state="idle"
+      class="gNpPOHB0VG gp-button-base gp-group/button gp-rounded-none gp-max-w-full gp-relative gp-inline-flex gp-items-center gp-justify-center gp-no-underline gp-transition-colors gp-duration-300 disabled:gp-btn-disabled disabled:gp-opacity-30 disabled:gp-pointer-events-none gp-text-center"
+      style="--hvr-bg:#121212;--bg:#f3841d;--bblr:8px;--bbrr:8px;--btlr:8px;--btrr:8px;--shadow:none;--w:370px;--w-tablet:370px;--w-mobile:100%;--h:60px;--h-tablet:60px;--h-mobile:Auto;--pl:32px;--pr:32px;--pt:12px;--pb:12px;--pl-mobile:24px;--pr-mobile:24px;--pt-mobile:12px;--pb-mobile:12px;--c:#FFFFFF;--size:16px;--size-tablet:16px;--size-mobile:14px;--fs:normal;--ff:var(--g-font-Inter, 'Inter'), var(--g-font-body, body);--weight:600;--ls:normal;--lh:130%;--lh-tablet:130%;--lh-mobile:130%;--tt:none"
+    >
+      
+    <div
+    class="gp-inline-flex">
+    
+      <span
+        data-gp-text
+        class="gp-content-product-button group-hover/button:!gp-text-inherit group-active/button:!gp-text-inherit  gp-button-text-only gp-break-words group-data-[state=loading]/button:gp-invisible [&_p]:gp-whitespace-pre-line gp-z-1 gp-h-full gp-flex gp-items-center gp-overflow-hidden 
+        "
+        style="--size:16px;--size-tablet:16px;--size-mobile:14px;--c:#FFFFFF"
+      >
+        {{ section.settings.ggNpPOHB0VG_label }}
+      </span>
+      </div>
+    
+    </a>
+  </div>
+  </gp-button>
+
+    </div>
+    </div>
+   
+    
+    </div><div
+      label="Block" tag="Col" type="component"
+      style="--jc:center;--jc-tablet:center;--o-tablet:2"
+      class="gzX0Zc2a9o gp-relative gp-flex gp-flex-col"
+    >
+      <div
+    
+     data-id="gUzSkmd6HY"
+    role="presentation"
+    class="gp-group/image gUzSkmd6HY gp-flex-none gp-h-auto mobile:gp-flex-none mobile:gp-h-auto tablet:gp-flex-none tablet:gp-h-auto"
+    style="--bs:none;--bw:0px 0px 1px 1px;--bc:#E0E0E0;--shadow:none;--d:block;--d-mobile:none;--d-tablet:block;--op:100%;--op-mobile:100%;--op-tablet:100%;--ta:right"
+    >
+      <div
+        class="pointer-events-auto gp-h-full gp-flex"
+        
+        class="gp-h-full gp-w-full"
+        style="--shadow:none;border-radius:inherit;--jc:right"
+      >
+        
+  <picture style="border-radius: inherit" class="gp-contents">
+  
+      <source media="(max-width: 767px)" data-srcSet="{{ "gempages_490697560084710257-3002d0eb-8c74-444b-98bc-8e700f9ceb31.png" | file_url }}" srcset="{{ "gempages_490697560084710257-3002d0eb-8c74-444b-98bc-8e700f9ceb31.png" | file_url }}" />
+      <source media="(max-width: 1024px)" data-srcSet="{{ "gempages_490697560084710257-3002d0eb-8c74-444b-98bc-8e700f9ceb31.png" | file_url }}" srcset="{{ "gempages_490697560084710257-3002d0eb-8c74-444b-98bc-8e700f9ceb31.png" | file_url }}" />
+      <img
+        
+        class="gp-h-full gp-max-w-full gp-flex"
+        src="{{ "gempages_490697560084710257-3002d0eb-8c74-444b-98bc-8e700f9ceb31.png" | file_url }}"
+        data-src="{{ "gempages_490697560084710257-3002d0eb-8c74-444b-98bc-8e700f9ceb31.png" | file_url }}"
+        width="100%"
+        alt=""
+        style="--aspect:450/300;--aspect-tablet:450/300;--aspect-mobile:450/300;--objf:cover;--w:450px;--w-tablet:450px;--w-mobile:450px;--h:auto;--h-tablet:auto;--h-mobile:auto"
+      />
+    
+  </picture>
+      </div>
+  </div>
+      <style id="custom-css-gUzSkmd6HY">
+        .gUzSkmd6HY {
+
+}
+.gUzSkmd6HY > figure > img {
+
+}
+      </style>
+    <div
+    
+     data-id="gj3W8uP3_-"
+    role="presentation"
+    class="gp-group/image gj3W8uP3_- gp-flex-none gp-h-auto mobile:gp-flex-none mobile:gp-h-auto tablet:gp-flex-none tablet:gp-h-auto"
+    style="--bs:none;--bw:0px 1px 1px 0px;--bc:#E0E0E0;--shadow:none;--d:block;--d-mobile:none;--d-tablet:block;--op:100%;--op-mobile:100%;--ta:right"
+    >
+      <div
+        class="pointer-events-auto gp-h-full gp-flex"
+        
+        class="gp-h-full gp-w-full"
+        style="--shadow:none;border-radius:inherit;--jc:right"
+      >
+        
+  <picture style="border-radius: inherit" class="gp-contents">
+  
+      <source media="(max-width: 767px)" data-srcSet="{{ "gempages_490697560084710257-29b885cf-bf8d-424b-a2f6-910c9d6e95fc.png" | file_url }}" srcset="{{ "gempages_490697560084710257-29b885cf-bf8d-424b-a2f6-910c9d6e95fc.png" | file_url }}" />
+      <source media="(max-width: 1024px)" data-srcSet="{{ "gempages_490697560084710257-29b885cf-bf8d-424b-a2f6-910c9d6e95fc.png" | file_url }}" srcset="{{ "gempages_490697560084710257-29b885cf-bf8d-424b-a2f6-910c9d6e95fc.png" | file_url }}" />
+      <img
+        
+        class="gp-h-full gp-max-w-full gp-flex"
+        src="{{ "gempages_490697560084710257-29b885cf-bf8d-424b-a2f6-910c9d6e95fc.png" | file_url }}"
+        data-src="{{ "gempages_490697560084710257-29b885cf-bf8d-424b-a2f6-910c9d6e95fc.png" | file_url }}"
+        width="100%"
+        alt=""
+        style="--aspect:450/300;--aspect-tablet:450/300;--aspect-mobile:450/300;--objf:cover;--w:450px;--w-tablet:450px;--w-mobile:450px;--h:auto;--h-tablet:auto;--h-mobile:auto"
+      />
+    
+  </picture>
+      </div>
+  </div>
+      <style id="custom-css-gj3W8uP3_-">
+        .gj3W8uP3_- {
+
+}
+.gj3W8uP3_- > figure > img {
+
+}
+      </style>
+    
+    </div>
+    </div>
+   
+    
+    </div>
+    </div>
+   
+    
+    </div>
+    </div>
+  
+            </section>
+           
+    
+<style {% if section.settings.section_preload == "false" %} class="gps-link" type="text/disabled-css" {% endif %}>@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v19/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuLyfAZ9hjg.woff) format('woff');
+}
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v19/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuGKYAZ9hjg.woff) format('woff');
+}
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v19/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuFuYAZ9hjg.woff) format('woff');
+}
+@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/poppins/v23/pxiByp8kv8JHgFVrLEj6Z1xlEw.woff) format('woff');
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v19/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2JL7W0Q5n-wU.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v19/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa0ZL7W0Q5n-wU.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v19/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2ZL7W0Q5n-wU.woff2) format('woff2');
+  unicode-range: U+1F00-1FFF;
+}
+/* greek */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v19/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1pL7W0Q5n-wU.woff2) format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v19/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2pL7W0Q5n-wU.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v19/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa25L7W0Q5n-wU.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v19/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7W0Q5nw.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v19/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2JL7W0Q5n-wU.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v19/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa0ZL7W0Q5n-wU.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v19/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2ZL7W0Q5n-wU.woff2) format('woff2');
+  unicode-range: U+1F00-1FFF;
+}
+/* greek */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v19/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1pL7W0Q5n-wU.woff2) format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v19/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2pL7W0Q5n-wU.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v19/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa25L7W0Q5n-wU.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v19/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7W0Q5nw.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v19/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2JL7W0Q5n-wU.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v19/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa0ZL7W0Q5n-wU.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v19/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2ZL7W0Q5n-wU.woff2) format('woff2');
+  unicode-range: U+1F00-1FFF;
+}
+/* greek */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v19/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1pL7W0Q5n-wU.woff2) format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v19/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2pL7W0Q5n-wU.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v19/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa25L7W0Q5n-wU.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v19/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7W0Q5nw.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* devanagari */
+@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/poppins/v23/pxiByp8kv8JHgFVrLEj6Z11lFd2JQEl8qw.woff2) format('woff2');
+  unicode-range: U+0900-097F, U+1CD0-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF, U+11B00-11B09;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/poppins/v23/pxiByp8kv8JHgFVrLEj6Z1JlFd2JQEl8qw.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/poppins/v23/pxiByp8kv8JHgFVrLEj6Z1xlFd2JQEk.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+</style>
+
+{% schema %}
+  {
+    "presets": [{ "name": "BFCM Hero Section" }],
+    "name": "BFCM Hero Section",
+    "tag": "section",
+    "class": "gps-541099466938123090 gps gpsil",
+    "settings": [{"type":"paragraph","content":"Section design by GemPages. [Click here to start design](https://admin.shopify.com/store/theprimeadventure/apps/gempages-cro/app/shopify/edit?pageType=THEME_SECTION&editorId=541099466938123090)"},{"type":"select","label":"Section Preload","id":"section_preload","options":[{"label":"On","value":"true"},{"label":"Off","value":"false"},{"label":"Off Lazy Script","value":"off_lazy_script"}],"default":"off_lazy_script"},{"type":"text","label":"Checksum","id":"checksum"},{"type":"html","id":"gg71_JxO4xb_text","label":"gg71_JxO4xb_text","default":"<p>⭐️⭐️⭐️⭐️⭐️ TRUSTED BY 25,000+ TREKKERS</p>"},{"type":"html","id":"ggytfRtob_U_text","label":"ggytfRtob_U_text","default":"<span style=\"font-size:48px;\"><strong>SAVE UP TO 40% FOR BLACK FRIDAY</strong></span>"},{"type":"html","id":"ggUVxgmBqLK_text","label":"ggUVxgmBqLK_text","default":"<p><span style=\"font-size:18px;\"><strong>BUY 2 GET 30% OFF</strong></span></p>"},{"type":"html","id":"ggTXretMQMn_text","label":"ggTXretMQMn_text","default":"<p><strong>BUY 4 GET 40% OFF</strong></p>"},{"type":"html","id":"ggHP9BWc5fP_text","label":"ggHP9BWc5fP_text","default":"<p><span style=\"font-size:12px;\">⭐️⭐️⭐️⭐️⭐️ TRUSTED BY 25,000+ TREKKERS</span></p>"},{"type":"html","id":"ggRg8dUjv2R_text","label":"ggRg8dUjv2R_text","default":"<p><span style=\"font-size:31px;\"><strong>SAVE UP TO 40% FOR BLACK FRIDAY</strong></span></p>"},{"type":"html","id":"gg0UEkOijKk_text","label":"gg0UEkOijKk_text","default":"<span style=\"font-size:20px;\">BUY 2 GET 30% OFF</span>"},{"type":"html","id":"ggLm2zjOQxs_text","label":"ggLm2zjOQxs_text","default":"<span style=\"font-size:20px;\">BUY 4 GET 40% OFF</span>"},{"type":"html","id":"ggASQdq4KfU_label","label":"ggASQdq4KfU_label","default":"<p><strong>MAKE MY KIT</strong></p>"},{"type":"html","id":"ggNpPOHB0VG_label","label":"ggNpPOHB0VG_label","default":"<p><span style=\"font-size:16px;\">MAKE MY KIT</span></p>"}],
+    "blocks": [{"type": "@app"}],
+    "locales": {}
+  }
+{% endschema %}

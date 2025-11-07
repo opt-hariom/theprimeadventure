@@ -1,0 +1,98 @@
+{
+  "sections": {
+    "gp_section_573449461628404852": {
+      "type": "gp-section-573449461628404852",
+      "settings": {
+        "section_preload": "true",
+        "checksum": "a5a87f073cbee815dfc5b4b9044877356a51826e9dfd979ebc6acf487d488b68_1_1_1_0_",
+        "gg5826faGb0_text": "<p>Rated 4.5\/5 Based on 45,000+ Reviews<\/p>",
+        "gge_l8VDdI9_text": "THE SWISS ARMY WALKING STICK",
+        "ggc6vx6wIlU_text": "<p>Experience endless capability every step of your journey.<\/p>",
+        "gg_QZejywQZ_label": "<p>SHOP NOW<\/p>",
+        "ggKqBp4dCeE_childItem_0": "<p>30-day money-back guarantee included <\/p>"
+      }
+    },
+    "gp_section_573449384721646817": {
+      "type": "gp-section-573449384721646817",
+      "settings": {
+        "section_preload": "false",
+        "checksum": "cc551c69214cd16e30b976c80b4cb3ce648b128f0cccd14d5a91813387e1d5af_1_1_1_0_",
+        "ggNRAbxHvxn_text": "LIMITLESS CAPABILITY <span style=\"color:#EC8E01;\">FOR EVERY ADVENTURE<\/span>",
+        "ggbMfJmkJTo_text": "ADVENTURE BUNDLES",
+        "ggkAiL4YBkv_label": "<p>SHOP BUNDLES<\/p>",
+        "ggIbFXM0JmE_text": "TACTICAL WALKING STICK",
+        "ggSglgEEDdl_label": "<p>SHOP TACTICAL WALKING STICK<\/p>",
+        "ggWHKeRK9nd_text": "ATTACHMENTS &amp; ACCESSORIES",
+        "ggzdxZhyCRl_label": "<p>SHOP ACCESSORIES<\/p>"
+      }
+    },
+    "gp_section_573452039481197318": {
+      "type": "gp-section-573452039481197318",
+      "settings": {
+        "section_preload": "false",
+        "checksum": "1c154feb262c0d0e8dd68f9d91a741f9a3097f0cabf471cd423051a9035aba4a_1_1_1_0_"
+      }
+    },
+    "17513361820601648e": {
+      "type": "_blocks",
+      "blocks": {
+        "kudosi_ali_reviews_widget_box_QeFxry": {
+          "type": "shopify:\/\/apps\/kudosi-ali-reviews\/blocks\/widget-box\/bf2eea72-0400-4db1-8908-44b7418f9a88",
+          "settings": {
+            "product": ""
+          }
+        }
+      },
+      "block_order": [
+        "kudosi_ali_reviews_widget_box_QeFxry"
+      ],
+      "settings": {
+        "content_direction": "column",
+        "vertical_on_mobile": true,
+        "horizontal_alignment": "flex-start",
+        "vertical_alignment": "center",
+        "align_baseline": false,
+        "horizontal_alignment_flex_direction_column": "flex-start",
+        "vertical_alignment_flex_direction_column": "center",
+        "gap": 12,
+        "section_width": "page-width",
+        "section_height": "",
+        "section_height_custom": 50,
+        "color_scheme": "",
+        "background_media": "none",
+        "video_position": "cover",
+        "background_image_position": "cover",
+        "border": "none",
+        "border_width": 1,
+        "border_opacity": 100,
+        "border_radius": 0,
+        "toggle_overlay": false,
+        "overlay_color": "#00000026",
+        "overlay_style": "solid",
+        "gradient_direction": "to top",
+        "padding-block-start": 0,
+        "padding-block-end": 0
+      }
+    },
+    "gp_section_573451473065608308": {
+      "type": "gp-section-573451473065608308",
+      "settings": {
+        "section_preload": "false",
+        "checksum": "9dbbfabb191cc9f76c50d704c9f9ec5eebfeace1a686b831c6d1154b15944e69_1_1_1_0_",
+        "gg0yjKP20Gv_text": "FAST FREE SHIPPING",
+        "ggGypGQcIlc_text": "<p><span style=\"background-color:rgb(255,255,255);color:rgb(44,45,46);font-size:15px;\">Free delivery on all orders within the USA.<\/span><\/p>",
+        "ggCt5pmX4Ic_text": "30-DAYS EASY RETURNS",
+        "gghM2bexnF4_text": "<p>We offer Hassle-free and risk-free return policy.<\/p>",
+        "gg1IyeDo7Wp_text": "24\/7 CUSTOMER SUPPORT",
+        "gg7RhTyxPaq_text": "<p>Our team is always available to provide you with world class customer service.<\/p>"
+      }
+    }
+  },
+  "order": [
+    "gp_section_573449461628404852",
+    "gp_section_573449384721646817",
+    "gp_section_573452039481197318",
+    "17513361820601648e",
+    "gp_section_573451473065608308"
+  ]
+}

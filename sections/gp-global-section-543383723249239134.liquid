@@ -1,0 +1,1139 @@
+
+{% render 'gp-head', 'isThemeSection: true' %}
+<style {% if section.settings.section_preload == "false" %} class="gps-link gps-style" type="text/disabled-css" {% endif %}>.gps-543383723249239134.gps.gpsil [style*="--ai:"]{align-items:var(--ai)}.gps-543383723249239134.gps.gpsil [style*="--aspect:"]{aspect-ratio:var(--aspect)}.gps-543383723249239134.gps.gpsil [style*="--bg:"]{background:var(--bg)}.gps-543383723249239134.gps.gpsil [style*="--hvr-bg:"]:hover{background:var(--hvr-bg)}.gps-543383723249239134.gps.gpsil [style*="--bga:"]{background-attachment:var(--bga)}.gps-543383723249239134.gps.gpsil [style*="--bgc:"]{background-color:var(--bgc)}.gps-543383723249239134.gps.gpsil [style*="--hvr-bgc:"]:hover{background-color:var(--hvr-bgc)}.gps-543383723249239134.gps.gpsil [style*="--bgi:"]{background-image:var(--bgi)}.gps-543383723249239134.gps.gpsil [style*="--bgp:"]{background-position:var(--bgp)}.gps-543383723249239134.gps.gpsil [style*="--bgr:"]{background-repeat:var(--bgr)}.gps-543383723249239134.gps.gpsil [style*="--bgs:"]{background-size:var(--bgs)}.gps-543383723249239134.gps.gpsil [style*="--b:"]{border:var(--b)}.gps-543383723249239134.gps.gpsil [style*="--hvr-b:"]:hover{border:var(--hvr-b)}.gps-543383723249239134.gps.gpsil [style*="--bb:"]{border-bottom:var(--bb)}.gps-543383723249239134.gps.gpsil [style*="--bc:"]{border-color:var(--bc)}.gps-543383723249239134.gps.gpsil [style*="--hvr-bc:"]:hover{border-color:var(--hvr-bc)}.gps-543383723249239134.gps.gpsil [style*="--bblr:"]{border-bottom-left-radius:var(--bblr)}.gps-543383723249239134.gps.gpsil [style*="--bbrr:"]{border-bottom-right-radius:var(--bbrr)}.gps-543383723249239134.gps.gpsil [style*="--radius:"]{border-radius:var(--radius)}.gps-543383723249239134.gps.gpsil [style*="--bs:"]{border-style:var(--bs)}.gps-543383723249239134.gps.gpsil [style*="--hvr-bs:"]:hover{border-style:var(--hvr-bs)}.gps-543383723249239134.gps.gpsil [style*="--bt:"]{border-top:var(--bt)}.gps-543383723249239134.gps.gpsil [style*="--btlr:"]{border-top-left-radius:var(--btlr)}.gps-543383723249239134.gps.gpsil [style*="--btrr:"]{border-top-right-radius:var(--btrr)}.gps-543383723249239134.gps.gpsil [style*="--bw:"]{border-width:var(--bw)}.gps-543383723249239134.gps.gpsil [style*="--hvr-bw:"]:hover{border-width:var(--hvr-bw)}.gps-543383723249239134.gps.gpsil [style*="--bottom:"]{bottom:var(--bottom)}.gps-543383723249239134.gps.gpsil [style*="--shadow:"]{box-shadow:var(--shadow)}.gps-543383723249239134.gps.gpsil [style*="--c:"]{color:var(--c)}.gps-543383723249239134.gps.gpsil [style*="--hvr-c:"]:hover{color:var(--hvr-c)}.gps-543383723249239134.gps.gpsil [style*="--cg:"]{-moz-column-gap:var(--cg);column-gap:var(--cg)}.gps-543383723249239134.gps.gpsil [style*="--fd:"]{flex-direction:var(--fd)}.gps-543383723249239134.gps.gpsil [style*="--ff:"]{font-family:var(--ff)}.gps-543383723249239134.gps.gpsil [style*="--size:"]{font-size:var(--size)}.gps-543383723249239134.gps.gpsil [style*="--weight:"]{font-weight:var(--weight)}.gps-543383723249239134.gps.gpsil [style*="--fs:"]{font-style:var(--fs)}.gps-543383723249239134.gps.gpsil [style*="--gg:"]{grid-gap:var(--gg)}.gps-543383723249239134.gps.gpsil [style*="--gtc:"]{grid-template-columns:var(--gtc)}.gps-543383723249239134.gps.gpsil [style*="--h:"]{height:var(--h)}.gps-543383723249239134.gps.gpsil [style*="--jc:"]{justify-content:var(--jc)}.gps-543383723249239134.gps.gpsil [style*="--left:"]{left:var(--left)}.gps-543383723249239134.gps.gpsil [style*="--ls:"]{letter-spacing:var(--ls)}.gps-543383723249239134.gps.gpsil [style*="--lh:"]{line-height:var(--lh)}.gps-543383723249239134.gps.gpsil [style*="--m:"]{margin:var(--m)}.gps-543383723249239134.gps.gpsil [style*="--mb:"]{margin-bottom:var(--mb)}.gps-543383723249239134.gps.gpsil [style*="--ml:"]{margin-left:var(--ml)}.gps-543383723249239134.gps.gpsil [style*="--mr:"]{margin-right:var(--mr)}.gps-543383723249239134.gps.gpsil [style*="--maxw:"]{max-width:var(--maxw)}.gps-543383723249239134.gps.gpsil [style*="--minw:"]{min-width:var(--minw)}.gps-543383723249239134.gps.gpsil [style*="--objf:"]{-o-object-fit:var(--objf);object-fit:var(--objf)}.gps-543383723249239134.gps.gpsil [style*="--op:"]{opacity:var(--op)}.gps-543383723249239134.gps.gpsil [style*="--o:"]{order:var(--o)}.gps-543383723249239134.gps.gpsil [style*="--pc:"]{place-content:var(--pc)}.gps-543383723249239134.gps.gpsil [style*="--p:"]{padding:var(--p)}.gps-543383723249239134.gps.gpsil [style*="--pb:"]{padding-bottom:var(--pb)}.gps-543383723249239134.gps.gpsil [style*="--pl:"]{padding-left:var(--pl)}.gps-543383723249239134.gps.gpsil [style*="--pr:"]{padding-right:var(--pr)}.gps-543383723249239134.gps.gpsil [style*="--pt:"]{padding-top:var(--pt)}.gps-543383723249239134.gps.gpsil [style*="--pos:"]{position:var(--pos)}.gps-543383723249239134.gps.gpsil [style*="--right:"]{right:var(--right)}.gps-543383723249239134.gps.gpsil [style*="--rg:"]{row-gap:var(--rg)}.gps-543383723249239134.gps.gpsil [style*="--ta:"]{text-align:var(--ta)}.gps-543383723249239134.gps.gpsil [style*="--ts:"]{text-shadow:var(--ts)}.gps-543383723249239134.gps.gpsil [style*="--tt:"]{text-transform:var(--tt)}.gps-543383723249239134.gps.gpsil [style*="--top:"]{top:var(--top)}.gps-543383723249239134.gps.gpsil [style*="--t:"]{transform:var(--t)}.gps-543383723249239134.gps.gpsil [style*="--w:"]{width:var(--w)}.gps-543383723249239134.gps.gpsil [style*="--z:"]{z-index:var(--z)}.gps-543383723249239134.gps.gpsil [style*="--line-clamp:"]{-webkit-box-orient:vertical;-webkit-line-clamp:var(--line-clamp);display:-webkit-box;overflow:hidden}@media only screen and (max-width:1024px){.gps-543383723249239134.gps.gpsil [style*="--ai-tablet:"]{align-items:var(--ai-tablet)}.gps-543383723249239134.gps.gpsil [style*="--aspect-tablet:"]{aspect-ratio:var(--aspect-tablet)}.gps-543383723249239134.gps.gpsil [style*="--bottom-tablet:"]{bottom:var(--bottom-tablet)}.gps-543383723249239134.gps.gpsil [style*="--cg-tablet:"]{-moz-column-gap:var(--cg-tablet);column-gap:var(--cg-tablet)}.gps-543383723249239134.gps.gpsil [style*="--size-tablet:"]{font-size:var(--size-tablet)}.gps-543383723249239134.gps.gpsil [style*="--gg-tablet:"]{grid-gap:var(--gg-tablet)}.gps-543383723249239134.gps.gpsil [style*="--gtc-tablet:"]{grid-template-columns:var(--gtc-tablet)}.gps-543383723249239134.gps.gpsil [style*="--h-tablet:"]{height:var(--h-tablet)}.gps-543383723249239134.gps.gpsil [style*="--jc-tablet:"]{justify-content:var(--jc-tablet)}.gps-543383723249239134.gps.gpsil [style*="--left-tablet:"]{left:var(--left-tablet)}.gps-543383723249239134.gps.gpsil [style*="--lh-tablet:"]{line-height:var(--lh-tablet)}.gps-543383723249239134.gps.gpsil [style*="--mb-tablet:"]{margin-bottom:var(--mb-tablet)}.gps-543383723249239134.gps.gpsil [style*="--ml-tablet:"]{margin-left:var(--ml-tablet)}.gps-543383723249239134.gps.gpsil [style*="--maxw-tablet:"]{max-width:var(--maxw-tablet)}.gps-543383723249239134.gps.gpsil [style*="--minw-tablet:"]{min-width:var(--minw-tablet)}.gps-543383723249239134.gps.gpsil [style*="--o-tablet:"]{order:var(--o-tablet)}.gps-543383723249239134.gps.gpsil [style*="--pb-tablet:"]{padding-bottom:var(--pb-tablet)}.gps-543383723249239134.gps.gpsil [style*="--pl-tablet:"]{padding-left:var(--pl-tablet)}.gps-543383723249239134.gps.gpsil [style*="--pr-tablet:"]{padding-right:var(--pr-tablet)}.gps-543383723249239134.gps.gpsil [style*="--pt-tablet:"]{padding-top:var(--pt-tablet)}.gps-543383723249239134.gps.gpsil [style*="--pos-tablet:"]{position:var(--pos-tablet)}.gps-543383723249239134.gps.gpsil [style*="--right-tablet:"]{right:var(--right-tablet)}.gps-543383723249239134.gps.gpsil [style*="--top-tablet:"]{top:var(--top-tablet)}.gps-543383723249239134.gps.gpsil [style*="--w-tablet:"]{width:var(--w-tablet)}.gps-543383723249239134.gps.gpsil [style*="--line-clamp-tablet:"]{-webkit-box-orient:vertical;-webkit-line-clamp:var(--line-clamp-tablet);display:-webkit-box;overflow:hidden}}@media only screen and (max-width:767px){.gps-543383723249239134.gps.gpsil [style*="--ai-mobile:"]{align-items:var(--ai-mobile)}.gps-543383723249239134.gps.gpsil [style*="--aspect-mobile:"]{aspect-ratio:var(--aspect-mobile)}.gps-543383723249239134.gps.gpsil [style*="--bg-mobile:"]{background:var(--bg-mobile)}.gps-543383723249239134.gps.gpsil [style*="--bga-mobile:"]{background-attachment:var(--bga-mobile)}.gps-543383723249239134.gps.gpsil [style*="--bgc-mobile:"]{background-color:var(--bgc-mobile)}.gps-543383723249239134.gps.gpsil [style*="--bgi-mobile:"]{background-image:var(--bgi-mobile)}.gps-543383723249239134.gps.gpsil [style*="--bgp-mobile:"]{background-position:var(--bgp-mobile)}.gps-543383723249239134.gps.gpsil [style*="--bgr-mobile:"]{background-repeat:var(--bgr-mobile)}.gps-543383723249239134.gps.gpsil [style*="--bgs-mobile:"]{background-size:var(--bgs-mobile)}.gps-543383723249239134.gps.gpsil [style*="--bblr-mobile:"]{border-bottom-left-radius:var(--bblr-mobile)}.gps-543383723249239134.gps.gpsil [style*="--bbrr-mobile:"]{border-bottom-right-radius:var(--bbrr-mobile)}.gps-543383723249239134.gps.gpsil [style*="--btlr-mobile:"]{border-top-left-radius:var(--btlr-mobile)}.gps-543383723249239134.gps.gpsil [style*="--btrr-mobile:"]{border-top-right-radius:var(--btrr-mobile)}.gps-543383723249239134.gps.gpsil [style*="--bottom-mobile:"]{bottom:var(--bottom-mobile)}.gps-543383723249239134.gps.gpsil [style*="--cg-mobile:"]{-moz-column-gap:var(--cg-mobile);column-gap:var(--cg-mobile)}.gps-543383723249239134.gps.gpsil [style*="--size-mobile:"]{font-size:var(--size-mobile)}.gps-543383723249239134.gps.gpsil [style*="--gg-mobile:"]{grid-gap:var(--gg-mobile)}.gps-543383723249239134.gps.gpsil [style*="--gtc-mobile:"]{grid-template-columns:var(--gtc-mobile)}.gps-543383723249239134.gps.gpsil [style*="--h-mobile:"]{height:var(--h-mobile)}.gps-543383723249239134.gps.gpsil [style*="--jc-mobile:"]{justify-content:var(--jc-mobile)}.gps-543383723249239134.gps.gpsil [style*="--left-mobile:"]{left:var(--left-mobile)}.gps-543383723249239134.gps.gpsil [style*="--lh-mobile:"]{line-height:var(--lh-mobile)}.gps-543383723249239134.gps.gpsil [style*="--mb-mobile:"]{margin-bottom:var(--mb-mobile)}.gps-543383723249239134.gps.gpsil [style*="--ml-mobile:"]{margin-left:var(--ml-mobile)}.gps-543383723249239134.gps.gpsil [style*="--maxw-mobile:"]{max-width:var(--maxw-mobile)}.gps-543383723249239134.gps.gpsil [style*="--minw-mobile:"]{min-width:var(--minw-mobile)}.gps-543383723249239134.gps.gpsil [style*="--o-mobile:"]{order:var(--o-mobile)}.gps-543383723249239134.gps.gpsil [style*="--pc-mobile:"]{place-content:var(--pc-mobile)}.gps-543383723249239134.gps.gpsil [style*="--pb-mobile:"]{padding-bottom:var(--pb-mobile)}.gps-543383723249239134.gps.gpsil [style*="--pl-mobile:"]{padding-left:var(--pl-mobile)}.gps-543383723249239134.gps.gpsil [style*="--pr-mobile:"]{padding-right:var(--pr-mobile)}.gps-543383723249239134.gps.gpsil [style*="--pt-mobile:"]{padding-top:var(--pt-mobile)}.gps-543383723249239134.gps.gpsil [style*="--pos-mobile:"]{position:var(--pos-mobile)}.gps-543383723249239134.gps.gpsil [style*="--right-mobile:"]{right:var(--right-mobile)}.gps-543383723249239134.gps.gpsil [style*="--rg-mobile:"]{row-gap:var(--rg-mobile)}.gps-543383723249239134.gps.gpsil [style*="--ta-mobile:"]{text-align:var(--ta-mobile)}.gps-543383723249239134.gps.gpsil [style*="--top-mobile:"]{top:var(--top-mobile)}.gps-543383723249239134.gps.gpsil [style*="--w-mobile:"]{width:var(--w-mobile)}.gps-543383723249239134.gps.gpsil [style*="--z-mobile:"]{z-index:var(--z-mobile)}.gps-543383723249239134.gps.gpsil [style*="--line-clamp-mobile:"]{-webkit-box-orient:vertical;-webkit-line-clamp:var(--line-clamp-mobile);display:-webkit-box;overflow:hidden}}.gps-543383723249239134 .-gp-rotate-90,.gps-543383723249239134 .-gp-translate-x-1\/2,.gps-543383723249239134 .-gp-translate-y-1\/2,.gps-543383723249239134 .gp-rotate-0,.gps-543383723249239134 .gp-rotate-180,.gps-543383723249239134 .gp-rotate-90,.gps-543383723249239134 .mobile\:gp-rotate-0,.gps-543383723249239134 .mobile\:gp-rotate-180,.gps-543383723249239134 .tablet\:gp-rotate-0,.gps-543383723249239134 .tablet\:gp-rotate-180{--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1}.gps-543383723249239134 .gp-shadow-md{--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000}.gps-543383723249239134 .gp-g-heading-1{font-family:var(--g-h1-ff);font-size:var(--g-h1-size);font-style:var(--g-h1-fs);font-weight:var(--g-h1-weight);letter-spacing:var(--g-h1-ls);line-height:var(--g-h1-lh)}.gps-543383723249239134 .gp-g-paragraph-1{font-family:var(--g-p1-ff);font-size:var(--g-p1-size);font-style:var(--g-p1-fs);font-weight:var(--g-p1-weight);letter-spacing:var(--g-p1-ls);line-height:var(--g-p1-lh)}.gps-543383723249239134 .gp-invisible{visibility:hidden}.gps-543383723249239134 .gp-static{position:static}.gps-543383723249239134 .gp-absolute{position:absolute}.gps-543383723249239134 .gp-relative{position:relative}.gps-543383723249239134 .gp-inset-0{inset:0}.gps-543383723249239134 .gp-bottom-0{bottom:0}.gps-543383723249239134 .gp-left-0{left:0}.gps-543383723249239134 .gp-left-1\/2{left:50%}.gps-543383723249239134 .gp-right-0{right:0}.gps-543383723249239134 .gp-top-0{top:0}.gps-543383723249239134 .gp-top-1\/2{top:50%}.gps-543383723249239134 .gp-z-0{z-index:0}.gps-543383723249239134 .gp-z-1{z-index:1}.gps-543383723249239134 .gp-z-\[90\]{z-index:90}.gps-543383723249239134 .\!gp-m-0{margin:0!important}.gps-543383723249239134 .gp-mx-auto{margin-left:auto;margin-right:auto}.gps-543383723249239134 .gp-my-0{margin-bottom:0;margin-top:0}.gps-543383723249239134 .gp-mb-0{margin-bottom:0}.gps-543383723249239134 .gp-block{display:block}.gps-543383723249239134 .gp-flex{display:flex}.gps-543383723249239134 .gp-inline-flex{display:inline-flex}.gps-543383723249239134 .gp-grid{display:grid}.gps-543383723249239134 .gp-contents{display:contents}.gps-543383723249239134 .\!gp-hidden{display:none!important}.gps-543383723249239134 .gp-hidden{display:none}.gps-543383723249239134 .gp-aspect-\[56\/32\]{aspect-ratio:56/32}.gps-543383723249239134 .gp-aspect-square{aspect-ratio:1/1}.gps-543383723249239134 .\!gp-h-fit{height:-moz-fit-content!important;height:fit-content!important}.gps-543383723249239134 .gp-h-0{height:0}.gps-543383723249239134 .gp-h-5{height:20px}.gps-543383723249239134 .gp-h-6{height:24px}.gps-543383723249239134 .gp-h-auto{height:auto}.gps-543383723249239134 .gp-h-full{height:100%}.gps-543383723249239134 .gp-max-h-full{max-height:100%}.gps-543383723249239134 .\!gp-min-h-full{min-height:100%!important}.gps-543383723249239134 .gp-min-h-0{min-height:0}.gps-543383723249239134 .\!gp-w-full{width:100%!important}.gps-543383723249239134 .gp-w-14{width:56px}.gps-543383723249239134 .gp-w-5{width:20px}.gps-543383723249239134 .gp-w-6{width:24px}.gps-543383723249239134 .gp-w-\[12px\]{width:12px}.gps-543383723249239134 .gp-w-full{width:100%}.gps-543383723249239134 .\!gp-min-w-full{min-width:100%!important}.gps-543383723249239134 .\!gp-max-w-full{max-width:100%!important}.gps-543383723249239134 .gp-max-w-full{max-width:100%}.gps-543383723249239134 .gp-flex-1{flex:1 1 0%}.gps-543383723249239134 .gp-flex-none{flex:none}.gps-543383723249239134 .gp-shrink-0{flex-shrink:0}.gps-543383723249239134 .-gp-translate-x-1\/2{--tw-translate-x:-50%}.gps-543383723249239134 .-gp-translate-x-1\/2,.gps-543383723249239134 .-gp-translate-y-1\/2{transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.gps-543383723249239134 .-gp-translate-y-1\/2{--tw-translate-y:-50%}.gps-543383723249239134 .-gp-rotate-90{--tw-rotate:-90deg}.gps-543383723249239134 .-gp-rotate-90,.gps-543383723249239134 .gp-rotate-0{transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.gps-543383723249239134 .gp-rotate-0{--tw-rotate:0deg}.gps-543383723249239134 .gp-rotate-180{--tw-rotate:180deg}.gps-543383723249239134 .gp-rotate-180,.gps-543383723249239134 .gp-rotate-90{transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.gps-543383723249239134 .gp-rotate-90{--tw-rotate:90deg}.gps-543383723249239134 .gp-cursor-default{cursor:default}.gps-543383723249239134 .gp-cursor-pointer{cursor:pointer}.gps-543383723249239134 .gp-select-none{-webkit-user-select:none;-moz-user-select:none;user-select:none}.gps-543383723249239134 .gp-grid-rows-\[1fr\]{grid-template-rows:1fr}.gps-543383723249239134 .\!gp-flex-row{flex-direction:row!important}.gps-543383723249239134 .gp-flex-row{flex-direction:row}.gps-543383723249239134 .gp-flex-row-reverse{flex-direction:row-reverse}.gps-543383723249239134 .gp-flex-col{flex-direction:column}.gps-543383723249239134 .gp-flex-wrap{flex-wrap:wrap}.gps-543383723249239134 .\!gp-flex-nowrap{flex-wrap:nowrap!important}.gps-543383723249239134 .gp-items-start{align-items:flex-start}.gps-543383723249239134 .gp-items-center{align-items:center}.gps-543383723249239134 .gp-justify-center{justify-content:center}.gps-543383723249239134 .gp-justify-between{justify-content:space-between}.gps-543383723249239134 .gp-gap-2{gap:8px}.gps-543383723249239134 .gp-gap-y-0{row-gap:0}.gps-543383723249239134 .gp-overflow-hidden{overflow:hidden}.gps-543383723249239134 .gp-overflow-clip{overflow:clip}.gps-543383723249239134 .gp-break-words{overflow-wrap:break-word}.gps-543383723249239134 .\!gp-rounded-none{border-radius:0!important}.gps-543383723249239134 .gp-rounded{border-radius:4px}.gps-543383723249239134 .gp-rounded-full{border-radius:9999px}.gps-543383723249239134 .gp-rounded-none{border-radius:0}.gps-543383723249239134 .gp-bg-black\/50{background-color:rgba(0,0,0,.5)}.gps-543383723249239134 .gp-bg-black\/80{background-color:rgba(0,0,0,.8)}.gps-543383723249239134 .gp-object-cover{-o-object-fit:cover;object-fit:cover}.gps-543383723249239134 .gp-px-0{padding-left:0;padding-right:0}.gps-543383723249239134 .gp-py-0{padding-bottom:0;padding-top:0}.gps-543383723249239134 .\!gp-pb-0{padding-bottom:0!important}.gps-543383723249239134 .gp-pb-1{padding-bottom:4px}.gps-543383723249239134 .gp-pr-1{padding-right:4px}.gps-543383723249239134 .gp-text-left{text-align:left}.gps-543383723249239134 .gp-text-center{text-align:center}.gps-543383723249239134 .gp-leading-\[0\]{line-height:0}.gps-543383723249239134 .gp-text-g-line-3{color:var(--g-c-line-3)}.gps-543383723249239134 .gp-text-g-text-3{color:var(--g-c-text-3)}.gps-543383723249239134 .gp-text-gray-500{--tw-text-opacity:1;color:rgb(107 114 128/var(--tw-text-opacity))}.gps-543383723249239134 .gp-text-white{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity))}.gps-543383723249239134 .gp-no-underline{text-decoration-line:none}.gps-543383723249239134 .gp-opacity-0{opacity:0}.gps-543383723249239134 .gp-opacity-25{opacity:.25}.gps-543383723249239134 .gp-opacity-30{opacity:.3}.gps-543383723249239134 .gp-opacity-75{opacity:.75}.gps-543383723249239134 .gp-shadow-md{--tw-shadow:0 4px 6px -1px rgba(0,0,0,.1),0 2px 4px -2px rgba(0,0,0,.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color),0 2px 4px -2px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.gps-543383723249239134 .gp-outline-1{outline-width:1px}.gps-543383723249239134 .-gp-outline-offset-1{outline-offset:-1px}.gps-543383723249239134 .gp-transition-all{transition-duration:.15s;transition-property:all;transition-timing-function:cubic-bezier(.4,0,.2,1)}.gps-543383723249239134 .gp-transition-colors{transition-duration:.15s;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke;transition-timing-function:cubic-bezier(.4,0,.2,1)}.gps-543383723249239134 .gp-transition-opacity{transition-duration:.15s;transition-property:opacity;transition-timing-function:cubic-bezier(.4,0,.2,1)}.gps-543383723249239134 .gp-duration-100{transition-duration:.1s}.gps-543383723249239134 .gp-duration-200{transition-duration:.2s}.gps-543383723249239134 .gp-duration-300{transition-duration:.3s}.gps-543383723249239134 .gp-duration-500{transition-duration:.5s}.gps-543383723249239134 .gp-ease-in-out{transition-timing-function:cubic-bezier(.4,0,.2,1)}.gps-543383723249239134 .disabled\:gp-btn-disabled:disabled{cursor:default}@media (hover:hover) and (pointer:fine){.gps-543383723249239134 .hover\:gp-bg-\[\#ef0800\]:hover{--tw-bg-opacity:1;background-color:rgb(239 8 0/var(--tw-bg-opacity))}.gps-543383723249239134 .hover\:gp-bg-g-highlight:hover{background-color:var(--g-c-highlight)}}.gps-543383723249239134 .disabled\:gp-pointer-events-none:disabled{pointer-events:none}.gps-543383723249239134 .disabled\:gp-opacity-30:disabled{opacity:.3}@media (hover:hover) and (pointer:fine){.gps-543383723249239134 .gp-group\/button:hover .group-hover\/button\:\!gp-text-inherit{color:inherit!important}.gps-543383723249239134 .gp-group:hover .group-hover\:gp-opacity-100{opacity:1}}.gps-543383723249239134 .gp-group\/button:active .group-active\/button\:\!gp-text-inherit{color:inherit!important}.gps-543383723249239134 .data-\[hidden\=true\]\:gp-hidden[data-hidden=true],.gps-543383723249239134 .data-\[only-image\=true\]\:gp-hidden[data-only-image=true]{display:none}.gps-543383723249239134 .data-\[outline\=active\]\:gp-outline[data-outline=active]{outline-style:solid}.gps-543383723249239134 .data-\[outline\=deactive\]\:after\:\!gp-border-transparent[data-outline=deactive]:after{border-color:transparent!important;content:var(--tw-content)}.gps-543383723249239134 .gp-group\/button[data-state=loading] .group-data-\[state\=loading\]\/button\:gp-visible{visibility:visible}.gps-543383723249239134 .gp-group[data-state=loading] .group-data-\[state\=loading\]\:gp-invisible,.gps-543383723249239134 .gp-group\/button[data-state=loading] .group-data-\[state\=loading\]\/button\:gp-invisible{visibility:hidden}@keyframes gp-spin{to{transform:rotate(1turn)}}.gps-543383723249239134 .gp-group\/button[data-state=loading] .group-data-\[state\=loading\]\/button\:gp-animate-spin{animation:gp-spin 1s linear infinite}.gps-543383723249239134 .scrollbar-thumb\:gp-rounded-2xl::-webkit-scrollbar-thumb,.gps-543383723249239134 .scrollbar-track\:gp-rounded-2xl::-webkit-scrollbar-track{border-radius:16px}.gps-543383723249239134 .scrollbar-thumb\:gp-bg-gray-400::-webkit-scrollbar-thumb{--tw-bg-opacity:1;background-color:rgb(156 163 175/var(--tw-bg-opacity))}@media (max-width:1024px){.gps-543383723249239134 .tablet\:gp-static{position:static}.gps-543383723249239134 .tablet\:gp-left-0{left:0}.gps-543383723249239134 .tablet\:gp-right-0{right:0}.gps-543383723249239134 .tablet\:gp-block{display:block}.gps-543383723249239134 .tablet\:\!gp-hidden{display:none!important}.gps-543383723249239134 .tablet\:gp-hidden{display:none}.gps-543383723249239134 .tablet\:gp-h-auto{height:auto}.gps-543383723249239134 .tablet\:\!gp-min-h-full{min-height:100%!important}.gps-543383723249239134 .tablet\:gp-flex-none{flex:none}.gps-543383723249239134 .tablet\:gp-rotate-0{--tw-rotate:0deg}.gps-543383723249239134 .tablet\:gp-rotate-0,.gps-543383723249239134 .tablet\:gp-rotate-180{transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.gps-543383723249239134 .tablet\:gp-rotate-180{--tw-rotate:180deg}.gps-543383723249239134 .tablet\:\!gp-flex-row{flex-direction:row!important}.gps-543383723249239134 .tablet\:gp-flex-row{flex-direction:row}.gps-543383723249239134 .tablet\:\!gp-flex-nowrap{flex-wrap:nowrap!important}.gps-543383723249239134 .tablet\:gp-px-0{padding-left:0;padding-right:0}.gps-543383723249239134 .tablet\:gp-py-0{padding-bottom:0;padding-top:0}}@media (max-width:767px){.gps-543383723249239134 .mobile\:gp-static{position:static}.gps-543383723249239134 .mobile\:\!gp-absolute{position:absolute!important}.gps-543383723249239134 .mobile\:gp-left-0{left:0}.gps-543383723249239134 .mobile\:gp-right-0{right:0}.gps-543383723249239134 .mobile\:gp-z-2{z-index:2}.gps-543383723249239134 .mobile\:gp-block{display:block}.gps-543383723249239134 .mobile\:\!gp-flex{display:flex!important}.gps-543383723249239134 .mobile\:\!gp-hidden{display:none!important}.gps-543383723249239134 .mobile\:gp-hidden{display:none}.gps-543383723249239134 .mobile\:gp-h-auto{height:auto}.gps-543383723249239134 .mobile\:\!gp-min-h-full{min-height:100%!important}.gps-543383723249239134 .mobile\:gp-flex-none{flex:none}.gps-543383723249239134 .mobile\:gp-rotate-0{--tw-rotate:0deg}.gps-543383723249239134 .mobile\:gp-rotate-0,.gps-543383723249239134 .mobile\:gp-rotate-180{transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.gps-543383723249239134 .mobile\:gp-rotate-180{--tw-rotate:180deg}.gps-543383723249239134 .mobile\:\!gp-flex-row{flex-direction:row!important}.gps-543383723249239134 .mobile\:gp-flex-row{flex-direction:row}.gps-543383723249239134 .mobile\:\!gp-flex-nowrap{flex-wrap:nowrap!important}.gps-543383723249239134 .mobile\:gp-px-0{padding-left:0;padding-right:0}.gps-543383723249239134 .mobile\:gp-py-0{padding-bottom:0;padding-top:0}}.gps-543383723249239134 .\[\&\>svg\]\:\!gp-h-\[var\(--height-desktop\)\]>svg{height:var(--height-desktop)!important}.gps-543383723249239134 .\[\&\>svg\]\:\!gp-h-\[var\(--height-iconCollapseSize\)\]>svg{height:var(--height-iconCollapseSize)!important}.gps-543383723249239134 .\[\&\>svg\]\:\!gp-h-\[var\(--size-desktop\)\]>svg{height:var(--size-desktop)!important}.gps-543383723249239134 .\[\&\>svg\]\:gp-h-full>svg{height:100%}.gps-543383723249239134 .\[\&\>svg\]\:\!gp-w-\[var\(--size-desktop\)\]>svg{width:var(--size-desktop)!important}.gps-543383723249239134 .\[\&\>svg\]\:\!gp-w-auto>svg{width:auto!important}.gps-543383723249239134 .\[\&\>svg\]\:gp-w-full>svg{width:100%}@media (max-width:1024px){.gps-543383723249239134 .tablet\:\[\&\>svg\]\:\!gp-h-\[var\(--height-tablet\)\]>svg{height:var(--height-tablet)!important}.gps-543383723249239134 .tablet\:\[\&\>svg\]\:\!gp-h-\[var\(--size-tablet\)\]>svg{height:var(--size-tablet)!important}.gps-543383723249239134 .tablet\:\[\&\>svg\]\:\!gp-w-\[var\(--size-tablet\)\]>svg{width:var(--size-tablet)!important}}@media (max-width:767px){.gps-543383723249239134 .mobile\:\[\&\>svg\]\:\!gp-h-\[var\(--height-mobile\)\]>svg{height:var(--height-mobile)!important}.gps-543383723249239134 .mobile\:\[\&\>svg\]\:\!gp-h-\[var\(--size-mobile\)\]>svg{height:var(--size-mobile)!important}.gps-543383723249239134 .mobile\:\[\&\>svg\]\:\!gp-w-\[var\(--size-mobile\)\]>svg{width:var(--size-mobile)!important}}.gps-543383723249239134 .\[\&_\*\]\:gp-max-w-full *{max-width:100%}.gps-543383723249239134 .\[\&_p\]\:gp-inline p{display:inline}.gps-543383723249239134 .\[\&_p\]\:gp-whitespace-pre-line p{white-space:pre-line}.gps-543383723249239134 .\[\&_p\]\:after\:gp-whitespace-pre-wrap p:after{content:var(--tw-content);white-space:pre-wrap}.gps-543383723249239134 .\[\&_p\]\:after\:gp-content-\[\'\\A\'\] p:after{--tw-content:"\A";content:var(--tw-content)}</style>
+
+       
+      
+            <section
+              class="gp-mx-auto gp-max-w-full {% if section.settings.section_preload == "false" %}gps-lazy {% endif %}"
+              style="--w:100%;--w-tablet:100%;--w-mobile:100%;--pl:0px;--pl-tablet:0px;--pl-mobile:0px;--pr:0px;--pr-tablet:0px;--pr-mobile:0px"
+            >
+              
+    <div
+      id="gPp3wS2eOJ" data-id="gPp3wS2eOJ"
+        style="--bs:solid;--bw:0px;--bc:#121212;--shadow:none;--d:grid;--d-mobile:grid;--d-tablet:grid;--op:100%;--pt:20px;--pb:0px;--pt-mobile:12px;--pb-mobile:0px;--cg:32px;--pc:start;--gtc:minmax(0, 12fr);--w:100%;--w-tablet:100%;--w-mobile:100%;--bgc:#F4F4F4;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll"
+        class="gPp3wS2eOJ gp-mx-auto gp-mb-0 gp-grid gp-max-w-full gp-gap-y-0 gp-transition-colors gp-duration-200 gp-ease-in-out [&_*]:gp-max-w-full gp-grid-rows-[1fr]"
+    >
+    <div
+      label="Block" tag="Col" type="component"
+      style="--jc:start"
+      class="gtyMUBNxKm gp-relative gp-flex gp-flex-col"
+    >
+      {% render 'gp-section-543383723249239134-1', product: product, variant: variant, product_form_id: product_form_id, productSelectedVariant: productSelectedVariant, form: form %}
+       
+      
+    <div
+      parentTag="Col" id="glTo1Z_cvi" data-id="glTo1Z_cvi"
+        style="--bs:none;--bw:1px 1px 1px 1px;--bc:#121212;--shadow:none;--d:grid;--d-mobile:grid;--d-tablet:grid;--op:100%;--pt:0px;--pl:15px;--pb:48px;--pr:15px;--pt-mobile:20px;--pl-mobile:15px;--pb-mobile:42px;--pr-mobile:15px;--cg:32px;--pc:start;--gtc:minmax(0, 12fr);--w:100%;--w-tablet:100%;--w-mobile:100%;--bgc:#FDFDE7;--bgi:url({{ "gempages_490697560084710257-6576e416-5069-4818-ad43-52b8898b7375.png" | file_url }});--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll"
+        class="glTo1Z_cvi gp-mx-auto gp-mb-0 gp-grid gp-max-w-full gp-gap-y-0 gp-transition-colors gp-duration-200 gp-ease-in-out [&_*]:gp-max-w-full gp-grid-rows-[1fr]"
+    >
+    <div
+      label="Block" tag="Col" type="component"
+      style="--jc:start"
+      class="gFCl9KZpmf gp-relative gp-flex gp-flex-col"
+    >
+      
+       
+      
+    <div
+      parentTag="Col" id="gGgF4qMLww" data-id="gGgF4qMLww"
+        style="--bs:none;--bw:1px 1px 1px 1px;--bc:#121212;--shadow:none;--d:grid;--d-mobile:grid;--d-tablet:grid;--op:100%;--mb:32px;--mb-mobile:0px;--cg:8px;--pc:start;--gtc:minmax(0, 12fr);--w:770px;--w-tablet:770px;--w-mobile:var(--g-ct-w, 100%);--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll"
+        class="gGgF4qMLww gp-mx-auto gp-mb-0 gp-grid gp-max-w-full gp-gap-y-0 gp-transition-colors gp-duration-200 gp-ease-in-out [&_*]:gp-max-w-full gp-grid-rows-[1fr]"
+    >
+    <div
+      label="Block" tag="Col" type="component"
+      style="--jc:start"
+      class="gAnm9Yf-3w gp-relative gp-flex gp-flex-col"
+    >
+      
+  {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+  <gp-text data-id="gCkRzReVZy">
+    <div
+      parentTag="Col"
+        class="gCkRzReVZy "
+        style="--ta:left;--bs:none;--bw:1px 1px 1px 1px;--bc:#121212;--shadow:none;--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--mb:16px;--mb-mobile:20px"
+      >
+      <div class="gp-flex" style="--jc:left">
+        <h2
+          
+          data-gp-text
+          class="[&_p]:gp-inline [&_p]:after:gp-whitespace-pre-wrap [&_p]:after:gp-content-['\A'] gp-text"
+          style="--w:100%;--w-tablet:100%;--w-mobile:100%;--ta:center;--fs:normal;--ff:var(--g-font-heading, heading);--weight:700;--ls:normal;--size:40px;--size-tablet:33px;--size-mobile:29px;--lh:130%;--lh-tablet:130%;--lh-mobile:130%;--c:#ffffff;word-break:break-word;--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll;overflow:hidden"
+        >{{ section.settings.ggCkRzReVZy_text | replace: '$locationOrigin', locationOrigin }}</h2>
+      </div>
+    </div>
+    </gp-text>
+    
+    </div>
+    </div>
+   
+    
+       
+      
+    <div
+      parentTag="Col" id="gV9hrUSTFg" data-id="gV9hrUSTFg"
+        style="--bs:none;--bw:1px 1px 1px 1px;--bc:#121212;--shadow:none;--d:grid;--d-mobile:grid;--d-tablet:grid;--op:100%;--mb:0px;--mb-mobile:24px;--cg:30px;--cg-mobile:21px;--pc:start;--gtc:minmax(0, 8fr) minmax(0, 4fr);--gtc-mobile:minmax(0, 4fr) minmax(0, 8fr);--w:770px;--w-tablet:770px;--w-mobile:var(--g-ct-w, 100%);--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll"
+        class="gV9hrUSTFg gp-mx-auto gp-mb-0 gp-grid gp-max-w-full gp-gap-y-0 gp-transition-colors gp-duration-200 gp-ease-in-out [&_*]:gp-max-w-full gp-grid-rows-[1fr]"
+    >
+    <div
+      label="Block" tag="Col" type="component"
+      style="--jc:center;--jc-mobile:center;--o-mobile:1"
+      class="g1XHK9aEan gp-relative gp-flex gp-flex-col"
+    >
+      
+       
+      
+    <div
+      parentTag="Col" id="gdHQJ-Jhu1" data-id="gdHQJ-Jhu1"
+        style="--bs:none;--bw:1px 1px 1px 1px;--bc:#121212;--shadow:none;--d:grid;--d-mobile:grid;--d-tablet:grid;--op:100%;--mb:var(--g-s-l);--mb-mobile:0px;--cg:8px;--pc:start;--gtc:minmax(0, auto) minmax(0, auto);--gtc-mobile:minmax(0, auto) minmax(0, auto);--w:var(--g-ct-w, 1200px);--w-tablet:var(--g-ct-w, 100%);--w-mobile:var(--g-ct-w, 100%);--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll"
+        class="gdHQJ-Jhu1 gp-mx-auto gp-mb-0 gp-grid gp-max-w-full gp-gap-y-0 gp-transition-colors gp-duration-200 gp-ease-in-out [&_*]:gp-max-w-full gp-grid-rows-[1fr]"
+    >
+    <div
+      label="Block" tag="Col" type="component"
+      style="--jc:start"
+      class="gY1JLOD1iE gp-relative gp-flex gp-flex-col"
+    >
+      
+  <div
+      
+      style="--bs:none;--bw:1px 1px 1px 1px;--bc:#121212;--shadow:none;--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--mb:8px;--ta:left"
+      class="gp-leading-[0] gBxj7dp5Mb"
+    >
+      <div 
+      data-id="gBxj7dp5Mb"
+      class="icon-wrapper gp-inline-flex gp-overflow-hidden"
+      style="--bs:none;--bw:1px 1px 1px 1px;--bc:#000000"
+      >
+      <div
+      
+    >
+      <span
+        style="--c:#ff791f;--t:rotate(0deg);--w:32px;--w-tablet:32px;--w-mobile:32px;--h:32px;--h-tablet:32px;--h-mobile:32px;--minw:32px;--minw-tablet:32px;--minw-mobile:32px;--height-desktop:32px;--height-tablet:32px;--height-mobile:32px"
+        class="gp-inline-flex gp-items-center gp-justify-center gp-overflow-hidden [&>svg]:!gp-h-[var(--height-desktop)] [&>svg]:!gp-w-auto tablet:[&>svg]:!gp-h-[var(--height-tablet)] mobile:[&>svg]:!gp-h-[var(--height-mobile)]"
+      ><svg height="20" width="20" xmlns="http://www.w3.org/2000/svg"  viewBox="0 0 256 256" fill="currentColor" data-id="508817694263607656">
+              <path fill="currentColor" strokeLinecap="round" strokeLinejoin="round" fill="currentColor" d="M208,32H48A16,16,0,0,0,32,48V208a16,16,0,0,0,16,16H208a16,16,0,0,0,16-16V48A16,16,0,0,0,208,32Zm0,176H48V48H208V208ZM140,80v96a8,8,0,0,1-16,0V95l-11.56,7.71a8,8,0,1,1-8.88-13.32l24-16A8,8,0,0,1,140,80Z" /></svg></span>
+    </div>
+      </div>
+    </div>
+    
+    </div><div
+      label="Block" tag="Col" type="component"
+      style="--jc:start"
+      class="gRcx3TmLDG gp-relative gp-flex gp-flex-col"
+    >
+      
+  {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+  <gp-text data-id="gtfdNIgha1">
+    <div
+      parentTag="Col"
+        class="gtfdNIgha1 "
+        style="--ta:left;--bs:solid;--bw:0px;--bc:#121212;--shadow:none;--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--mb:8px;--mb-mobile:7px"
+      >
+      <div class="gp-flex" style="--jc:left">
+        <div
+          
+          data-gp-text
+          class="[&_p]:gp-inline [&_p]:after:gp-whitespace-pre-wrap [&_p]:after:gp-content-['\A'] gp-text"
+          style="--w:100%;--w-tablet:100%;--w-mobile:100%;--ta:left;--line-clamp:unset;--line-clamp-tablet:unset;--line-clamp-mobile:unset;--fs:normal;--ff:var(--g-font-body, body);--weight:700;--ls:normal;--size:19px;--size-tablet:19px;--size-mobile:17px;--lh:130%;--lh-tablet:130%;--lh-mobile:130%;--c:#ffffff;--tt:uppercase;word-break:break-word;--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll;overflow:hidden"
+        >{{ section.settings.ggtfdNIgha1_text | replace: '$locationOrigin', locationOrigin }}</div>
+      </div>
+    </div>
+    </gp-text>
+    
+      <style id="custom-css-gtfdNIgha1">
+        .gtfdNIgha1 {
+
+}
+.gtfdNIgha1 p {
+
+}
+      </style>
+    
+    </div>
+    </div>
+   
+    
+  {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+  <gp-text data-id="gmV868o6Cc">
+    <div
+      parentTag="Col"
+        class="gmV868o6Cc "
+        style="--ta:left;--bs:solid;--bw:0px;--bc:#121212;--shadow:none;--d:block;--d-mobile:block;--d-tablet:block;--op:100%"
+      >
+      <div class="gp-flex" style="--jc:left">
+        <div
+          
+          data-gp-text
+          class="[&_p]:gp-inline [&_p]:after:gp-whitespace-pre-wrap [&_p]:after:gp-content-['\A'] gp-text"
+          style="--w:100%;--w-tablet:100%;--w-mobile:100%;--ta:left;--line-clamp:unset;--line-clamp-tablet:unset;--line-clamp-mobile:unset;--fs:normal;--ff:var(--g-font-body, body);--weight:400;--ls:normal;--size:16px;--size-tablet:16px;--size-mobile:14px;--lh:130%;--lh-tablet:130%;--lh-mobile:130%;--c:#ffffff;word-break:break-word;--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll;overflow:hidden"
+        >{{ section.settings.ggmV868o6Cc_text | replace: '$locationOrigin', locationOrigin }}</div>
+      </div>
+    </div>
+    </gp-text>
+    
+      <style id="custom-css-gmV868o6Cc">
+        .gmV868o6Cc {
+
+}
+.gmV868o6Cc p {
+
+}
+      </style>
+    
+    </div><div
+      label="Block" tag="Col" type="component"
+      style="--jc:center;--jc-mobile:center;--o-mobile:0"
+      class="g89lg91okH gp-relative gp-flex gp-flex-col"
+    >
+      <div
+    
+     data-id="g2uvXZghfr"
+    role="presentation"
+    class="gp-group/image g2uvXZghfr gp-flex-none gp-h-auto mobile:gp-flex-none mobile:gp-h-auto tablet:gp-flex-none tablet:gp-h-auto"
+    style="--bs:solid;--bw:0px;--bc:#121212;--shadow:none;--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--ta:center"
+    >
+      <div
+        class="pointer-events-auto gp-h-full gp-flex"
+        
+        class="gp-h-full gp-w-full"
+        style="--shadow:none;border-radius:inherit;--jc:center"
+      >
+        
+  <picture style="border-radius: inherit" class="gp-contents">
+  
+      <source media="(max-width: 767px)" data-srcSet="{{ "gempages_490697560084710257-8b1f8de2-beb1-4a5d-8780-31bc3c606af5.jpg" | file_url }}" srcset="{{ "gempages_490697560084710257-8b1f8de2-beb1-4a5d-8780-31bc3c606af5.jpg" | file_url }}" />
+      <source media="(max-width: 1024px)" data-srcSet="{{ "gempages_490697560084710257-8b1f8de2-beb1-4a5d-8780-31bc3c606af5.jpg" | file_url }}" srcset="{{ "gempages_490697560084710257-8b1f8de2-beb1-4a5d-8780-31bc3c606af5.jpg" | file_url }}" />
+      <img
+        
+        class="gp-h-full gp-max-w-full gp-flex"
+        src="{{ "gempages_490697560084710257-8b1f8de2-beb1-4a5d-8780-31bc3c606af5.jpg" | file_url }}"
+        data-src="{{ "gempages_490697560084710257-8b1f8de2-beb1-4a5d-8780-31bc3c606af5.jpg" | file_url }}"
+        width="100%"
+        alt=""
+        style="--aspect:1/1;--aspect-tablet:1/1;--aspect-mobile:1/1;--objf:cover;--h:auto;--h-tablet:auto;--h-mobile:auto;--b:none;--bc:#ff791f;--bw:3px 3px 3px 3px;--bblr:8px;--bbrr:8px;--btlr:8px;--btrr:8px;--radiusType:custom"
+      />
+    
+  </picture>
+      </div>
+  </div>
+      <style id="custom-css-g2uvXZghfr">
+        .g2uvXZghfr {
+
+}
+.g2uvXZghfr > figure > img {
+
+}
+      </style>
+    
+    </div>
+    </div>
+   
+    
+       
+      
+    <div
+      parentTag="Col" id="g-G7Yz86uK" data-id="g-G7Yz86uK"
+        style="--bs:none;--bw:1px 1px 1px 1px;--bc:#121212;--shadow:none;--d:grid;--d-mobile:grid;--d-tablet:grid;--op:100%;--mb:0px;--mb-mobile:24px;--cg:30px;--cg-mobile:21px;--pc:start;--gtc:minmax(0, 4fr) minmax(0, 8fr);--gtc-mobile:minmax(0, 8fr) minmax(0, 4fr);--w:770px;--w-tablet:770px;--w-mobile:var(--g-ct-w, 100%);--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll"
+        class="g-G7Yz86uK gp-mx-auto gp-mb-0 gp-grid gp-max-w-full gp-gap-y-0 gp-transition-colors gp-duration-200 gp-ease-in-out [&_*]:gp-max-w-full gp-grid-rows-[1fr]"
+    >
+    <div
+      label="Block" tag="Col" type="component"
+      style="--jc:center;--jc-mobile:center;--o-mobile:1"
+      class="gD6NHhX8NO gp-relative gp-flex gp-flex-col"
+    >
+      <div
+    
+     data-id="gbYXbU7X0a"
+    role="presentation"
+    class="gp-group/image gbYXbU7X0a gp-flex-none gp-h-auto mobile:gp-flex-none mobile:gp-h-auto tablet:gp-flex-none tablet:gp-h-auto"
+    style="--bs:solid;--bw:0px;--bc:#121212;--shadow:none;--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--mb:8px;--ta:center"
+    >
+      <div
+        class="pointer-events-auto gp-h-full gp-flex"
+        
+        class="gp-h-full gp-w-full"
+        style="--shadow:none;border-radius:inherit;--jc:center"
+      >
+        
+  <picture style="border-radius: inherit" class="gp-contents">
+  
+      <source media="(max-width: 767px)" data-srcSet="{{ "gempages_490697560084710257-29b885cf-bf8d-424b-a2f6-910c9d6e95fc.png" | file_url }}" srcset="{{ "gempages_490697560084710257-29b885cf-bf8d-424b-a2f6-910c9d6e95fc.png" | file_url }}" />
+      <source media="(max-width: 1024px)" data-srcSet="{{ "gempages_490697560084710257-29b885cf-bf8d-424b-a2f6-910c9d6e95fc.png" | file_url }}" srcset="{{ "gempages_490697560084710257-29b885cf-bf8d-424b-a2f6-910c9d6e95fc.png" | file_url }}" />
+      <img
+        
+        class="gp-h-full gp-max-w-full gp-flex"
+        src="{{ "gempages_490697560084710257-29b885cf-bf8d-424b-a2f6-910c9d6e95fc.png" | file_url }}"
+        data-src="{{ "gempages_490697560084710257-29b885cf-bf8d-424b-a2f6-910c9d6e95fc.png" | file_url }}"
+        width="100%"
+        alt=""
+        style="--aspect:1/1;--aspect-tablet:1/1;--aspect-mobile:1/1;--objf:cover;--h:auto;--h-tablet:auto;--h-mobile:auto;--b:none;--bc:#ff791f;--bw:3px 3px 3px 3px;--bblr:8px;--bbrr:8px;--btlr:8px;--btrr:8px;--radiusType:custom"
+      />
+    
+  </picture>
+      </div>
+  </div>
+      <style id="custom-css-gbYXbU7X0a">
+        .gbYXbU7X0a {
+
+}
+.gbYXbU7X0a > figure > img {
+
+}
+      </style>
+    
+    </div><div
+      label="Block" tag="Col" type="component"
+      style="--jc:center;--jc-mobile:center;--o-mobile:0"
+      class="gualZ1jkML gp-relative gp-flex gp-flex-col"
+    >
+      
+       
+      
+    <div
+      parentTag="Col" id="gXhoZEY9fB" data-id="gXhoZEY9fB"
+        style="--bs:none;--bw:1px 1px 1px 1px;--bc:#121212;--shadow:none;--d:grid;--d-mobile:grid;--d-tablet:grid;--op:100%;--mb:var(--g-s-l);--mb-mobile:0px;--cg:8px;--pc:start;--gtc:minmax(0, auto) minmax(0, auto);--gtc-mobile:minmax(0, auto) minmax(0, auto);--w:var(--g-ct-w, 1200px);--w-tablet:var(--g-ct-w, 100%);--w-mobile:var(--g-ct-w, 100%);--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll"
+        class="gXhoZEY9fB gp-mx-auto gp-mb-0 gp-grid gp-max-w-full gp-gap-y-0 gp-transition-colors gp-duration-200 gp-ease-in-out [&_*]:gp-max-w-full gp-grid-rows-[1fr]"
+    >
+    <div
+      label="Block" tag="Col" type="component"
+      style="--jc:start"
+      class="gy-lJAR9r2 gp-relative gp-flex gp-flex-col"
+    >
+      
+  <div
+      
+      style="--bs:none;--bw:1px 1px 1px 1px;--bc:#121212;--shadow:none;--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--mb:8px;--ta:left"
+      class="gp-leading-[0] gQ59D1vHQf"
+    >
+      <div 
+      data-id="gQ59D1vHQf"
+      class="icon-wrapper gp-inline-flex gp-overflow-hidden"
+      style="--bs:none;--bw:1px 1px 1px 1px;--bc:#000000"
+      >
+      <div
+      
+    >
+      <span
+        style="--c:#ff791f;--t:rotate(0deg);--w:32px;--w-tablet:32px;--w-mobile:32px;--h:32px;--h-tablet:32px;--h-mobile:32px;--minw:32px;--minw-tablet:32px;--minw-mobile:32px;--height-desktop:32px;--height-tablet:32px;--height-mobile:32px"
+        class="gp-inline-flex gp-items-center gp-justify-center gp-overflow-hidden [&>svg]:!gp-h-[var(--height-desktop)] [&>svg]:!gp-w-auto tablet:[&>svg]:!gp-h-[var(--height-tablet)] mobile:[&>svg]:!gp-h-[var(--height-mobile)]"
+      ><svg height="20" width="20" xmlns="http://www.w3.org/2000/svg"  viewBox="0 0 256 256" fill="currentColor" data-id="508817694263869800">
+              <path fill="currentColor" strokeLinecap="round" strokeLinejoin="round" fill="currentColor" d="M208,32H48A16,16,0,0,0,32,48V208a16,16,0,0,0,16,16H208a16,16,0,0,0,16-16V48A16,16,0,0,0,208,32Zm0,176H48V48H208V208Zm-48-32a8,8,0,0,1-8,8H104a8,8,0,0,1-6.4-12.8l43.17-57.56a16,16,0,1,0-27.86-15,8,8,0,0,1-15.09-5.34,32.43,32.43,0,0,1,4.62-8.59,32,32,0,1,1,51.11,38.52L120,168h32A8,8,0,0,1,160,176Z" /></svg></span>
+    </div>
+      </div>
+    </div>
+    
+    </div><div
+      label="Block" tag="Col" type="component"
+      style="--jc:start"
+      class="gZPXqYCewi gp-relative gp-flex gp-flex-col"
+    >
+      
+  {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+  <gp-text data-id="gcUOEVylfa">
+    <div
+      parentTag="Col"
+        class="gcUOEVylfa "
+        style="--ta:left;--bs:solid;--bw:0px;--bc:#121212;--shadow:none;--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--mb:8px;--mb-mobile:7px"
+      >
+      <div class="gp-flex" style="--jc:left">
+        <div
+          
+          data-gp-text
+          class="[&_p]:gp-inline [&_p]:after:gp-whitespace-pre-wrap [&_p]:after:gp-content-['\A'] gp-text"
+          style="--w:100%;--w-tablet:100%;--w-mobile:100%;--ta:left;--line-clamp:unset;--line-clamp-tablet:unset;--line-clamp-mobile:unset;--fs:normal;--ff:var(--g-font-body, body);--weight:700;--ls:normal;--size:19px;--size-tablet:19px;--size-mobile:17px;--lh:130%;--lh-tablet:130%;--lh-mobile:130%;--c:#ffffff;--tt:uppercase;word-break:break-word;--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll;overflow:hidden"
+        >{{ section.settings.ggcUOEVylfa_text | replace: '$locationOrigin', locationOrigin }}</div>
+      </div>
+    </div>
+    </gp-text>
+    
+      <style id="custom-css-gcUOEVylfa">
+        .gcUOEVylfa {
+
+}
+.gcUOEVylfa p {
+
+}
+      </style>
+    
+    </div>
+    </div>
+   
+    
+  {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+  <gp-text data-id="gzKxGkmKII">
+    <div
+      parentTag="Col"
+        class="gzKxGkmKII "
+        style="--ta:left;--bs:solid;--bw:0px;--bc:#121212;--shadow:none;--d:block;--d-mobile:block;--d-tablet:block;--op:100%"
+      >
+      <div class="gp-flex" style="--jc:left">
+        <div
+          
+          data-gp-text
+          class="[&_p]:gp-inline [&_p]:after:gp-whitespace-pre-wrap [&_p]:after:gp-content-['\A'] gp-text"
+          style="--w:100%;--w-tablet:100%;--w-mobile:100%;--ta:left;--line-clamp:unset;--line-clamp-tablet:unset;--line-clamp-mobile:unset;--fs:normal;--ff:var(--g-font-body, body);--weight:400;--ls:normal;--size:16px;--size-tablet:16px;--size-mobile:14px;--lh:130%;--lh-tablet:130%;--lh-mobile:130%;--c:#ffffff;word-break:break-word;--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll;overflow:hidden"
+        >{{ section.settings.ggzKxGkmKII_text | replace: '$locationOrigin', locationOrigin }}</div>
+      </div>
+    </div>
+    </gp-text>
+    
+      <style id="custom-css-gzKxGkmKII">
+        .gzKxGkmKII {
+
+}
+.gzKxGkmKII p {
+
+}
+      </style>
+    
+    </div>
+    </div>
+   
+    
+       
+      
+    <div
+      parentTag="Col" id="gwDmyFiP7h" data-id="gwDmyFiP7h"
+        style="--bs:none;--bw:1px 1px 1px 1px;--bc:#121212;--shadow:none;--d:grid;--d-mobile:grid;--d-tablet:grid;--op:100%;--mb:0px;--mb-mobile:70px;--cg:30px;--cg-mobile:21px;--pc:start;--gtc:minmax(0, 8fr) minmax(0, 4fr);--gtc-mobile:minmax(0, 4fr) minmax(0, 8fr);--w:770px;--w-tablet:770px;--w-mobile:var(--g-ct-w, 100%);--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll"
+        class="gwDmyFiP7h gp-mx-auto gp-mb-0 gp-grid gp-max-w-full gp-gap-y-0 gp-transition-colors gp-duration-200 gp-ease-in-out [&_*]:gp-max-w-full gp-grid-rows-[1fr]"
+    >
+    <div
+      label="Block" tag="Col" type="component"
+      style="--jc:center;--jc-mobile:center;--o-mobile:1"
+      class="gplznTtG3w gp-relative gp-flex gp-flex-col"
+    >
+      
+       
+      
+    <div
+      parentTag="Col" id="g2QM9vlgtp" data-id="g2QM9vlgtp"
+        style="--bs:none;--bw:1px 1px 1px 1px;--bc:#121212;--shadow:none;--d:grid;--d-mobile:grid;--d-tablet:grid;--op:100%;--mb:var(--g-s-l);--mb-mobile:0px;--cg:8px;--pc:start;--gtc:minmax(0, auto) minmax(0, auto);--gtc-mobile:minmax(0, auto) minmax(0, auto);--w:var(--g-ct-w, 1200px);--w-tablet:var(--g-ct-w, 100%);--w-mobile:var(--g-ct-w, 100%);--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll"
+        class="g2QM9vlgtp gp-mx-auto gp-mb-0 gp-grid gp-max-w-full gp-gap-y-0 gp-transition-colors gp-duration-200 gp-ease-in-out [&_*]:gp-max-w-full gp-grid-rows-[1fr]"
+    >
+    <div
+      label="Block" tag="Col" type="component"
+      style="--jc:start"
+      class="gEwnUuIvXJ gp-relative gp-flex gp-flex-col"
+    >
+      
+  <div
+      
+      style="--bs:none;--bw:1px 1px 1px 1px;--bc:#121212;--shadow:none;--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--mb:8px;--ta:left"
+      class="gp-leading-[0] gWkYEv4VOw"
+    >
+      <div 
+      data-id="gWkYEv4VOw"
+      class="icon-wrapper gp-inline-flex gp-overflow-hidden"
+      style="--bs:none;--bw:1px 1px 1px 1px;--bc:#000000"
+      >
+      <div
+      
+    >
+      <span
+        style="--c:#ff791f;--t:rotate(0deg);--w:32px;--w-tablet:32px;--w-mobile:32px;--h:32px;--h-tablet:32px;--h-mobile:32px;--minw:32px;--minw-tablet:32px;--minw-mobile:32px;--height-desktop:32px;--height-tablet:32px;--height-mobile:32px"
+        class="gp-inline-flex gp-items-center gp-justify-center gp-overflow-hidden [&>svg]:!gp-h-[var(--height-desktop)] [&>svg]:!gp-w-auto tablet:[&>svg]:!gp-h-[var(--height-tablet)] mobile:[&>svg]:!gp-h-[var(--height-mobile)]"
+      ><svg height="20" width="20" xmlns="http://www.w3.org/2000/svg"  viewBox="0 0 256 256" fill="currentColor" data-id="508817694263804264">
+              <path fill="currentColor" strokeLinecap="round" strokeLinejoin="round" fill="currentColor" d="M208,32H48A16,16,0,0,0,32,48V208a16,16,0,0,0,16,16H208a16,16,0,0,0,16-16V48A16,16,0,0,0,208,32Zm0,176H48V48H208V208Zm-48-60a36,36,0,0,1-61.71,25.19A8,8,0,1,1,109.71,162,20,20,0,1,0,124,128a8,8,0,0,1-6.55-12.59L136.63,88H104a8,8,0,0,1,0-16h48a8,8,0,0,1,6.55,12.59l-21,30A36.07,36.07,0,0,1,160,148Z" /></svg></span>
+    </div>
+      </div>
+    </div>
+    
+    </div><div
+      label="Block" tag="Col" type="component"
+      style="--jc:start"
+      class="gWdXP_F66u gp-relative gp-flex gp-flex-col"
+    >
+      
+  {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+  <gp-text data-id="gvDugj3WOJ">
+    <div
+      parentTag="Col"
+        class="gvDugj3WOJ "
+        style="--ta:left;--bs:solid;--bw:0px;--bc:#121212;--shadow:none;--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--mb:8px;--mb-mobile:7px"
+      >
+      <div class="gp-flex" style="--jc:left">
+        <div
+          
+          data-gp-text
+          class="[&_p]:gp-inline [&_p]:after:gp-whitespace-pre-wrap [&_p]:after:gp-content-['\A'] gp-text"
+          style="--w:100%;--w-tablet:100%;--w-mobile:100%;--ta:left;--line-clamp:unset;--line-clamp-tablet:unset;--line-clamp-mobile:unset;--fs:normal;--ff:var(--g-font-body, body);--weight:700;--ls:normal;--size:19px;--size-tablet:19px;--size-mobile:17px;--lh:130%;--lh-tablet:130%;--lh-mobile:130%;--c:#ffffff;--tt:uppercase;word-break:break-word;--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll;overflow:hidden"
+        >{{ section.settings.ggvDugj3WOJ_text | replace: '$locationOrigin', locationOrigin }}</div>
+      </div>
+    </div>
+    </gp-text>
+    
+      <style id="custom-css-gvDugj3WOJ">
+        .gvDugj3WOJ {
+
+}
+.gvDugj3WOJ p {
+
+}
+      </style>
+    
+    </div>
+    </div>
+   
+    
+  {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+  <gp-text data-id="gFmUvDCywQ">
+    <div
+      parentTag="Col"
+        class="gFmUvDCywQ "
+        style="--ta:left;--bs:solid;--bw:0px;--bc:#121212;--shadow:none;--d:block;--d-mobile:block;--d-tablet:block;--op:100%"
+      >
+      <div class="gp-flex" style="--jc:left">
+        <div
+          
+          data-gp-text
+          class="[&_p]:gp-inline [&_p]:after:gp-whitespace-pre-wrap [&_p]:after:gp-content-['\A'] gp-text"
+          style="--w:100%;--w-tablet:100%;--w-mobile:100%;--ta:left;--line-clamp:unset;--line-clamp-tablet:unset;--line-clamp-mobile:unset;--fs:normal;--ff:var(--g-font-body, body);--weight:400;--ls:normal;--size:16px;--size-tablet:16px;--size-mobile:14px;--lh:130%;--lh-tablet:130%;--lh-mobile:130%;--c:#ffffff;word-break:break-word;--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll;overflow:hidden"
+        >{{ section.settings.ggFmUvDCywQ_text | replace: '$locationOrigin', locationOrigin }}</div>
+      </div>
+    </div>
+    </gp-text>
+    
+      <style id="custom-css-gFmUvDCywQ">
+        .gFmUvDCywQ {
+
+}
+.gFmUvDCywQ p {
+
+}
+      </style>
+    
+    </div><div
+      label="Block" tag="Col" type="component"
+      style="--jc:center;--jc-mobile:center;--o-mobile:0"
+      class="gCl6zuHpR9 gp-relative gp-flex gp-flex-col"
+    >
+      <div
+    
+     data-id="gzHCJvfiZk"
+    role="presentation"
+    class="gp-group/image gzHCJvfiZk gp-flex-none gp-h-auto mobile:gp-flex-none mobile:gp-h-auto tablet:gp-flex-none tablet:gp-h-auto"
+    style="--bs:solid;--bw:0px;--bc:#121212;--shadow:none;--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--ta:center"
+    >
+      <div
+        class="pointer-events-auto gp-h-full gp-flex"
+        
+        class="gp-h-full gp-w-full"
+        style="--shadow:none;border-radius:inherit;--jc:center"
+      >
+        
+  <picture style="border-radius: inherit" class="gp-contents">
+  
+      <source media="(max-width: 767px)" data-srcSet="{{ "gempages_490697560084710257-0d9dbfc2-f632-4ae5-a4da-f57a4f078168.png" | file_url }}" srcset="{{ "gempages_490697560084710257-0d9dbfc2-f632-4ae5-a4da-f57a4f078168.png" | file_url }}" />
+      <source media="(max-width: 1024px)" data-srcSet="{{ "gempages_490697560084710257-0d9dbfc2-f632-4ae5-a4da-f57a4f078168.png" | file_url }}" srcset="{{ "gempages_490697560084710257-0d9dbfc2-f632-4ae5-a4da-f57a4f078168.png" | file_url }}" />
+      <img
+        
+        class="gp-h-full gp-max-w-full gp-flex"
+        src="{{ "gempages_490697560084710257-0d9dbfc2-f632-4ae5-a4da-f57a4f078168.png" | file_url }}"
+        data-src="{{ "gempages_490697560084710257-0d9dbfc2-f632-4ae5-a4da-f57a4f078168.png" | file_url }}"
+        width="100%"
+        alt=""
+        style="--aspect:1/1;--aspect-tablet:1/1;--aspect-mobile:1/1;--objf:cover;--h:auto;--h-tablet:auto;--h-mobile:auto;--b:none;--bc:#ff791f;--bw:3px 3px 3px 3px;--bblr:8px;--bbrr:8px;--btlr:8px;--btrr:8px;--radiusType:custom"
+      />
+    
+  </picture>
+      </div>
+  </div>
+      <style id="custom-css-gzHCJvfiZk">
+        .gzHCJvfiZk {
+
+}
+.gzHCJvfiZk > figure > img {
+
+}
+      </style>
+    
+    </div>
+    </div>
+   
+    
+       
+      
+    <div
+      parentTag="Col" id="gxPgGKreCV" data-id="gxPgGKreCV"
+        style="--bs:none;--bw:1px 1px 1px 1px;--bc:#121212;--shadow:none;--d:grid;--d-mobile:grid;--d-tablet:grid;--op:100%;--mb:0px;--mb-mobile:28px;--cg:30px;--cg-mobile:21px;--pc:start;--gtc:minmax(0, 4fr) minmax(0, 8fr);--gtc-mobile:minmax(0, 8fr) minmax(0, 4fr);--w:770px;--w-tablet:770px;--w-mobile:var(--g-ct-w, 100%);--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll"
+        class="gxPgGKreCV gp-mx-auto gp-mb-0 gp-grid gp-max-w-full gp-gap-y-0 gp-transition-colors gp-duration-200 gp-ease-in-out [&_*]:gp-max-w-full gp-grid-rows-[1fr]"
+    >
+    <div
+      label="Block" tag="Col" type="component"
+      style="--jc:center;--jc-mobile:center;--o-mobile:1"
+      class="gf4_RTw0H9 gp-relative gp-flex gp-flex-col"
+    >
+      <div
+    
+     data-id="g1C5mzWaD1"
+    role="presentation"
+    class="gp-group/image g1C5mzWaD1 gp-flex-none gp-h-auto mobile:gp-flex-none mobile:gp-h-auto tablet:gp-flex-none tablet:gp-h-auto"
+    style="--bs:solid;--bw:0px;--bc:#121212;--shadow:none;--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--mb:8px;--ta:center"
+    >
+      <div
+        class="pointer-events-auto gp-h-full gp-flex"
+        
+        class="gp-h-full gp-w-full"
+        style="--shadow:none;border-radius:inherit;--jc:center"
+      >
+        
+  <picture style="border-radius: inherit" class="gp-contents">
+  
+      <source media="(max-width: 767px)" data-srcSet="{{ "gempages_490697560084710257-16f23f25-a31e-469d-ac0f-0e8d4ba55b0d.png" | file_url }}" srcset="{{ "gempages_490697560084710257-16f23f25-a31e-469d-ac0f-0e8d4ba55b0d.png" | file_url }}" />
+      <source media="(max-width: 1024px)" data-srcSet="{{ "gempages_490697560084710257-16f23f25-a31e-469d-ac0f-0e8d4ba55b0d.png" | file_url }}" srcset="{{ "gempages_490697560084710257-16f23f25-a31e-469d-ac0f-0e8d4ba55b0d.png" | file_url }}" />
+      <img
+        
+        class="gp-h-full gp-max-w-full gp-flex"
+        src="{{ "gempages_490697560084710257-16f23f25-a31e-469d-ac0f-0e8d4ba55b0d.png" | file_url }}"
+        data-src="{{ "gempages_490697560084710257-16f23f25-a31e-469d-ac0f-0e8d4ba55b0d.png" | file_url }}"
+        width="100%"
+        alt=""
+        style="--aspect:1/1;--aspect-tablet:1/1;--aspect-mobile:1/1;--objf:cover;--h:auto;--h-tablet:auto;--h-mobile:auto;--b:none;--bc:#ff791f;--bw:3px 3px 3px 3px;--bblr:8px;--bbrr:8px;--btlr:8px;--btrr:8px;--radiusType:custom"
+      />
+    
+  </picture>
+      </div>
+  </div>
+      <style id="custom-css-g1C5mzWaD1">
+        .g1C5mzWaD1 {
+
+}
+.g1C5mzWaD1 > figure > img {
+
+}
+      </style>
+    
+    </div><div
+      label="Block" tag="Col" type="component"
+      style="--jc:center;--jc-mobile:center;--o-mobile:0"
+      class="grTaUo-RfK gp-relative gp-flex gp-flex-col"
+    >
+      
+       
+      
+    <div
+      parentTag="Col" id="gVPVY6X3rm" data-id="gVPVY6X3rm"
+        style="--bs:none;--bw:1px 1px 1px 1px;--bc:#121212;--shadow:none;--d:grid;--d-mobile:grid;--d-tablet:grid;--op:100%;--mb:var(--g-s-l);--mb-mobile:0px;--cg:8px;--pc:start;--gtc:minmax(0, auto) minmax(0, auto);--gtc-mobile:minmax(0, auto) minmax(0, auto);--w:var(--g-ct-w, 1200px);--w-tablet:var(--g-ct-w, 100%);--w-mobile:var(--g-ct-w, 100%);--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll"
+        class="gVPVY6X3rm gp-mx-auto gp-mb-0 gp-grid gp-max-w-full gp-gap-y-0 gp-transition-colors gp-duration-200 gp-ease-in-out [&_*]:gp-max-w-full gp-grid-rows-[1fr]"
+    >
+    <div
+      label="Block" tag="Col" type="component"
+      style="--jc:start"
+      class="gK298k-N85 gp-relative gp-flex gp-flex-col"
+    >
+      
+  <div
+      
+      style="--bs:none;--bw:1px 1px 1px 1px;--bc:#121212;--shadow:none;--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--mb:8px;--ta:left"
+      class="gp-leading-[0] gFTaUmutCC"
+    >
+      <div 
+      data-id="gFTaUmutCC"
+      class="icon-wrapper gp-inline-flex gp-overflow-hidden"
+      style="--bs:none;--bw:1px 1px 1px 1px;--bc:#000000"
+      >
+      <div
+      
+    >
+      <span
+        style="--c:#ff791f;--t:rotate(0deg);--w:32px;--w-tablet:32px;--w-mobile:32px;--h:32px;--h-tablet:32px;--h-mobile:32px;--minw:32px;--minw-tablet:32px;--minw-mobile:32px;--height-desktop:32px;--height-tablet:32px;--height-mobile:32px"
+        class="gp-inline-flex gp-items-center gp-justify-center gp-overflow-hidden [&>svg]:!gp-h-[var(--height-desktop)] [&>svg]:!gp-w-auto tablet:[&>svg]:!gp-h-[var(--height-tablet)] mobile:[&>svg]:!gp-h-[var(--height-mobile)]"
+      ><svg height="20" width="20" xmlns="http://www.w3.org/2000/svg"  viewBox="0 0 256 256" fill="currentColor" data-id="508817694263476584">
+              <path fill="currentColor" strokeLinecap="round" strokeLinejoin="round" fill="currentColor" d="M208,32H48A16,16,0,0,0,32,48V208a16,16,0,0,0,16,16H208a16,16,0,0,0,16-16V48A16,16,0,0,0,208,32Zm0,176H48V48H208V208Zm-48-64h-8V80a8,8,0,0,0-14.31-4.91l-56,72A8,8,0,0,0,88,160h48v16a8,8,0,0,0,16,0V160h8a8,8,0,0,0,0-16Zm-24,0H104.36L136,103.32Z" /></svg></span>
+    </div>
+      </div>
+    </div>
+    
+    </div><div
+      label="Block" tag="Col" type="component"
+      style="--jc:start"
+      class="gngyYYAZea gp-relative gp-flex gp-flex-col"
+    >
+      
+  {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+  <gp-text data-id="gh2yD-m1qI">
+    <div
+      parentTag="Col"
+        class="gh2yD-m1qI "
+        style="--ta:left;--bs:solid;--bw:0px;--bc:#121212;--shadow:none;--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--mb:8px;--mb-mobile:7px"
+      >
+      <div class="gp-flex" style="--jc:left">
+        <div
+          
+          data-gp-text
+          class="[&_p]:gp-inline [&_p]:after:gp-whitespace-pre-wrap [&_p]:after:gp-content-['\A'] gp-text"
+          style="--w:100%;--w-tablet:100%;--w-mobile:100%;--ta:left;--line-clamp:unset;--line-clamp-tablet:unset;--line-clamp-mobile:unset;--fs:normal;--ff:var(--g-font-body, body);--weight:700;--ls:normal;--size:19px;--size-tablet:19px;--size-mobile:17px;--lh:130%;--lh-tablet:130%;--lh-mobile:130%;--c:#242424;--tt:uppercase;word-break:break-word;--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll;overflow:hidden"
+        >{{ section.settings.ggh2yD-m1qI_text | replace: '$locationOrigin', locationOrigin }}</div>
+      </div>
+    </div>
+    </gp-text>
+    
+      <style id="custom-css-gh2yD-m1qI">
+        .gh2yD-m1qI {
+
+}
+.gh2yD-m1qI p {
+
+}
+      </style>
+    
+    </div>
+    </div>
+   
+    
+  {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+  <gp-text data-id="gfHyVM-HrN">
+    <div
+      parentTag="Col"
+        class="gfHyVM-HrN "
+        style="--ta:left;--bs:solid;--bw:0px;--bc:#121212;--shadow:none;--d:block;--d-mobile:block;--d-tablet:block;--op:100%"
+      >
+      <div class="gp-flex" style="--jc:left">
+        <div
+          
+          data-gp-text
+          class="[&_p]:gp-inline [&_p]:after:gp-whitespace-pre-wrap [&_p]:after:gp-content-['\A'] gp-text"
+          style="--w:100%;--w-tablet:100%;--w-mobile:100%;--ta:left;--line-clamp:unset;--line-clamp-tablet:unset;--line-clamp-mobile:unset;--fs:normal;--ff:var(--g-font-body, body);--weight:400;--ls:normal;--size:16px;--size-tablet:16px;--size-mobile:14px;--lh:130%;--lh-tablet:130%;--lh-mobile:130%;--c:#242424;word-break:break-word;--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll;overflow:hidden"
+        >{{ section.settings.ggfHyVM-HrN_text | replace: '$locationOrigin', locationOrigin }}</div>
+      </div>
+    </div>
+    </gp-text>
+    
+      <style id="custom-css-gfHyVM-HrN">
+        .gfHyVM-HrN {
+
+}
+.gfHyVM-HrN p {
+
+}
+      </style>
+    
+    </div>
+    </div>
+   
+    
+       
+      
+    <div
+      parentTag="Col" id="gbkjPbkjdy" data-id="gbkjPbkjdy"
+        style="--bs:none;--bw:1px 1px 1px 1px;--bc:#121212;--shadow:none;--d:grid;--d-mobile:grid;--d-tablet:grid;--op:100%;--mb:60px;--mb-mobile:40px;--cg:30px;--cg-mobile:21px;--pc:start;--gtc:minmax(0, 8fr) minmax(0, 4fr);--gtc-mobile:minmax(0, 4fr) minmax(0, 8fr);--w:770px;--w-tablet:770px;--w-mobile:var(--g-ct-w, 100%);--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll"
+        class="gbkjPbkjdy gp-mx-auto gp-mb-0 gp-grid gp-max-w-full gp-gap-y-0 gp-transition-colors gp-duration-200 gp-ease-in-out [&_*]:gp-max-w-full gp-grid-rows-[1fr]"
+    >
+    <div
+      label="Block" tag="Col" type="component"
+      style="--jc:center;--jc-mobile:center;--o-mobile:1"
+      class="gdYTPoQ16P gp-relative gp-flex gp-flex-col"
+    >
+      
+       
+      
+    <div
+      parentTag="Col" id="gGribWqZbq" data-id="gGribWqZbq"
+        style="--bs:none;--bw:1px 1px 1px 1px;--bc:#121212;--shadow:none;--d:grid;--d-mobile:grid;--d-tablet:grid;--op:100%;--mb:var(--g-s-l);--mb-mobile:0px;--cg:8px;--pc:start;--gtc:minmax(0, auto) minmax(0, auto);--gtc-mobile:minmax(0, auto) minmax(0, auto);--w:var(--g-ct-w, 1200px);--w-tablet:var(--g-ct-w, 100%);--w-mobile:var(--g-ct-w, 100%);--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll"
+        class="gGribWqZbq gp-mx-auto gp-mb-0 gp-grid gp-max-w-full gp-gap-y-0 gp-transition-colors gp-duration-200 gp-ease-in-out [&_*]:gp-max-w-full gp-grid-rows-[1fr]"
+    >
+    <div
+      label="Block" tag="Col" type="component"
+      style="--jc:start"
+      class="gMeLOkvcSb gp-relative gp-flex gp-flex-col"
+    >
+      
+  <div
+      
+      style="--bs:none;--bw:1px 1px 1px 1px;--bc:#121212;--shadow:none;--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--mb:8px;--ta:left"
+      class="gp-leading-[0] g7tIJFLQJi"
+    >
+      <div 
+      data-id="g7tIJFLQJi"
+      class="icon-wrapper gp-inline-flex gp-overflow-hidden"
+      style="--bs:none;--bw:1px 1px 1px 1px;--bc:#000000"
+      >
+      <div
+      
+    >
+      <span
+        style="--c:#ff791f;--t:rotate(0deg);--w:32px;--w-tablet:32px;--w-mobile:32px;--h:32px;--h-tablet:32px;--h-mobile:32px;--minw:32px;--minw-tablet:32px;--minw-mobile:32px;--height-desktop:32px;--height-tablet:32px;--height-mobile:32px"
+        class="gp-inline-flex gp-items-center gp-justify-center gp-overflow-hidden [&>svg]:!gp-h-[var(--height-desktop)] [&>svg]:!gp-w-auto tablet:[&>svg]:!gp-h-[var(--height-tablet)] mobile:[&>svg]:!gp-h-[var(--height-mobile)]"
+      ><svg height="20" width="20" xmlns="http://www.w3.org/2000/svg"  viewBox="0 0 256 256" fill="currentColor" data-id="508817694263411048">
+              <path fill="currentColor" strokeLinecap="round" strokeLinejoin="round" fill="currentColor" d="M208,32H48A16,16,0,0,0,32,48V208a16,16,0,0,0,16,16H208a16,16,0,0,0,16-16V48A16,16,0,0,0,208,32Zm0,176H48V48H208V208ZM118.78,88l-4.19,25.14A38.8,38.8,0,0,1,124,112a36,36,0,0,1,0,72,35.54,35.54,0,0,1-25.71-10.4,8,8,0,1,1,11.42-11.2A19.73,19.73,0,0,0,124,168a20,20,0,0,0,0-40,19.73,19.73,0,0,0-14.29,5.6,8,8,0,0,1-13.6-6.92l8-48A8,8,0,0,1,112,72h40a8,8,0,0,1,0,16Z" /></svg></span>
+    </div>
+      </div>
+    </div>
+    
+    </div><div
+      label="Block" tag="Col" type="component"
+      style="--jc:start"
+      class="gJpWN5zFAM gp-relative gp-flex gp-flex-col"
+    >
+      
+  {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+  <gp-text data-id="gBa15bVfvO">
+    <div
+      parentTag="Col"
+        class="gBa15bVfvO "
+        style="--ta:left;--bs:solid;--bw:0px;--bc:#121212;--shadow:none;--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--mb:8px;--mb-mobile:7px"
+      >
+      <div class="gp-flex" style="--jc:left">
+        <div
+          
+          data-gp-text
+          class="[&_p]:gp-inline [&_p]:after:gp-whitespace-pre-wrap [&_p]:after:gp-content-['\A'] gp-text"
+          style="--w:100%;--w-tablet:100%;--w-mobile:100%;--ta:left;--line-clamp:unset;--line-clamp-tablet:unset;--line-clamp-mobile:unset;--fs:normal;--ff:var(--g-font-body, body);--weight:700;--ls:normal;--size:19px;--size-tablet:19px;--size-mobile:17px;--lh:130%;--lh-tablet:130%;--lh-mobile:130%;--c:#242424;--tt:uppercase;word-break:break-word;--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll;overflow:hidden"
+        >{{ section.settings.ggBa15bVfvO_text | replace: '$locationOrigin', locationOrigin }}</div>
+      </div>
+    </div>
+    </gp-text>
+    
+      <style id="custom-css-gBa15bVfvO">
+        .gBa15bVfvO {
+
+}
+.gBa15bVfvO p {
+
+}
+      </style>
+    
+    </div>
+    </div>
+   
+    
+  {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+  <gp-text data-id="g8nA042jYi">
+    <div
+      parentTag="Col"
+        class="g8nA042jYi "
+        style="--ta:left;--bs:solid;--bw:0px;--bc:#121212;--shadow:none;--d:block;--d-mobile:block;--d-tablet:block;--op:100%"
+      >
+      <div class="gp-flex" style="--jc:left">
+        <div
+          
+          data-gp-text
+          class="[&_p]:gp-inline [&_p]:after:gp-whitespace-pre-wrap [&_p]:after:gp-content-['\A'] gp-text"
+          style="--w:100%;--w-tablet:100%;--w-mobile:100%;--ta:left;--line-clamp:unset;--line-clamp-tablet:unset;--line-clamp-mobile:unset;--fs:normal;--ff:var(--g-font-body, body);--weight:400;--ls:normal;--size:16px;--size-tablet:16px;--size-mobile:14px;--lh:130%;--lh-tablet:130%;--lh-mobile:130%;--c:#242424;word-break:break-word;--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll;overflow:hidden"
+        >{{ section.settings.gg8nA042jYi_text | replace: '$locationOrigin', locationOrigin }}</div>
+      </div>
+    </div>
+    </gp-text>
+    
+      <style id="custom-css-g8nA042jYi">
+        .g8nA042jYi {
+
+}
+.g8nA042jYi p {
+
+}
+      </style>
+    
+    </div><div
+      label="Block" tag="Col" type="component"
+      style="--jc:center;--jc-mobile:center;--o-mobile:0"
+      class="gpIs7_7S5c gp-relative gp-flex gp-flex-col"
+    >
+      <div
+    
+     data-id="gEZSyNG0qC"
+    role="presentation"
+    class="gp-group/image gEZSyNG0qC gp-flex-none gp-h-auto mobile:gp-flex-none mobile:gp-h-auto tablet:gp-flex-none tablet:gp-h-auto"
+    style="--bs:solid;--bw:0px;--bc:#121212;--shadow:none;--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--ta:center"
+    >
+      <div
+        class="pointer-events-auto gp-h-full gp-flex"
+        
+        class="gp-h-full gp-w-full"
+        style="--shadow:none;border-radius:inherit;--jc:center"
+      >
+        
+  <picture style="border-radius: inherit" class="gp-contents">
+  
+      <source media="(max-width: 767px)" data-srcSet="{{ "gempages_490697560084710257-b32e66c1-7e08-4e13-b6fe-5fdf286f0f73.jpg" | file_url }}" srcset="{{ "gempages_490697560084710257-b32e66c1-7e08-4e13-b6fe-5fdf286f0f73.jpg" | file_url }}" />
+      <source media="(max-width: 1024px)" data-srcSet="{{ "gempages_490697560084710257-b32e66c1-7e08-4e13-b6fe-5fdf286f0f73.jpg" | file_url }}" srcset="{{ "gempages_490697560084710257-b32e66c1-7e08-4e13-b6fe-5fdf286f0f73.jpg" | file_url }}" />
+      <img
+        
+        class="gp-h-full gp-max-w-full gp-flex"
+        src="{{ "gempages_490697560084710257-b32e66c1-7e08-4e13-b6fe-5fdf286f0f73.jpg" | file_url }}"
+        data-src="{{ "gempages_490697560084710257-b32e66c1-7e08-4e13-b6fe-5fdf286f0f73.jpg" | file_url }}"
+        width="100%"
+        alt=""
+        style="--aspect:1/1;--aspect-tablet:1/1;--aspect-mobile:1/1;--objf:cover;--h:auto;--h-tablet:auto;--h-mobile:auto;--b:none;--bc:#ff791f;--bw:3px 3px 3px 3px;--bblr:8px;--bbrr:8px;--btlr:8px;--btrr:8px;--radiusType:custom"
+      />
+    
+  </picture>
+      </div>
+  </div>
+      <style id="custom-css-gEZSyNG0qC">
+        .gEZSyNG0qC {
+
+}
+.gEZSyNG0qC > figure > img {
+
+}
+      </style>
+    
+    </div>
+    </div>
+   
+    
+       
+      
+    <div
+      parentTag="Col" id="gQVed0ckxX" data-id="gQVed0ckxX"
+        style="--bs:none;--bw:1px 1px 1px 1px;--bc:#121212;--shadow:none;--d:grid;--d-mobile:grid;--d-tablet:grid;--op:100%;--mb:16px;--mb-mobile:14px;--cg:8px;--pc:start;--gtc:minmax(0, 12fr);--w:370px;--w-tablet:370px;--w-mobile:var(--g-ct-w, 100%);--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll"
+        class="gQVed0ckxX gp-mx-auto gp-mb-0 gp-grid gp-max-w-full gp-gap-y-0 gp-transition-colors gp-duration-200 gp-ease-in-out [&_*]:gp-max-w-full gp-grid-rows-[1fr]"
+    >
+    <div
+      label="Block" tag="Col" type="component"
+      style="--jc:start"
+      class="gHJNDqL8dR gp-relative gp-flex gp-flex-col"
+    >
+      
+  <gp-button >
+  <div
+    style="--bs:none;--bw:1px 1px 1px 1px;--bc:#121212;--shadow:none;--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--mb-mobile:14px;--ta:left"
+    
+  >
+    <style>
+    .gqbIZhYOTV.gp-button-base::before {
+      content: "";
+      height: 100%;
+      width: 100%;
+      position: absolute;
+      pointer-events: none;
+      border-style: none;
+  border-width: 1px 1px 1px 1px;
+  
+  
+      
+      border-bottom-left-radius: 6px;
+      border-bottom-right-radius: 6px;
+      border-top-left-radius: 6px;
+      border-top-right-radius: 6px;
+      
+    }
+
+    .gqbIZhYOTV:hover::before {
+      
+      
+    }
+
+    .gqbIZhYOTV:hover .gp-button-icon {
+      color: undefined;
+    }
+
+     .gqbIZhYOTV .gp-button-icon {
+      color: var(--g-c-text-3, text-3);
+    }
+
+    .gqbIZhYOTV:hover .gp-button-price {
+      color: undefined;
+    }
+
+    .gqbIZhYOTV .gp-button-price {
+      color: var(--g-c-text-3, text-3);
+    }
+
+    .gqbIZhYOTV .gp-product-dot-price {
+       color: var(--g-c-text-3, text-3);
+    }
+
+    .gqbIZhYOTV:hover .gp-product-dot-price {
+      color: undefined;
+    }
+  </style>
+    <a
+      href="#scroll-to-top" target="_self" data-id="gqbIZhYOTV" aria-label="<p>MAKE IT MINE</p>"
+      
+      data-state="idle"
+      class="gqbIZhYOTV gp-button-base gp-group/button gp-rounded-none gp-max-w-full gp-relative gp-inline-flex gp-items-center gp-justify-center gp-no-underline gp-transition-colors gp-duration-300 disabled:gp-btn-disabled disabled:gp-opacity-30 disabled:gp-pointer-events-none hover:gp-bg-g-highlight gp-text-g-text-3 gp-text-center"
+      style="--hvr-bg:var(--g-c-highlight, highlight);--bg:#ff791f;--bblr:6px;--bbrr:6px;--btlr:6px;--btrr:6px;--shadow:none;--w:100%;--w-tablet:100%;--w-mobile:100%;--h:Auto;--h-tablet:Auto;--h-mobile:Auto;--pl:24px;--pr:24px;--pt:14px;--pb:14px;--pl-mobile:24px;--pr-mobile:24px;--pt-mobile:12px;--pb-mobile:12px;--c:var(--g-c-text-3, text-3);--size:19px;--size-tablet:19px;--size-mobile:17px;--fs:normal;--ff:var(--g-font-body, body);--weight:600;--ls:normal;--lh:130%;--lh-tablet:130%;--lh-mobile:130%"
+    >
+      
+    <div
+    class="gp-inline-flex gp-flex-row-reverse">
+    <span
+        class="gp-inline-flex gp-button-icon gp-transition-colors gp-duration-300 gp-shrink-0 gp-items-center gp-justify-center group-data-[state=loading]/button:gp-invisible gp-z-1 [&>svg]:!gp-h-[var(--height-desktop)] [&>svg]:!gp-w-auto tablet:[&>svg]:!gp-h-[var(--height-tablet)] mobile:[&>svg]:!gp-h-[var(--height-mobile)]"
+        style="--ml:8px;--height-desktop:1em;--height-tablet:1em;--height-mobile:1em"
+      ><svg height="20" width="20" xmlns="http://www.w3.org/2000/svg"  viewBox="0 0 256 256" fill="currentColor" data-id="508817662856921448">
+              <path fill="currentColor" strokeLinecap="round" strokeLinejoin="round" fill="currentColor" d="M229.66,114.34l-96-96a8,8,0,0,0-11.32,0l-96,96A8,8,0,0,0,32,128H72v24a8,8,0,0,0,8,8h96a8,8,0,0,0,8-8V128h40a8,8,0,0,0,5.66-13.66ZM176,112a8,8,0,0,0-8,8v24H88V120a8,8,0,0,0-8-8H51.31L128,35.31,204.69,112Zm8,104a8,8,0,0,1-8,8H80a8,8,0,0,1,0-16h96A8,8,0,0,1,184,216Zm0-32a8,8,0,0,1-8,8H80a8,8,0,0,1,0-16h96A8,8,0,0,1,184,184Z" /></svg></span>
+      <span
+        data-gp-text
+        class="gp-content-product-button group-hover/button:!gp-text-inherit group-active/button:!gp-text-inherit  gp-button-text-only gp-break-words group-data-[state=loading]/button:gp-invisible [&_p]:gp-whitespace-pre-line gp-z-1 gp-h-full gp-flex gp-items-center gp-overflow-hidden 
+        "
+        style="--size:19px;--size-tablet:19px;--size-mobile:17px;--c:var(--g-c-text-3, text-3)"
+      >
+        {{ section.settings.ggqbIZhYOTV_label }}
+      </span>
+      </div>
+    
+    </a>
+  </div>
+  </gp-button>
+
+      <style id="custom-css-gqbIZhYOTV">
+        button.gqbIZhYOTV {
+
+}
+      </style>
+    
+    </div>
+    </div>
+   
+    
+    </div>
+    </div>
+   
+    
+    </div>
+    </div>
+  
+            </section>
+           
+    
+<style {% if section.settings.section_preload == "false" %} class="gps-link" type="text/disabled-css" {% endif %}>@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/poppins/v23/pxiEyp8kv8JHgFVrJJfedA.woff) format('woff');
+}
+@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/poppins/v23/pxiByp8kv8JHgFVrLGT9Z1xlEw.woff) format('woff');
+}
+@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/poppins/v23/pxiByp8kv8JHgFVrLEj6Z1xlEw.woff) format('woff');
+}
+@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/poppins/v23/pxiByp8kv8JHgFVrLBT5Z1xlEw.woff) format('woff');
+}
+/* devanagari */
+@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/poppins/v23/pxiEyp8kv8JHgFVrJJbecnFHGPezSQ.woff2) format('woff2');
+  unicode-range: U+0900-097F, U+1CD0-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF, U+11B00-11B09;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/poppins/v23/pxiEyp8kv8JHgFVrJJnecnFHGPezSQ.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/poppins/v23/pxiEyp8kv8JHgFVrJJfecnFHGPc.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* devanagari */
+@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/poppins/v23/pxiByp8kv8JHgFVrLGT9Z11lFd2JQEl8qw.woff2) format('woff2');
+  unicode-range: U+0900-097F, U+1CD0-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF, U+11B00-11B09;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/poppins/v23/pxiByp8kv8JHgFVrLGT9Z1JlFd2JQEl8qw.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/poppins/v23/pxiByp8kv8JHgFVrLGT9Z1xlFd2JQEk.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* devanagari */
+@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/poppins/v23/pxiByp8kv8JHgFVrLEj6Z11lFd2JQEl8qw.woff2) format('woff2');
+  unicode-range: U+0900-097F, U+1CD0-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF, U+11B00-11B09;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/poppins/v23/pxiByp8kv8JHgFVrLEj6Z1JlFd2JQEl8qw.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/poppins/v23/pxiByp8kv8JHgFVrLEj6Z1xlFd2JQEk.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* devanagari */
+@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/poppins/v23/pxiByp8kv8JHgFVrLBT5Z11lFd2JQEl8qw.woff2) format('woff2');
+  unicode-range: U+0900-097F, U+1CD0-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF, U+11B00-11B09;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/poppins/v23/pxiByp8kv8JHgFVrLBT5Z1JlFd2JQEl8qw.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/poppins/v23/pxiByp8kv8JHgFVrLBT5Z1xlFd2JQEk.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+</style>
+
+{% schema %}
+  {
+    "presets": [{ "name": "PDP Buy Box Section" }],
+    "name": "PDP Buy Box Section",
+    "tag": "section",
+    "class": "gps-543383723249239134 gps gpsil",
+    "settings": [{"type":"paragraph","content":"Section design by GemPages. [Click here to start design](https://admin.shopify.com/store/theprimeadventure/apps/gempages-cro/app/shopify/edit?pageType=THEME_SECTION&editorId=543383723249239134)"},{"type":"select","label":"Section Preload","id":"section_preload","options":[{"label":"On","value":"true"},{"label":"Off","value":"false"},{"label":"Off Lazy Script","value":"off_lazy_script"}],"default":"off_lazy_script"},{"type":"text","label":"Checksum","id":"checksum"},{"type":"html","id":"ggE3K1c9sQR_text","label":"ggE3K1c9sQR_text","default":"<p><strong>*Disclaimer:</strong> Orders placed after 12/19/2024 will not be delivered before Christmas day.</p>"},{"type":"html","id":"gg-6Nq6PifQ_text","label":"gg-6Nq6PifQ_text","default":"<p>(Based on 208 Reviews)</p>"},{"type":"html","id":"ggXJEn8kCKv_text","label":"ggXJEn8kCKv_text","default":"Swiss Army Tactical Survival Stick"},{"type":"html","id":"ggselQIzvW2_text","label":"ggselQIzvW2_text","default":"<span style=\"color:#FF0707;font-size:16px;\"><s>$149.00</s></span> <span style=\"font-size:20px;\"><strong>$104.30 </strong></span><span style=\"color:#17BC0B;font-size:20px;\"><strong>(Save 30%)</strong></span>"},{"type":"html","id":"ggJRDK9gSXg_childItem_0","label":"ggJRDK9gSXg_childItem_0","default":"<p>All In One Adventure Companion</p>"},{"type":"html","id":"ggJRDK9gSXg_childItem_1","label":"ggJRDK9gSXg_childItem_1","default":"<p>Unmatched Durability</p>"},{"type":"html","id":"ggJRDK9gSXg_childItem_2","label":"ggJRDK9gSXg_childItem_2","default":"<p>No-Quit Grips</p>"},{"type":"html","id":"ggJRDK9gSXg_childItem_3","label":"ggJRDK9gSXg_childItem_3","default":"<p>Customize &amp; Adapt To Any Circumstance</p>"},{"type":"html","id":"gg66lJS97zb_childItem_0","label":"gg66lJS97zb_childItem_0","default":"<p>WHAT&#039;S INCLUDED?</p>"},{"type":"html","id":"ggnhskgNoiU_childItem_0","label":"ggnhskgNoiU_childItem_0","default":"<p>8 Tubes (Up to 54.4\")</p>"},{"type":"html","id":"ggnhskgNoiU_childItem_1","label":"ggnhskgNoiU_childItem_1","default":"<p>Canvas Bag</p>"},{"type":"html","id":"ggnhskgNoiU_childItem_2","label":"ggnhskgNoiU_childItem_2","default":"<p>Magnetic Compass</p>"},{"type":"html","id":"ggnhskgNoiU_childItem_3","label":"ggnhskgNoiU_childItem_3","default":"<p>Spearhead &amp; Ice Breaker</p>"},{"type":"html","id":"ggnhskgNoiU_childItem_4","label":"ggnhskgNoiU_childItem_4","default":"<p>Emergency Whistle</p>"},{"type":"html","id":"ggnhskgNoiU_childItem_5","label":"ggnhskgNoiU_childItem_5","default":"<p>Bottle Opener</p>"},{"type":"html","id":"ggZVYFGQlzE_childItem_0","label":"ggZVYFGQlzE_childItem_0","default":"<p>Harpoon</p>"},{"type":"html","id":"ggZVYFGQlzE_childItem_1","label":"ggZVYFGQlzE_childItem_1","default":"<p>Screwdriver</p>"},{"type":"html","id":"ggZVYFGQlzE_childItem_2","label":"ggZVYFGQlzE_childItem_2","default":"<p>Knife</p>"},{"type":"html","id":"ggZVYFGQlzE_childItem_3","label":"ggZVYFGQlzE_childItem_3","default":"<p>Fire Starter</p>"},{"type":"html","id":"ggZVYFGQlzE_childItem_4","label":"ggZVYFGQlzE_childItem_4","default":"<p>Disgorger</p>"},{"type":"html","id":"ggPXRU5TubP_text","label":"ggPXRU5TubP_text","default":"<p>CHRISTMAS WEEK SALE</p>"},{"type":"html","id":"ggUG_hBYi5j_text","label":"ggUG_hBYi5j_text","default":"<p>save 30% off &amp; an extra 30% OFF</p>"},{"type":"html","id":"gglAAgwtKG2_text","label":"gglAAgwtKG2_text","default":"<p><strong>*Disclaimer:</strong> Orders placed after 12/19/2024 will not be delivered before Christmas day.</p>"},{"type":"html","id":"ggBS9giV7Jt_label","label":"ggBS9giV7Jt_label","default":"ADD TO CART"},{"type":"html","id":"ggBS9giV7Jt_outOfStockLabel","label":"ggBS9giV7Jt_outOfStockLabel","default":"Out of stock"},{"type":"html","id":"ggBS9giV7Jt_unavailableLabel","label":"ggBS9giV7Jt_unavailableLabel","default":"Unavailable"},{"type":"html","id":"ggW1vH3Wd8n_text","label":"ggW1vH3Wd8n_text","default":"<p><span style=\"font-size:12px;\">30-Day Money Back Guarantee</span></p>"},{"type":"html","id":"ggJbyV8lgSs_text","label":"ggJbyV8lgSs_text","default":"<p><span style=\"font-size:16px;\">LIFETIME&nbsp;</span><br><span style=\"font-size:16px;\">WARRANTY</span></p>"},{"type":"html","id":"ggET1Nb1GMc_text","label":"ggET1Nb1GMc_text","default":"<p>AIRCRAFT CLASS QUALITY</p>"},{"type":"html","id":"ggDYHA2O5zZ_text","label":"ggDYHA2O5zZ_text","default":"<p><span style=\"font-size:16px;\">FAST &amp; FREE SHIPPING</span></p>"},{"type":"html","id":"ggcmXQY8Glj_text","label":"ggcmXQY8Glj_text","default":"<p><span style=\"font-size:13px;\">LIFETIME&nbsp;</span><br><span style=\"font-size:13px;\">WARRANTY</span></p>"},{"type":"html","id":"gggY6G2ra2q_text","label":"gggY6G2ra2q_text","default":"<p>AIRCRAFT CLASS QUALITY</p>"},{"type":"html","id":"ggQJzQPeCef_text","label":"ggQJzQPeCef_text","default":"<p><span style=\"font-size:13px;\">FAST &amp; FREE SHIPPING</span></p>"},{"type":"html","id":"gg6PVXSc9AL_childItem_0","label":"gg6PVXSc9AL_childItem_0","default":"<p>SIZE CHART</p>"},{"type":"html","id":"ggxvz2gO1A0_text","label":"ggxvz2gO1A0_text","default":"<p><span style=\"background-color:rgba(255, 255, 255, 0);color:rgb(44,45,46);font-size:16px;\">Our tactical walking stick is designed to fit adventurers of any height. With adjustable sections, you can easily add or remove segments to achieve the perfect height for your needs.</span></p>"},{"type":"html","id":"gg4BtfvgJhR_childItem_0","label":"gg4BtfvgJhR_childItem_0","default":"<p>SHIPPING POLICY</p>"},{"type":"html","id":"ggHBMDdVoMI_text","label":"ggHBMDdVoMI_text","default":"<p>We understand just how important it is for you to get the items you ordered in a timely manner. We're always here to offer support in case you have any types of questions or concerns regarding your order; just&nbsp;<strong>e-mail us at info@theprimeadventure.com</strong>&nbsp;or message us at <strong>+1 (307) 392-4607&nbsp;</strong>﻿(we respond within 24 hours). We offer <strong>FREE SHIPPING</strong> anywhere in the United States. As for the shipping times, due to a very high demand of our products, standard delivery times after the item has been shipped is roughly <strong>4&nbsp;to&nbsp;7 business days</strong>&nbsp;to the United States. We aim to dispatch all orders from our warehouse within 24 hours, but please allow up to 3 business days during peak periods.</p>"},{"type":"html","id":"ggWXSqNNER__childItem_0","label":"ggWXSqNNER__childItem_0","default":"<p>RETURN POLICY</p>"},{"type":"html","id":"ggqRPiL6yu5_text","label":"ggqRPiL6yu5_text","default":"<p>Our no questions asked returns policy lasts 30&nbsp;days. If 30 days have gone by since your purchase, unfortunately we can’t offer you a refund or exchange.<br><br>To be eligible for a return, your item must be unused and in the same condition that you received it. It must also be in the original packaging.<br><br>To complete your return, we require a receipt or proof of purchase.<br>Please do not send your purchase back to the manufacturer.<br><br>There are certain situations where only partial refunds are granted (if applicable)</p><ul><li>Any item not in its original condition, is damaged or missing parts for reasons not due to our error</li><li>Any item that is returned more than 30 days after delivery</li></ul><p><br><strong>Refunds (if applicable)</strong></p><p>Once your return is received and inspected, we will send you an email to notify you that we have received your returned item. We will also notify you of the approval or rejection of your refund.</p><p>If you are approved, then your refund will be processed, and a credit will automatically be applied to your credit card or original method of payment, within a certain amount of days.<br><br><strong>Late or missing refunds (if applicable)</strong></p><p>If you haven’t received a refund yet, first check your bank account again.<br>Then contact your credit card company, it may take some time before your refund is officially posted.</p><p>Next contact your bank. There is often some processing time before a refund is posted.</p><p>If you’ve done all of this and you still have not received your refund yet, please contact us at <strong>info@theprimeadventure.com</strong><br><br><strong>Exchanges (if applicable)</strong></p><p>We only replace items if they are defective or damaged. If you need to exchange it for the same item, send us an email at <strong>info@theprimeadventure.co</strong>m for the address.</p><p><br><strong>Gifts</strong></p><p>If the item was marked as a gift when purchased and shipped directly to you, you’ll receive a gift credit for the value of your return. Once the returned item is received, a gift certificate will be mailed to you.<br><br>If the item wasn’t marked as a gift when purchased, or the gift giver had the order shipped to themselves to give to you later, we will send a refund to the gift giver and he will find out about your return.<br><br><strong>Shipping</strong></p><p>To return your product,</p><p>1) Please e-mail us for the address at <strong>info@theprimeadventure.com</strong></p><p>2) Print your Return Shipping Label that you will receive by email.&nbsp;Return labels&nbsp;are Pre-Paid by us.</p><p>3) Send all items back to us using the label provided</p>"},{"type":"html","id":"ggTEUm_tunm_text","label":"ggTEUm_tunm_text","default":"<p>Adventure<br>Without Anxiety</p>"},{"type":"html","id":"gg6PBoRolMa_text","label":"gg6PBoRolMa_text","default":"<p>Navigate through the unknown with a reliable companion designed for survival.</p>"},{"type":"html","id":"ggpdOcGsnJB_text","label":"ggpdOcGsnJB_text","default":"<p>Minimal Gear<br>Maximum Utility</p>"},{"type":"html","id":"ggDkBcDq0ug_text","label":"ggDkBcDq0ug_text","default":"<p>Simplify your load without sacrificing functionality.</p>"},{"type":"html","id":"ggzw4iH8iTM_text","label":"ggzw4iH8iTM_text","default":"<p>Gear</p><p>That Cares</p>"},{"type":"html","id":"gg1rmc-464q_text","label":"gg1rmc-464q_text","default":"<p>Designed to lighten your load and ease the stress on your body.</p>"},{"type":"html","id":"gggm-Hs-BBs_text","label":"gggm-Hs-BBs_text","default":"<p>Empower&nbsp;<br>Your Journey</p>"},{"type":"html","id":"ggu5o4KPGnn_text","label":"ggu5o4KPGnn_text","default":"<p>Boost your mental and physical health, and inspire unforgettable adventures.</p>"},{"type":"html","id":"ggCkRzReVZy_text","label":"ggCkRzReVZy_text","default":"HOW IT WORKS"},{"type":"html","id":"ggtfdNIgha1_text","label":"ggtfdNIgha1_text","default":"<p>Build Your Stick</p>"},{"type":"html","id":"ggmV868o6Cc_text","label":"ggmV868o6Cc_text","default":"<p>Start by connecting the lightweight aluminum tubes to customize the length (up to 54.4”) that works best for your adventure. Whether you’re hiking, defending, or exploring, it’s easy to adjust.</p>"},{"type":"html","id":"ggcUOEVylfa_text","label":"ggcUOEVylfa_text","default":"<p>Select Your Tool</p>"},{"type":"html","id":"ggzKxGkmKII_text","label":"ggzKxGkmKII_text","default":"<p>Pick the attachment you need whether it’s the spearhead, harpoon, screwdriver, knife, or fire starter and screw it onto your stick. You’ll always have the right tool at hand.</p>"},{"type":"html","id":"ggvDugj3WOJ_text","label":"ggvDugj3WOJ_text","default":"<p>Pack It Up</p>"},{"type":"html","id":"ggFmUvDCywQ_text","label":"ggFmUvDCywQ_text","default":"<p>Keep all your gear organized in the included canvas bag. It’s compact and easy to carry, so you’ll be ready for anything without the extra bulk.</p>"},{"type":"html","id":"ggh2yD-m1qI_text","label":"ggh2yD-m1qI_text","default":"<p>Survive and Thrive</p>"},{"type":"html","id":"ggfHyVM-HrN_text","label":"ggfHyVM-HrN_text","default":"<p>With your compass, find your way. Signal for help with the whistle. Break ice or glass, start fires, or even catch fish. It’s all in your hands with this versatile stick.</p>"},{"type":"html","id":"ggBa15bVfvO_text","label":"ggBa15bVfvO_text","default":"<p>Be Prepared for Anything</p>"},{"type":"html","id":"gg8nA042jYi_text","label":"gg8nA042jYi_text","default":"<p>Whether it’s opening bottles, cleaning fish, or trekking confidently through any terrain, your Survival Tactical Stick is ready to support you every step of the way.</p>"},{"type":"html","id":"ggqbIZhYOTV_label","label":"ggqbIZhYOTV_label","default":"<p>MAKE IT MINE</p>"}],
+    "blocks": [{"type": "@app"}],
+    "locales": {}
+  }
+{% endschema %}

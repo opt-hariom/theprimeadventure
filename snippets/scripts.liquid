@@ -23,30 +23,37 @@
 
 {% if settings.transition_to_main_product %}
   {% # theme-check-disable ParserBlockingScript %}
-  <script
-    src="{{ 'view-transitions.js' | asset_url }}"
-  ></script>
+  <script type="lazyload_js"
+    data-src="{{ 'view-transitions.js' | asset_url }}"></script>
   {% # theme-check-enable %}
 {% endif %}
 
-{{ 'critical.js' | asset_url | preload_tag: as: 'script' }}
+<script type="lazyload_js" data-src="{{ 'critical.js' | asset_url }}"></script>
 
-<link
-  rel="modulepreload"
-  href="{{ 'utilities.js' | asset_url }}"
->
-<link
-  rel="modulepreload"
-  href="{{ 'component.js' | asset_url }}"
->
-<link
-  rel="modulepreload"
-  href="{{ 'section-renderer.js' | asset_url }}"
->
-<link
-  rel="modulepreload"
-  href="{{ 'morph.js' | asset_url }}"
->
+<script
+  data-src="{{ 'utilities.js' | asset_url }}"
+  data-appco-type="module"
+  type="lazyload_js"
+></script>
+
+<script
+  data-src="{{ 'component.js' | asset_url }}"
+  data-appco-type="module"
+  type="lazyload_js"
+></script>
+
+<script
+  data-src="{{ 'ection-renderer.js' | asset_url }}"
+  data-appco-type="module"
+  type="lazyload_js"
+></script>
+
+<script
+  data-src="{{ 'morph.js' | asset_url }}"
+  data-appco-type="module"
+  type="lazyload_js"
+></script>
+
 
 {% if template.name == 'collection' or template.name == 'search' %}
   <link
@@ -60,101 +67,130 @@
   >
 {% endif %}
 
-<link
-  rel="modulepreload"
-  href="{{ 'focus.js' | asset_url }}"
->
-<link
-  rel="modulepreload"
-  href="{{ 'recently-viewed-products.js' | asset_url }}"
->
-<link
-  rel="modulepreload"
-  href="{{ 'scrolling.js' | asset_url }}"
->
-<link
-  rel="modulepreload"
-  href="{{ 'events.js' | asset_url }}"
->
 <script
-  src="{{ 'quick-add.js' | asset_url }}"
-  type="module"
+  data-src="{{ 'focus.js' | asset_url }}"
+  data-appco-type="module"
+  type="lazyload_js"
 ></script>
+
+<script
+  data-src="{{ 'recently-viewed-products.js' | asset_url }}"
+  data-appco-type="module"
+  type="lazyload_js"
+></script>
+
+<script
+  data-src="{{ 'scrolling.js' | asset_url }}"
+  data-appco-type="module"
+  type="lazyload_js"
+></script>
+
+<script
+  data-src="{{ 'events.js' | asset_url }}"
+  data-appco-type="module"
+  type="lazyload_js"
+></script>
+
+<script
+  data-src="{{ 'quick-add.js' | asset_url }}"
+  data-appco-type="module"
+  type="lazyload_js"
+></script>
+
 {% if settings.show_add_discount_code %}
   <script
-    src="{{ 'cart-discount.js' | asset_url }}"
-    type="module"
+    data-src="{{ 'cart-discount.js' | asset_url }}"
+    data-appco-type="module"
+    type="lazyload_js"
   ></script>
 {% endif %}
 <script
-  src="{{ 'dialog.js' | asset_url }}"
-  type="module"
+  data-src="{{ 'dialog.js' | asset_url }}"
+  data-appco-type="module"
+  type="lazyload_js"
+></script>
+
+<script
+  data-src="{{ 'variant-picker.js' | asset_url }}"
+  data-appco-type="module"
+  type="lazyload_js"
 ></script>
 <script
-  src="{{ 'variant-picker.js' | asset_url }}"
-  type="module"
+  data-src="{{ 'product-card.js' | asset_url }}"
+  data-appco-type="module"
+  type="lazyload_js"
 ></script>
 <script
-  src="{{ 'product-card.js' | asset_url }}"
-  type="module"
+  data-src="{{ 'product-form.js' | asset_url }}"
+  data-appco-type="module"
+  type="lazyload_js"
 ></script>
 <script
-  src="{{ 'product-form.js' | asset_url }}"
-  type="module"
+  data-src="{{ 'accordion-custom.js' | asset_url }}"
+  data-appco-type="module"
+  type="lazyload_js"
 ></script>
 <script
-  src="{{ 'accordion-custom.js' | asset_url }}"
-  type="module"
+  data-src="{{ 'media.js' | asset_url }}"
+  data-appco-type="module"
+  type="lazyload_js"
 ></script>
 <script
-  src="{{ 'media.js' | asset_url }}"
-  type="module"
+  data-src="{{ 'product-price.js' | asset_url }}"
+  data-appco-type="module"
+  type="lazyload_js"
 ></script>
 <script
-  src="{{ 'product-price.js' | asset_url }}"
-  type="module"
+  data-src="{{ 'product-title-truncation.js' | asset_url }}"
+  data-appco-type="module"
+  type="lazyload_js"
 ></script>
 <script
-  src="{{ 'product-title-truncation.js' | asset_url }}"
-  type="module"
+  data-src="{{ 'product-inventory.js' | asset_url }}"
+  data-appco-type="module"
+  type="lazyload_js"
 ></script>
 <script
-  src="{{ 'product-inventory.js' | asset_url }}"
-  type="module"
+  data-src="{{ 'show-more.js' | asset_url }}"
+  data-appco-type="module"
+  type="lazyload_js"
 ></script>
 <script
-  src="{{ 'show-more.js' | asset_url }}"
-  type="module"
+  data-src="{{ 'slideshow.js' | asset_url }}"
+  data-appco-type="module"
+  type="lazyload_js"
 ></script>
 <script
-  src="{{ 'slideshow.js' | asset_url }}"
-  type="module"
+  data-src="{{ 'floating-panel.js' | asset_url }}"
+  data-appco-type="module"
+  type="lazyload_js"
 ></script>
 <script
-  src="{{ 'floating-panel.js' | asset_url }}"
-  type="module"
+  data-src="{{ 'video-background.js' | asset_url }}"
+  data-appco-type="module"
+  type="lazyload_js"
 ></script>
 <script
-  src="{{ 'video-background.js' | asset_url }}"
-  type="module"
+  data-src="{{ 'component-quantity-selector.js' | asset_url }}"
+  data-appco-type="module"
+  type="lazyload_js"
 ></script>
 <script
-  src="{{ 'component-quantity-selector.js' | asset_url }}"
-  type="module"
+  data-src="{{ 'media-gallery.js' | asset_url }}"
+  data-appco-type="module"
+  type="lazyload_js"
 ></script>
 <script
-  src="{{ 'media-gallery.js' | asset_url }}"
-  type="module"
-></script>
-<script
-  src="{{ 'rte-formatter.js' | asset_url }}"
-  type="module"
+  data-src="{{ 'rte-formatter.js' | asset_url }}"
+  data-appco-type="module"
+  type="lazyload_js"
 ></script>
 
 {% if localization.available_countries.size > 1 or localization.available_languages.size > 1 %}
   <script
-    src="{{ 'localization.js' | asset_url }}"
-    type="module"
+    data-src="{{ 'localization.js' | asset_url }}"
+    data-appco-type="module"
+    type="lazyload_js"
   ></script>
 {% endif %}
 
@@ -167,20 +203,18 @@
 
 {% if settings.transition_to_main_product %}
   <script
-    src="{{ 'product-card-link.js' | asset_url }}"
-    type="module"
+    data-src="{{ 'product-card-link.js' | asset_url }}"
+    data-appco-type="module"
+    type="lazyload_js"
   ></script>
 {% endif %}
 
-<script
-  src="{{ 'auto-close-details.js' | asset_url }}"
-  defer="defer"
-></script>
+<script type="lazyload_js" data-src="{{ 'auto-close-details.js' | asset_url }}"></script>
 
 <script
-  defer
-  src="{{ 'placeholder-image.js' | asset_url }}"
-  type="module"
+  type="lazyload_js"
+  data-src="{{ 'placeholder-image.js' | asset_url }}"
+  data-appco-type="module"
 ></script>
 
 <script>

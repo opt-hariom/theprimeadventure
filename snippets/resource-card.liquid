@@ -62,29 +62,33 @@
       {% assign featured_image = resource.featured_image | default: resource.featured_media.preview_image %}
 
       {%- if featured_image != blank -%}
-        {{
-          featured_image
-          | image_url: width: image_width
-          | image_tag:
-            loading: 'lazy',
-            class: 'resource-card__image',
-            widths: widths,
-            sizes: 'auto',
-            transitionToProduct: settings.transition_to_main_product,
-            data-media-id: featured_image.id
-        }}
+        
+
+        <img
+        	data-class="LazyLoad"
+          src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII="
+        	data-src="{{ featured_image | image_url: width: 1024 }}"
+          data-mob-src="{{ featured_image | image_url: width: 480 }}"
+          height=""
+          width=""
+          transitionToProduct="{{ settings.transition_to_main_product }}"
+          data-media-id="{{ featured_image.id }}"
+          class="resource-card__image"
+        >
+
         {%- if image_hover and resource.media.size > 1 -%}
-          {{
-            resource.media[1]
-            | image_url: width: image_width
-            | image_tag:
-              loading: 'lazy',
-              class: 'resource-card__image resource-card__image--secondary',
-              widths: widths,
-              sizes: 'auto',
-              transitionToProduct: settings.transition_to_main_product,
-              data-media-id: resource.media[1].id
-          }}
+        
+        <img
+        	data-class="LazyLoad"
+          src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII="
+        	data-src="{{ resource.media[1] | image_url: width: 1024 }}"
+          data-mob-src="{{ resource.media[1] | image_url: width: 480 }}"
+          height=""
+          width=""
+          transitionToProduct="{{ settings.transition_to_main_product }}"
+          data-media-id="{{ featured_image.id }}"
+          class="resource-card__image resource-card__image--secondary"
+        >
         {%- endif -%}
       {%- else -%}
         <div

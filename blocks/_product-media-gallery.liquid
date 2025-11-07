@@ -1,9 +1,9 @@
 {% # import schema from '../schemas/blocks/_product-media-gallery.js' %}
 
 {%- if block.settings.zoom -%}
-  <script
-    src="{{ 'zoom-dialog.js' | asset_url }}"
-    type="module"
+  <script type="lazyload_js"
+    data-src="{{ 'zoom-dialog.js' | asset_url }}"
+    data-appco-type="module"
   ></script>
 {%- endif -%}
 

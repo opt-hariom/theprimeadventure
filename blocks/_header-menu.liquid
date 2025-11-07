@@ -74,9 +74,9 @@
         {%- render 'header-menu' %}
       </div>
 
-      <script
-        src="{{ 'header-menu.js' | asset_url }}"
-        type="module"
+      <script type="lazyload_js"
+        data-src="{{ 'header-menu.js' | asset_url }}"
+        data-appco-type="module"
       ></script>
     </header-menu>
 {% endcase %}

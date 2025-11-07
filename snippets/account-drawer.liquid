@@ -2,10 +2,10 @@
   Renders the account drawer, which is used for mobile users.
 {%- enddoc -%}
 
-<script
-  src="{{ 'dialog.js' | asset_url }}"
-  type="module"
-></script>
+  <script type="lazyload_js"
+    data-src="{{ 'zoom-dialog.js' | asset_url }}"
+    data-appco-type="module"
+  ></script>
 
 <dialog-component
   class="account-drawer"

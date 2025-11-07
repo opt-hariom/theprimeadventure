@@ -1,0 +1,111 @@
+	{% comment %}
+  {% if canonical_url contains '/products/new-stick' %}
+      {% render 'gem-block-index' %}	
+	{% else %}
+      {% render 'gem-block-other' %}	
+	{% endif %}
+  {% endcomment %} 
+
+{% if template contains "product" %}
+<!-- BEGIN app block: shopify://apps/klaviyo-email-marketing-sms/blocks/klaviyo-onsite-embed/2632fe16-c075-4321-a88b-50b567f42507 -->
+
+  <script type="lazyload_js" data-src="https://static.klaviyo.com/onsite/js/TynYwL/klaviyo.js?company_id=TynYwL"></script>
+  <script type="lazyload_js">!function(){if(!window.klaviyo){window._klOnsite=window._klOnsite||[];try{window.klaviyo=new Proxy({},{get:function(n,i){return"push"===i?function(){var n;(n=window._klOnsite).push.apply(n,arguments)}:function(){for(var n=arguments.length,o=new Array(n),w=0;w<n;w++)o[w]=arguments[w];var t="function"==typeof o[o.length-1]?o.pop():void 0,e=new Promise((function(n){window._klOnsite.push([i].concat(o,[function(i){t&&t(i),n(i)}]))}));return e}}})}catch(n){window.klaviyo=window.klaviyo||[],window.klaviyo.push=function(){var n;(n=window._klOnsite).push.apply(n,arguments)}}}}();</script>
+
+    <script id="viewed_product">
+        {% if product %}
+            (function() {
+            var _learnq = _learnq || [];
+
+            var MetafieldReviews = null;
+            var MetafieldYotpoRating = null;
+            var MetafieldYotpoCount = null;
+            var MetafieldLooxRating = null;
+            var MetafieldLooxCount = null;
+            var okendoProduct = null;
+            var okendoProductReviewCount = null;
+            var okendoProductReviewAverageValue = null;
+
+            try {
+                MetafieldReviews = {};
+                okendoProduct = null;
+
+                if (okendoProduct && 'error' in okendoProduct) {
+                okendoProduct = null;
+                }
+
+                okendoProductReviewCount = okendoProduct ? okendoProduct.reviewCount : null;
+                okendoProductReviewAverageValue = okendoProduct ? okendoProduct.reviewAverageValue : null;
+            } catch (error) {
+                console.error('Error in Klaviyo onsite reviews tracking:', error);
+            }
+
+            var item = {
+                Name: "{{ product.title | escape }}",
+                ProductID: {{ product.id }},
+                Categories: [{% for c in product.collections %}"{{ c.title | escape }}"{% unless forloop.last %}, {% endunless %}{% endfor %}],
+                ImageURL: "{{ product.featured_image | img_url: 'master' }}",
+                URL: "{{ shop.url }}{{ product.url }}",
+                Brand: "{{ product.vendor | escape }}",
+                Price: "{{ product.price | money }}",
+                Value: "{{ product.price | divided_by: 100.0 }}",
+                CompareAtPrice: "{% if product.compare_at_price %}{{ product.compare_at_price | money }}{% endif %}"
+            };
+
+            _learnq.push(['track', 'Viewed Product', item]);
+            _learnq.push(['trackViewedItem', {
+                Title: item.Name,
+                ItemId: item.ProductID,
+                Categories: item.Categories,
+                ImageUrl: item.ImageURL,
+                Url: item.URL,
+                Metadata: {
+                Brand: item.Brand,
+                Price: item.Price,
+                Value: item.Value,
+                CompareAtPrice: item.CompareAtPrice
+                },
+                metafields:{
+                reviews: MetafieldReviews,
+                yotpo:{
+                    rating: MetafieldYotpoRating,
+                    count: MetafieldYotpoCount,
+                },
+                loox:{
+                    rating: MetafieldLooxRating,
+                    count: MetafieldLooxCount,
+                },
+                okendo: {
+                    rating: okendoProductReviewAverageValue,
+                    count: okendoProductReviewCount,
+                }
+                }
+            }]);
+            })();
+        {% endif %}
+    </script>
+
+  
+  <script>
+    window.klaviyoReviewsProductDesignMode = false
+  </script>
+
+<!-- END app block -->			
+{% else %}
+<!-- BEGIN app block: shopify://apps/klaviyo-email-marketing-sms/blocks/klaviyo-onsite-embed/2632fe16-c075-4321-a88b-50b567f42507 -->
+
+  <script type="lazyload_js" data-src="https://static.klaviyo.com/onsite/js/TynYwL/klaviyo.js?company_id=TynYwL"></script>
+  <script type="lazyload_js">!function(){if(!window.klaviyo){window._klOnsite=window._klOnsite||[];try{window.klaviyo=new Proxy({},{get:function(n,i){return"push"===i?function(){var n;(n=window._klOnsite).push.apply(n,arguments)}:function(){for(var n=arguments.length,o=new Array(n),w=0;w<n;w++)o[w]=arguments[w];var t="function"==typeof o[o.length-1]?o.pop():void 0,e=new Promise((function(n){window._klOnsite.push([i].concat(o,[function(i){t&&t(i),n(i)}]))}));return e}}})}catch(n){window.klaviyo=window.klaviyo||[],window.klaviyo.push=function(){var n;(n=window._klOnsite).push.apply(n,arguments)}}}}();</script>
+
+  <script>
+    window.klaviyoReviewsProductDesignMode = false
+  </script>
+
+<!-- END app block -->			
+{% endif %}
+
+<script type="lazyload_js" data-src="https://cdn.shopify.com/extensions/7bc9bb47-adfa-4267-963e-cadee5096caf/inbox-1252/assets/inbox-chat-loader.js"></script>
+
+{% comment %}
+<script type="lazyload_js" data-src="https://cdn.shopify.com/extensions/019a3993-db85-7c2b-bdba-cdeef8be5e96/theme-app-extension-237/assets/alireviews.min.js"></script>
+{% endcomment %}

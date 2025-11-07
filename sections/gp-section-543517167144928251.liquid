@@ -429,7 +429,20 @@
     
     
     <img
-      alt="{{featureMedia.alt | escape}}" width="{{featureMedia.width}}" height="{{featureMedia.height}}" draggable="false" quality-type quality-percent data-sizes="auto" sizes="(max-width: 768px) 50vw, 100vw" src="{{src | image_url}}" isNotLazyload="true" srcset="{{src | image_url: width: 480}} 480w, {{src | image_url: width: 768}} 768w, {{src | image_url: width: 1024}} 1024w, {{src | image_url: width: 1440}} 1440w" loading="eager" fetchpriority="high"
+      alt="{{featureMedia.alt | escape}}"
+      width="{{featureMedia.width}}"
+      height="{{featureMedia.height}}"
+      draggable="false"
+      quality-type quality-percent data-sizes="auto"
+      sizes="(max-width: 768px) 50vw, 100vw"
+      data-class="LazyLoad"
+      src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII="
+      data-src="{{src | image_url: width: 1524}}"
+      data-mob-src="{{src | image_url: width: 480}}"
+      isNotLazyload="true"
+      data-srcset="{{src | image_url: width: 480}} 480w, {{src | image_url: width: 768}} 768w, {{src | image_url: width: 1024}} 1024w, {{src | image_url: width: 1440}} 1440w"
+      loading="eager"
+      fetchpriority="high"
       id="{% if featureMedia != null %}{{featureMedia.id}}{% endif %}"
       style="--aspect:1/1;--aspect-tablet:1/1;--aspect-mobile:1/1;--objf:cover"
       class="gp-w-full gp-h-full gp-absolute gp-top-0 gp-left-0 featured-image-only gp-cursor-pointer !gp-rounded-none gp-w-full gp-transition-opacity {{shouldHidden}}"

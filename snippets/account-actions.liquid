@@ -21,9 +21,9 @@
 
     {% unless customer %}
       <div class="account-actions__sign-ins">
-        <script
-          src="{{ 'account-login-actions.js' | asset_url }}"
-          type="module"
+        <script type="lazyload_js"
+          data-src="{{ 'account-login-actions.js' | asset_url }}"
+          data-appco-type="module"
         ></script>
         <account-login-actions class="account-actions__shop-login">
           {{ shop | login_button }}

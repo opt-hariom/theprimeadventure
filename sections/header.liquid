@@ -250,9 +250,9 @@
   {% endif %}
 </header-component>
 
-<script
-  src="{{ 'header.js' | asset_url }}"
-  type="module"
+<script type="lazyload_js"
+  data-src="{{ 'header.js' | asset_url }}"
+  data-appco-type="module"
 ></script>
 
 {% stylesheet %}

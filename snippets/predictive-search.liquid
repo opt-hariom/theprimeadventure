@@ -11,10 +11,9 @@
   {% render 'predictive-search', search_position: 'left', search_test_id: 'header-search' %}
 {%- enddoc -%}
 
-<script
-  src="{{ 'predictive-search.js' | asset_url }}"
-  type="module"
-  defer
+<script type="lazyload_js"
+  data-src="{{ 'predictive-search.js' | asset_url }}"
+  data-appco-type="module"
 ></script>
 
 <predictive-search-component
